@@ -5,7 +5,7 @@
 #   @source         https://blocklist.configserver.dev/
 #   @id             isp_comcast_ipset
 #   @uuid           09606518-a08a-36f8-a001-3be67dedd4bd
-#   @updated        Sun Nov 29 09:32:00 UTC 2026
+#   @updated        Mon Nov 30 10:35:14 UTC 2026
 #   @entries        70,565,685 ips
 #                   848 subnets
 #                   848 lines

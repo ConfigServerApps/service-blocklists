@@ -5,10 +5,10 @@
 #   @source         https://api.bunny.net/system/edgeserverlist/plain | https://api.bunny.net/system/edgeserverlist/ipv6
 #   @id             privacy_bunnycdn_ipset
 #   @uuid           6526e73d-f7e2-3927-8d8e-7e8873d0b484
-#   @updated        Sun Nov 29 09:07:39 UTC 2026
-#   @entries        953 ips
+#   @updated        Mon Nov 30 10:10:06 UTC 2026
+#   @entries        954 ips
 #                   98 subnets
-#                   801 lines
+#                   802 lines
 #   @expires        6 hours
 #   @category       Privacy
 #
@@ -668,6 +668,7 @@
 2400:52e0:1e00::1547:1
 2400:52e0:1e00::1548:1
 2400:52e0:1e00::1549:1
+2400:52e0:1e00:2::1203:1
 2400:52e0:1e00:2::1328:1
 2400:52e0:1e00:2::1329:1
 2400:52e0:1e00:2::1330:1
