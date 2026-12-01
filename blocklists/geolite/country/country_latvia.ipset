@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Mon Nov 30 10:56:12 UTC 2026
-#   @entries        2,125,649 ips
-#                   1,728 subnets
-#                   1,728 lines
+#   @updated        Tue Dec  1 18:52:49 UTC 2026
+#   @entries        2,121,810 ips
+#                   1,725 subnets
+#                   1,725 lines
 #   @country        Latvia (LV)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -399,10 +399,6 @@
 90.137.134.0/23
 90.139.0.0/18
 90.139.64.0/19
-90.139.96.0/22
-90.139.100.0/24
-90.139.102.0/23
-90.139.104.0/21
 90.139.112.0/20
 90.139.128.0/17
 90.141.72.0/22
@@ -1661,6 +1657,7 @@
 2a0c:16c0::/31
 2a0c:16c4::/30
 2a0c:8d00::/29
+2a0c:9e05:d700::/40
 2a0d:1740::/32
 2a0d:3344:2f00::/40
 2a0d:3344:7a00::/40

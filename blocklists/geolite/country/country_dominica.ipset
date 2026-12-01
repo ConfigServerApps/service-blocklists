@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Mon Nov 30 10:55:43 UTC 2026
-#   @entries        20,368 ips
-#                   170 subnets
-#                   170 lines
+#   @updated        Tue Dec  1 18:52:18 UTC 2026
+#   @entries        20,880 ips
+#                   169 subnets
+#                   169 lines
 #   @country        Dominica (DM)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -98,9 +98,8 @@
 199.127.196.0/24
 199.127.198.0/23
 199.189.112.0/23
-199.189.115.0/24
 199.195.220.0/24
-205.217.237.0/24
+205.217.236.0/22
 205.217.244.0/25
 205.217.252.0/22
 206.53.141.0/24

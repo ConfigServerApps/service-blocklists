@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Mon Nov 30 10:55:51 UTC 2026
-#   @entries        45,780 ips
-#                   117 subnets
-#                   117 lines
+#   @updated        Tue Dec  1 18:52:25 UTC 2026
+#   @entries        45,782 ips
+#                   119 subnets
+#                   119 lines
 #   @country        Faroe Islands (FO)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -103,7 +103,9 @@
 2a02:26f7:d084:cd80::/63
 2a02:26f7:d084:cd82::/64
 2a02:26f7:d085:4000::/64
-2a02:26f7:d088::/48
+2a02:26f7:d088:4000::/64
+2a02:26f7:d088:cd80::/63
+2a02:26f7:d088:cd82::/64
 2a02:26f7:d089:4000::/64
 2a03:ee00::/32
 2a04:4e41:1c2::/48

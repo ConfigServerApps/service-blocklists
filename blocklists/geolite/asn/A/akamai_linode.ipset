@@ -5,10 +5,10 @@
 #   @source         None
 #   @id             geolite_asn_A_akamai_linode_ipset
 #   @uuid           587085ee-d44b-3218-9a56-402620c3a251
-#   @updated        Mon Nov 30 10:58:29 UTC 2026
-#   @entries        1,367,594 ips
-#                   181 subnets
-#                   181 lines
+#   @updated        Tue Dec 01 18:54:30 UTC 2026
+#   @entries        1,368,619 ips
+#                   183 subnets
+#                   183 lines
 #   @asn            AS63949
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -55,6 +55,7 @@
 104.66.160.0/19
 104.66.192.0/19
 104.66.224.0/23
+104.66.228.0/22
 104.67.0.0/18
 104.67.64.0/19
 104.105.0.0/17
@@ -194,6 +195,7 @@
 2600:3c18::/30
 2600:3c1c::/32
 2600:3c1e::/32
+2600:3c20::/32
 2a01:7e00::/30
 2a01:7e04::/32
 2a02:26f0:1280::/48

@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Mon Nov 30 10:56:25 UTC 2026
-#   @entries        970 ips
-#                   101 subnets
-#                   101 lines
+#   @updated        Tue Dec  1 18:53:03 UTC 2026
+#   @entries        1,930 ips
+#                   105 subnets
+#                   105 lines
 #   @country        Niue (NU)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -20,6 +20,10 @@
 14.1.76.0/23
 14.137.50.0/24
 45.138.10.20/30
+49.156.48.0/23
+49.156.50.0/24
+49.156.51.0/25
+49.156.51.128/26
 90.96.185.68/32
 103.103.61.176/31
 104.28.12.83/32

@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Mon Nov 30 10:55:20 UTC 2026
-#   @entries        1,308,755 ips
-#                   606 subnets
-#                   606 lines
+#   @updated        Tue Dec  1 18:51:52 UTC 2026
+#   @entries        1,308,499 ips
+#                   605 subnets
+#                   605 lines
 #   @country        Angola (AO)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -50,7 +50,6 @@
 80.88.9.0/24
 80.88.136.64/29
 80.88.138.64/29
-82.21.64.0/24
 84.254.128.0/24
 87.81.249.192/31
 87.81.250.192/31

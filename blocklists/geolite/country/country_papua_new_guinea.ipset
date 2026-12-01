@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Mon Nov 30 10:56:26 UTC 2026
-#   @entries        76,950 ips
-#                   364 subnets
-#                   364 lines
+#   @updated        Tue Dec  1 18:53:04 UTC 2026
+#   @entries        77,206 ips
+#                   365 subnets
+#                   365 lines
 #   @country        Papua New Guinea (PG)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -36,6 +36,7 @@
 36.50.99.225/32
 36.50.99.226/31
 36.50.99.228/32
+41.180.243.0/24
 43.245.56.0/22
 45.39.106.240/28
 45.207.62.0/23

@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Mon Nov 30 10:56:06 UTC 2026
-#   @entries        940,869 ips
-#                   854 subnets
-#                   854 lines
+#   @updated        Tue Dec  1 18:52:41 UTC 2026
+#   @entries        940,868 ips
+#                   853 subnets
+#                   853 lines
 #   @country        Iceland (IS)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -869,4 +869,3 @@
 2a14:5780::/29
 2a14:6440::/29
 2a14:7581:9f55::/48
-2a14:c380:37:1000::/52

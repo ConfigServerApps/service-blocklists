@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Mon Nov 30 10:56:03 UTC 2026
-#   @entries        138,721 ips
-#                   350 subnets
-#                   350 lines
+#   @updated        Tue Dec  1 18:52:39 UTC 2026
+#   @entries        138,723 ips
+#                   352 subnets
+#                   352 lines
 #   @country        Isle of Man (IM)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -318,7 +318,8 @@
 2a02:2318::/29
 2a02:26f7:fa80::/48
 2a02:26f7:fa81:4000::/64
-2a02:26f7:fa84::/48
+2a02:26f7:fa84:4000::/64
+2a02:26f7:fa84:c380::/64
 2a02:26f7:fa85:4000::/64
 2a02:26f7:fa88::/48
 2a02:26f7:fa89:4000::/64
@@ -343,6 +344,7 @@
 2a04:b240::/29
 2a07:d887:6700::/40
 2a09:3f00:3c1f:f700::/56
+2a09:3f00:3c9f:8000::/49
 2a09:53c0::/29
 2a09:bac1:3600::/64
 2a09:bac1:3620::/64

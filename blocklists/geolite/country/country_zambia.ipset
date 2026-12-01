@@ -5,8 +5,8 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Mon Nov 30 10:57:04 UTC 2026
-#   @entries        1,659,280 ips
+#   @updated        Tue Dec  1 18:53:44 UTC 2026
+#   @entries        1,657,488 ips
 #                   303 subnets
 #                   303 lines
 #   @country        Zambia (ZM)
@@ -48,7 +48,7 @@
 41.63.0.0/18
 41.72.96.0/19
 41.77.0.0/21
-41.77.144.0/21
+41.77.144.0/24
 41.173.21.202/32
 41.174.0.0/18
 41.175.0.0/19
