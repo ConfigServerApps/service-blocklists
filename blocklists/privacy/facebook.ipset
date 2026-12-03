@@ -5,8 +5,8 @@
 #   @source         https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/
 #   @id             privacy_facebook_ipset
 #   @uuid           79b67631-cfc1-3ad8-afab-92ac9e78061a
-#   @updated        Tue Dec 01 18:01:59 UTC 2026
-#   @entries        544,880 ips
+#   @updated        Wed Dec 02 23:15:39 UTC 2026
+#   @entries        545,392 ips
 #                   138 subnets
 #                   138 lines
 #   @asn            AS32934, AS63293, AS54115
@@ -32,7 +32,7 @@
 31.13.64.0/18
 45.64.40.0/22
 57.141.0.0/19
-57.141.32.0/23
+57.141.32.0/22
 57.144.0.0/14
 66.220.144.0/20
 69.63.176.0/20

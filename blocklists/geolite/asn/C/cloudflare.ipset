@@ -5,10 +5,10 @@
 #   @source         None
 #   @id             geolite_asn_C_cloudflare_ipset
 #   @uuid           c71b2255-a4fb-369c-bbfc-4f734d704266
-#   @updated        Tue Dec 01 18:55:15 UTC 2026
-#   @entries        1,474,735 ips
-#                   2,836 subnets
-#                   2,836 lines
+#   @updated        Wed Dec 02 23:50:39 UTC 2026
+#   @entries        1,474,991 ips
+#                   2,837 subnets
+#                   2,837 lines
 #   @asn            AS13335
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -990,6 +990,7 @@
 185.178.196.0/22
 185.189.26.0/24
 185.198.24.0/23
+185.208.158.0/24
 185.218.87.0/24
 185.220.20.0/24
 185.229.206.0/24

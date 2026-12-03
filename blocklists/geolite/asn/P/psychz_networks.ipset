@@ -5,10 +5,10 @@
 #   @source         None
 #   @id             geolite_asn_P_psychz_networks_ipset
 #   @uuid           6b1b716e-195a-3e56-9b6e-16ee895947ef
-#   @updated        Tue Dec 01 18:56:02 UTC 2026
-#   @entries        193,861 ips
-#                   373 subnets
-#                   373 lines
+#   @updated        Wed Dec 02 23:51:26 UTC 2026
+#   @entries        194,117 ips
+#                   374 subnets
+#                   374 lines
 #   @asn            AS40676
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -209,6 +209,7 @@
 155.117.184.0/24
 157.254.8.0/24
 157.254.250.0/24
+160.21.148.0/24
 162.141.178.0/24
 162.250.140.0/22
 165.73.240.0/20
