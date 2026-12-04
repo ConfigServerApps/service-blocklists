@@ -5,8 +5,8 @@
 #   @source         https://blocklist.configserver.dev/
 #   @id             privacy_china_unicorn_ipset
 #   @uuid           a532eb4d-9b54-35f9-bdd7-646a4c3e9a14
-#   @updated        Wed Dec 02 23:12:35 UTC 2026
-#   @entries        81,346,710 ips
+#   @updated        Fri Dec 04 02:26:55 UTC 2026
+#   @entries        81,347,222 ips
 #                   1,871 subnets
 #                   1,871 lines
 #   @asn            AS4837, AS10099, AS10206, AS133118, AS133119
@@ -161,7 +161,7 @@
 43.248.192.0/20
 43.248.208.0/22
 43.248.228.0/22
-43.248.232.0/23
+43.248.232.0/22
 43.248.244.0/22
 43.249.4.0/22
 43.249.136.0/22

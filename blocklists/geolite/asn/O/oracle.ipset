@@ -5,10 +5,10 @@
 #   @source         None
 #   @id             geolite_asn_O_oracle_ipset
 #   @uuid           d7e5f0f4-95af-3539-acac-0233bc9e52b6
-#   @updated        Wed Dec 02 23:51:22 UTC 2026
-#   @entries        6,354,014 ips
-#                   2,273 subnets
-#                   2,273 lines
+#   @updated        Fri Dec 04 03:13:34 UTC 2026
+#   @entries        6,358,366 ips
+#                   2,275 subnets
+#                   2,275 lines
 #   @asn            AS31898, AS54253, AS1219, AS20054, AS6142
 #                   AS46558, AS11049, AS11506, AS1218, AS1215
 #                   AS14544, AS15519, AS11479, AS4184, AS20037
@@ -1491,7 +1491,9 @@
 189.25.64.0/22
 189.25.68.0/23
 189.25.70.0/24
+189.25.71.0/24
 189.25.73.0/24
+189.40.112.0/20
 192.9.128.0/18
 192.9.192.0/21
 192.9.200.0/23
