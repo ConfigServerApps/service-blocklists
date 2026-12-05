@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec  4 03:10:39 UTC 2026
-#   @entries        1,128,257 ips
-#                   662 subnets
-#                   662 lines
+#   @updated        Sat Dec  5 10:29:25 UTC 2026
+#   @entries        1,128,513 ips
+#                   663 subnets
+#                   663 lines
 #   @country        Oman (OM)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -354,6 +354,7 @@
 188.66.128.0/17
 188.135.0.0/17
 188.140.128.0/17
+188.221.31.0/24
 188.221.187.0/24
 189.25.70.0/24
 189.25.101.12/32

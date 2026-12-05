@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec  4 03:10:16 UTC 2026
-#   @entries        263,012 ips
-#                   279 subnets
-#                   279 lines
+#   @updated        Sat Dec  5 10:28:58 UTC 2026
+#   @entries        263,252 ips
+#                   285 subnets
+#                   285 lines
 #   @country        Guadeloupe (GP)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -195,6 +195,12 @@
 193.248.93.0/24
 193.251.162.0/24
 194.3.168.189/32
+194.3.170.0/29
+194.3.170.16/28
+194.3.170.32/29
+194.3.170.48/28
+194.3.170.64/26
+194.3.170.128/25
 194.56.224.0/24
 194.199.93.0/24
 199.19.30.242/32

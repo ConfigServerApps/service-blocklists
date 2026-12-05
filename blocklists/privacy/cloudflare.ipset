@@ -5,7 +5,7 @@
 #   @source         https://cloudflare.com/ips-v4 | https://cloudflare.com/ips-v6
 #   @id             privacy_cloudflare_ipset
 #   @uuid           9bff5966-157e-3428-9dc9-4fc7c00d929a
-#   @updated        Fri Dec 04 02:28:35 UTC 2026
+#   @updated        Sat Dec 05 09:43:27 UTC 2026
 #   @entries        1,524,743 ips
 #                   22 subnets
 #                   22 lines

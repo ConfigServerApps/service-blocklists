@@ -5,10 +5,10 @@
 #   @source         None
 #   @id             geolite_asn_G_google_ipset
 #   @uuid           73ba0958-f429-31c4-bcc0-a74e25c9aa74
-#   @updated        Fri Dec 04 03:13:19 UTC 2026
-#   @entries        2,588,251 ips
-#                   330 subnets
-#                   330 lines
+#   @updated        Sat Dec 05 10:32:00 UTC 2026
+#   @entries        2,590,299 ips
+#                   331 subnets
+#                   331 lines
 #   @asn            AS15169, AS36040, AS19425, AS22859, AS36039
 #                   AS40873, AS13949, AS26684, AS22577
 #   @expires        6 hours
@@ -129,6 +129,7 @@
 66.22.228.0/23
 66.102.0.0/20
 66.249.64.0/19
+69.1.208.0/21
 70.32.128.0/21
 70.32.136.0/22
 70.32.141.0/24

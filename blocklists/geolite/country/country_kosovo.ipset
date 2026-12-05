@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec  4 03:11:10 UTC 2026
-#   @entries        162,186 ips
-#                   110 subnets
-#                   110 lines
+#   @updated        Sat Dec  5 10:30:03 UTC 2026
+#   @entries        161,930 ips
+#                   109 subnets
+#                   109 lines
 #   @country        Kosovo (XK)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -21,7 +21,6 @@
 36.255.122.0/23
 37.26.64.0/21
 37.35.64.0/21
-38.190.150.0/24
 42.40.21.10/32
 45.11.241.128/26
 45.84.116.0/24

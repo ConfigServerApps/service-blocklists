@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec  4 03:10:32 UTC 2026
-#   @entries        439,651 ips
-#                   293 subnets
-#                   293 lines
+#   @updated        Sat Dec  5 10:29:16 UTC 2026
+#   @entries        441,186 ips
+#                   295 subnets
+#                   295 lines
 #   @country        Nicaragua (NI)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -134,7 +134,9 @@
 172.225.171.192/27
 172.225.239.218/31
 179.60.149.0/24
-181.78.102.21/32
+181.78.62.0/23
+181.78.102.0/23
+181.79.176.0/23
 181.79.211.0/24
 181.119.102.0/24
 181.119.234.0/23

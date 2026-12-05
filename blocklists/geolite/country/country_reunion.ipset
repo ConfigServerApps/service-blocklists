@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec  4 03:10:42 UTC 2026
-#   @entries        646,673 ips
-#                   305 subnets
-#                   305 lines
+#   @updated        Sat Dec  5 10:29:29 UTC 2026
+#   @entries        646,674 ips
+#                   306 subnets
+#                   306 lines
 #   @country        Reunion (RE)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -260,6 +260,7 @@
 2a01:cb22:1e0::/44
 2a01:cb22:200::/41
 2a01:cb22:280::/45
+2a01:cb22:28c::/46
 2a01:cb22:290::/44
 2a01:cb22:2a0::/43
 2a01:cb22:2c0::/42

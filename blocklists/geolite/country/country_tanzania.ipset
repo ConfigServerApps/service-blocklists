@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec  4 03:10:51 UTC 2026
-#   @entries        1,137,804 ips
-#                   543 subnets
-#                   543 lines
+#   @updated        Sat Dec  5 10:29:40 UTC 2026
+#   @entries        1,137,548 ips
+#                   542 subnets
+#                   542 lines
 #   @country        Tanzania (TZ)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -58,7 +58,6 @@
 41.223.4.0/22
 41.223.180.0/22
 41.223.228.0/22
-45.134.157.0/24
 45.153.156.0/24
 45.199.228.0/24
 45.220.48.0/24

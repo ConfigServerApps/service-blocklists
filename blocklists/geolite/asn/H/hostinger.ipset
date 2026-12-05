@@ -5,10 +5,10 @@
 #   @source         None
 #   @id             geolite_asn_H_hostinger_ipset
 #   @uuid           e07763a4-685e-3473-907b-becb39ce0880
-#   @updated        Fri Dec 04 03:13:23 UTC 2026
-#   @entries        1,456,158 ips
-#                   464 subnets
-#                   464 lines
+#   @updated        Sat Dec 05 10:32:05 UTC 2026
+#   @entries        1,456,159 ips
+#                   465 subnets
+#                   465 lines
 #   @asn            AS47583
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -475,8 +475,9 @@
 2a02:4780:88::/48
 2a02:4780:8::/45
 2a02:4780:94::/47
-2a02:4780:9e::/48
+2a02:4780:9e::/47
 2a02:4780::/46
+2a02:4780:a8::/48
 2a02:4780:c6::/48
 2a02:4780:d053::/48
 2a02:4780:ee::/48

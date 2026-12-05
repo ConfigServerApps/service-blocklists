@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec  4 03:10:29 UTC 2026
-#   @entries        18,205 ips
-#                   167 subnets
-#                   167 lines
+#   @updated        Sat Dec  5 10:29:13 UTC 2026
+#   @entries        18,213 ips
+#                   168 subnets
+#                   168 lines
 #   @country        Saint Martin (North) (MF)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -94,6 +94,7 @@
 193.248.92.0/24
 193.248.94.0/23
 193.248.96.0/20
+194.3.170.40/29
 199.19.28.0/23
 199.19.30.0/25
 199.19.30.128/26

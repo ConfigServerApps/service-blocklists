@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec  4 03:10:16 UTC 2026
-#   @entries        42,676 ips
-#                   168 subnets
-#                   168 lines
+#   @updated        Sat Dec  5 10:28:58 UTC 2026
+#   @entries        43,701 ips
+#                   170 subnets
+#                   170 lines
 #   @country        Guinea (GN)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -41,6 +41,7 @@
 94.192.75.8/31
 94.192.77.8/31
 102.176.160.0/20
+102.200.120.0/22
 102.205.74.0/24
 102.206.72.0/22
 102.208.222.0/24
@@ -173,6 +174,7 @@
 2a0b:4e07:3:3240::/60
 2a0d:5600:272::/48
 2a13:9500:1e4:155::/64
+2c0f:1e20::/32
 2c0f:2dc0::/32
 2c0f:3e00::/32
 2c0f:5300::/32

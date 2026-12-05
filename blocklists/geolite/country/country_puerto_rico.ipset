@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec  4 03:10:41 UTC 2026
-#   @entries        1,197,464 ips
-#                   1,116 subnets
-#                   1,116 lines
+#   @updated        Sat Dec  5 10:29:28 UTC 2026
+#   @entries        1,197,466 ips
+#                   1,118 subnets
+#                   1,118 lines
 #   @country        Puerto Rico (PR)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -1102,12 +1102,14 @@
 2a09:bac2:4fc8::/45
 2a09:bac2:4fd0::/45
 2a09:bac2:d4b0::/45
-2a09:bac2:d5a0::/43
+2a09:bac2:d5a8::/45
+2a09:bac2:d5b0::/44
 2a09:bac2:d5c0::/42
 2a09:bac3:4fc8::/45
 2a09:bac3:4fd0::/45
 2a09:bac3:d4b0::/45
-2a09:bac3:d5a0::/43
+2a09:bac3:d5a8::/45
+2a09:bac3:d5b0::/44
 2a09:bac3:d5c0::/42
 2a09:bac4:5a0::/45
 2a09:bac4:15a0::/45

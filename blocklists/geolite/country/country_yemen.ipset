@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec  4 03:11:11 UTC 2026
-#   @entries        239,981 ips
-#                   246 subnets
-#                   246 lines
+#   @updated        Sat Dec  5 10:30:03 UTC 2026
+#   @entries        240,493 ips
+#                   247 subnets
+#                   247 lines
 #   @country        Yemen (YE)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -22,6 +22,7 @@
 9.246.68.0/22
 9.246.72.0/23
 9.246.148.0/22
+9.246.208.0/23
 23.230.104.16/28
 31.31.176.0/20
 38.56.28.0/22

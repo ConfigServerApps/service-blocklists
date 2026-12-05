@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec  4 03:10:17 UTC 2026
-#   @entries        239,272 ips
-#                   246 subnets
-#                   246 lines
+#   @updated        Sat Dec  5 10:28:59 UTC 2026
+#   @entries        239,274 ips
+#                   247 subnets
+#                   247 lines
 #   @country        Guam (GU)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -23,6 +23,7 @@
 14.137.39.0/24
 38.121.24.0/21
 43.240.88.0/22
+43.241.42.28/31
 45.117.196.0/22
 45.138.10.160/30
 49.128.107.0/24

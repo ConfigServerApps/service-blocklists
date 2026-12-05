@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec  4 03:09:47 UTC 2026
-#   @entries        827,799 ips
-#                   473 subnets
-#                   473 lines
+#   @updated        Sat Dec  5 10:28:23 UTC 2026
+#   @entries        827,543 ips
+#                   472 subnets
+#                   472 lines
 #   @country        Bosnia Herzegovina (BA)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -121,7 +121,6 @@
 87.81.254.168/31
 87.247.136.0/22
 87.250.96.0/19
-88.204.41.0/24
 89.111.192.0/18
 89.117.46.0/24
 89.124.12.0/22

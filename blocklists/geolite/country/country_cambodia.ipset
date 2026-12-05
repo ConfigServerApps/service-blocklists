@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec  4 03:10:25 UTC 2026
-#   @entries        499,285 ips
-#                   761 subnets
-#                   761 lines
+#   @updated        Sat Dec  5 10:29:09 UTC 2026
+#   @entries        499,284 ips
+#                   760 subnets
+#                   760 lines
 #   @country        Cambodia (KH)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -710,7 +710,6 @@
 2606:f4c0:bb10::/44
 2607:740:2d::/48
 2607:740:7f::/48
-2607:74c0:140::/44
 2620:0:876:7600::/56
 2a02:26f7:c780:4000::/64
 2a02:26f7:c780:d240::/61

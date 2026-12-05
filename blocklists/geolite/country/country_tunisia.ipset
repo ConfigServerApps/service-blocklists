@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec  4 03:10:50 UTC 2026
-#   @entries        7,882,528 ips
-#                   355 subnets
-#                   355 lines
+#   @updated        Sat Dec  5 10:29:39 UTC 2026
+#   @entries        7,882,272 ips
+#                   354 subnets
+#                   354 lines
 #   @country        Tunisia (TN)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -39,7 +39,6 @@
 41.227.184.0/21
 41.227.192.0/18
 41.228.0.0/14
-45.134.156.0/24
 45.138.10.240/30
 46.193.27.159/32
 57.82.40.0/22

@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec  4 03:09:55 UTC 2026
-#   @entries        603,567 ips
-#                   309 subnets
-#                   309 lines
+#   @updated        Sat Dec  5 10:28:33 UTC 2026
+#   @entries        603,566 ips
+#                   308 subnets
+#                   308 lines
 #   @country        Cameroon (CM)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -309,7 +309,6 @@
 2a13:9500:1e4:293::/64
 2a13:9500:1e4:373::/64
 2c0f:a20::/32
-2c0f:3100::/32
 2c0f:3640::/32
 2c0f:3d40::/32
 2c0f:4e00::/33
