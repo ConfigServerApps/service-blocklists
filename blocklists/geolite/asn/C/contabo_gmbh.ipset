@@ -5,10 +5,10 @@
 #   @source         None
 #   @id             geolite_asn_C_contabo_gmbh_ipset
 #   @uuid           a48da521-da6c-3c75-8b50-191ac03f045e
-#   @updated        Sat Dec 05 10:31:43 UTC 2026
-#   @entries        596,738 ips
-#                   271 subnets
-#                   271 lines
+#   @updated        Sun Dec 06 10:09:23 UTC 2026
+#   @entries        597,506 ips
+#                   273 subnets
+#                   273 lines
 #   @asn            AS51167
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -98,6 +98,8 @@
 84.54.23.0/24
 84.247.128.0/20
 84.247.160.0/19
+85.190.235.0/24
+85.190.236.0/23
 85.190.240.0/22
 85.190.246.0/24
 85.190.254.0/24

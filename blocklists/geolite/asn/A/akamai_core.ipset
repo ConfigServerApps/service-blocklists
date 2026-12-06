@@ -5,10 +5,10 @@
 #   @source         None
 #   @id             geolite_asn_A_akamai_core_ipset
 #   @uuid           4f5f5672-5495-310b-a5b2-6be4402bfcee
-#   @updated        Sat Dec 05 10:30:47 UTC 2026
-#   @entries        4,793,849 ips
-#                   3,924 subnets
-#                   3,924 lines
+#   @updated        Sun Dec 06 10:08:34 UTC 2026
+#   @entries        4,793,848 ips
+#                   3,923 subnets
+#                   3,923 lines
 #   @asn            AS32787, AS35994, AS16625, AS36183, AS12222
 #                   AS17204, AS26008, AS393560, AS16702, AS35993
 #                   AS17334, AS22207, AS23454, AS30675, AS20189
@@ -2591,7 +2591,6 @@
 2600:1407:6800::/48
 2600:1407:8800::/48
 2600:1407:9800::/48
-2600:1408:1000::/48
 2600:1408:2c00::/48
 2600:1408:3400::/48
 2600:1408:3c00::/48

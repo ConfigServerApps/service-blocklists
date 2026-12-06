@@ -5,10 +5,10 @@
 #   @source         https://blocklist.configserver.dev/
 #   @id             isp_verizon_ipset
 #   @uuid           edc3bdf1-3ff0-3351-8660-c0c428c0cb0e
-#   @updated        Sat Dec 05 10:20:00 UTC 2026
-#   @entries        89,632,111 ips
-#                   1,537 subnets
-#                   1,537 lines
+#   @updated        Sun Dec 06 09:57:35 UTC 2026
+#   @entries        89,632,107 ips
+#                   1,536 subnets
+#                   1,536 lines
 #   @asn            AS701, AS702, AS703, AS7046, AS1321
 #                   AS2125, AS3378, AS2828, AS3371, AS3372
 #                   AS14551, AS1339, AS11486, AS22394, AS12079
@@ -150,7 +150,6 @@
 70.104.128.0/20
 70.104.160.0/19
 70.104.192.0/20
-70.104.248.12/30
 70.104.255.104/29
 70.104.255.244/30
 70.105.0.0/18
