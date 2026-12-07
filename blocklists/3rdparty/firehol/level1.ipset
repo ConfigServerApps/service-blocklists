@@ -5,8 +5,8 @@
 #   @source         https://iplists.firehol.org/files/firehol_level1.netset
 #   @id             3rdparty_firehol_level1_ipset
 #   @uuid           24a6cf25-6e33-36a1-8828-a4a57e0cede2
-#   @updated        Sun Dec 06 16:58:28 UTC 2026
-#   @entries        611,257,665 ips
+#   @updated        Mon Dec 07 01:52:15 UTC 2026
+#   @entries        611,257,409 ips
 #                   4,628 subnets
 #                   4,629 lines
 #   @expires        4 hours
@@ -476,6 +476,7 @@
 91.214.109.0/24
 91.215.85.0/24
 91.218.236.0/22
+91.220.142.0/24
 91.220.163.0/24
 91.224.92.0/24
 91.229.52.0/22
@@ -1611,7 +1612,6 @@
 141.103.0.0/16
 141.178.0.0/16
 141.206.128.0/20
-141.229.158.0/23
 141.229.160.0/19
 141.229.192.0/18
 142.102.0.0/16
