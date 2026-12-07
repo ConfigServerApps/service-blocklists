@@ -5,10 +5,10 @@
 #   @source         https://blocklist.configserver.dev/
 #   @id             isp_frontier_communications_ipset
 #   @uuid           14d04f78-fac8-3a91-94ae-ddf54b9bf08a
-#   @updated        Sun Dec 06 09:50:16 UTC 2026
-#   @entries        11,957,776 ips
-#                   972 subnets
-#                   972 lines
+#   @updated        Mon Dec 07 10:57:06 UTC 2026
+#   @entries        11,962,896 ips
+#                   975 subnets
+#                   975 lines
 #   @asn            AS5650, AS7011, AS3593, AS26127, AS32587
 #                   AS30064
 #   @expires        4 hours
@@ -625,9 +625,12 @@
 154.40.160.0/19
 154.50.103.0/24
 154.55.96.0/21
+154.194.20.0/22
+154.205.176.0/21
 155.103.120.0/22
 156.9.80.0/22
 156.9.104.0/22
+156.225.56.0/21
 156.255.16.0/21
 158.51.144.0/22
 158.115.224.0/22

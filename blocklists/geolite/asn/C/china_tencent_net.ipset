@@ -5,10 +5,10 @@
 #   @source         None
 #   @id             geolite_asn_C_china_tencent_net_ipset
 #   @uuid           2c3a7a6d-3f12-38da-9645-014fb9f444b0
-#   @updated        Sun Dec 06 10:09:11 UTC 2026
-#   @entries        8,682,142 ips
-#                   778 subnets
-#                   778 lines
+#   @updated        Mon Dec 07 11:17:46 UTC 2026
+#   @entries        8,682,141 ips
+#                   777 subnets
+#                   777 lines
 #   @asn            AS132203, AS45090, AS137876, AS132591, AS139341
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -665,7 +665,6 @@
 240d:c010:12a::/47
 240d:c010:12c::/47
 240d:c010:12e::/48
-240d:c010:131::/48
 240d:c010:132::/48
 240d:c010:137::/48
 240d:c010:139::/48

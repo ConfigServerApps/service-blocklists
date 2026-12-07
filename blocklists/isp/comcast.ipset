@@ -5,10 +5,10 @@
 #   @source         https://blocklist.configserver.dev/
 #   @id             isp_comcast_ipset
 #   @uuid           09606518-a08a-36f8-a001-3be67dedd4bd
-#   @updated        Sun Dec 06 09:42:22 UTC 2026
-#   @entries        70,637,371 ips
-#                   879 subnets
-#                   879 lines
+#   @updated        Mon Dec 07 10:49:26 UTC 2026
+#   @entries        70,645,563 ips
+#                   880 subnets
+#                   880 lines
 #   @asn            AS7922, AS33491, AS33651, AS7015, AS33667
 #                   AS33287, AS33657, AS7016, AS33659, AS13367
 #                   AS33668, AS33652, AS33650, AS7725, AS33660
@@ -457,6 +457,7 @@
 157.240.161.0/24
 158.62.212.0/24
 158.62.214.0/23
+158.104.160.0/19
 159.197.128.0/18
 159.197.192.0/19
 159.215.64.0/22
