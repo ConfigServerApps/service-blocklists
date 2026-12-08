@@ -5,10 +5,10 @@
 #   @source         https://blocklist.configserver.dev/
 #   @id             privacy_digitalocean_asn_ipset
 #   @uuid           88a7ed54-ef75-32e3-a514-fdec31d77784
-#   @updated        Mon Dec 07 10:35:31 UTC 2026
-#   @entries        3,311,111 ips
-#                   243 subnets
-#                   243 lines
+#   @updated        Tue Dec 08 12:21:54 UTC 2026
+#   @entries        3,311,367 ips
+#                   244 subnets
+#                   244 lines
 #   @asn            AS14061, AS39690, AS62567, AS133165, AS135340
 #                   AS200130, AS201229, AS202018, AS202109, AS205301
 #                   AS393406, AS394362
@@ -50,6 +50,7 @@
 64.95.50.0/24
 64.95.56.0/24
 64.95.60.0/24
+64.95.149.0/24
 64.204.38.0/24
 64.204.146.0/24
 64.204.192.0/24

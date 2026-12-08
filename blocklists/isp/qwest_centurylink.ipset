@@ -5,10 +5,10 @@
 #   @source         https://blocklist.configserver.dev/
 #   @id             isp_qwest_centurylink_ipset
 #   @uuid           de6c05ac-1eec-3032-84ec-ea8e40f0f501
-#   @updated        Mon Dec 07 10:57:39 UTC 2026
-#   @entries        32,873,634 ips
-#                   1,483 subnets
-#                   1,484 lines
+#   @updated        Tue Dec 08 12:38:36 UTC 2026
+#   @entries        32,873,122 ips
+#                   1,482 subnets
+#                   1,483 lines
 #   @asn            AS3908, AS3909, AS209, AS3561, AS3910
 #                   AS22561, AS6223, AS4297, AS6224, AS4296
 #                   AS2379, AS5778, AS11398, AS14905, AS17402
@@ -596,11 +596,10 @@
 130.128.0.0/16
 130.254.32.0/21
 136.0.85.0/24
-136.0.106.0/23
+136.0.106.0/24
 136.0.191.0/24
 136.0.209.0/24
 136.0.239.0/24
-136.0.242.0/24
 137.107.65.0/24
 137.113.0.0/16
 138.210.0.0/16

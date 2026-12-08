@@ -5,9 +5,9 @@
 #   @source         https://api.bunny.net/system/edgeserverlist/plain | https://api.bunny.net/system/edgeserverlist/ipv6
 #   @id             privacy_bunnycdn_ipset
 #   @uuid           6526e73d-f7e2-3927-8d8e-7e8873d0b484
-#   @updated        Mon Dec 07 10:20:31 UTC 2026
-#   @entries        956 ips
-#                   98 subnets
+#   @updated        Tue Dec 08 12:08:40 UTC 2026
+#   @entries        953 ips
+#                   97 subnets
 #                   804 lines
 #   @expires        6 hours
 #   @category       Privacy
@@ -100,8 +100,8 @@
 79.127.134.226/31
 79.127.134.228/30
 79.127.134.234/31
-79.127.165.46/31
-79.127.165.48/30
+79.127.165.49
+79.127.165.50/31
 79.127.170.42/31
 79.127.188.193
 79.127.188.194/31

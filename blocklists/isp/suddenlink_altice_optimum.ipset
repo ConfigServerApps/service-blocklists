@@ -5,8 +5,8 @@
 #   @source         https://blocklist.configserver.dev/
 #   @id             isp_suddenlink_altice_optimum_ipset
 #   @uuid           10b6335a-b4db-3e3e-a5f9-80a82a8db3f9
-#   @updated        Mon Dec 07 11:11:38 UTC 2026
-#   @entries        2,847,241 ips
+#   @updated        Tue Dec 08 12:46:35 UTC 2026
+#   @entries        2,846,985 ips
 #                   86 subnets
 #                   86 lines
 #   @expires        4 hours
@@ -83,7 +83,7 @@
 207.254.246.0/23
 207.254.248.0/22
 207.254.253.0/24
-207.254.254.0/23
+207.254.255.0/24
 208.91.57.0/24
 208.180.0.0/16
 209.33.0.0/17
