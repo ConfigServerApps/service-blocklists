@@ -5,7 +5,7 @@
 #   @source         https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/ips/tif.txt
 #   @id             3rdparty_hagezi_threat_intelligence_ipset
 #   @uuid           3a43bc64-4409-32a4-bc29-61afb1182bd3
-#   @updated        Tue Dec 08 20:14:18 UTC 2026
+#   @updated        Wed Dec 09 04:46:45 UTC 2026
 #   @entries        35,093 ips
 #                   1,243 subnets
 #                   30,484 lines
