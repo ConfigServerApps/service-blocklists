@@ -5,10 +5,10 @@
 #   @source         https://blocklist.configserver.dev/
 #   @id             privacy_colocrossing_hostpapa_ipset
 #   @uuid           10aa1c2b-bb21-3432-8c76-ebd4afdb0336
-#   @updated        Tue Dec 08 12:21:37 UTC 2026
-#   @entries        1,533,463 ips
-#                   353 subnets
-#                   353 lines
+#   @updated        Wed Dec 09 13:19:09 UTC 2026
+#   @entries        1,532,439 ips
+#                   352 subnets
+#                   352 lines
 #   @asn            AS36352, AS394738
 #   @expires        4 hours
 #   @category       Uncategorized
@@ -247,7 +247,6 @@
 173.240.154.0/23
 173.240.156.0/23
 173.254.192.0/18
-179.63.152.0/22
 179.63.184.0/21
 185.121.152.0/24
 185.174.100.0/22

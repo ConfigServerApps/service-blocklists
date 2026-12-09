@@ -5,10 +5,10 @@
 #   @source         https://blocklist.configserver.dev/
 #   @id             isp_sprint_ipset
 #   @uuid           2bdab4b3-4e73-39a5-887f-d74798d7c94e
-#   @updated        Tue Dec 08 12:40:09 UTC 2026
-#   @entries        9,675,679 ips
-#                   675 subnets
-#                   675 lines
+#   @updated        Wed Dec 09 13:41:33 UTC 2026
+#   @entries        9,675,166 ips
+#                   673 subnets
+#                   673 lines
 #   @asn            AS1239, AS7421, AS1802, AS150389, AS3643
 #                   AS1790, AS1803, AS1806, AS6177, AS1791
 #                   AS1794, AS1799, AS1793, AS1805, AS4999
@@ -193,7 +193,6 @@
 66.90.120.0/24
 66.90.124.0/24
 66.247.0.0/16
-66.251.158.0/23
 67.43.40.0/23
 67.159.6.0/23
 67.159.8.0/23
@@ -670,7 +669,6 @@
 2600::/28
 2605:5fc0::/28
 2606:2d40::/32
-2606:97c0::/32
 2801:154::/42
 2a02:bf8::/32
 2a03:7940::/32

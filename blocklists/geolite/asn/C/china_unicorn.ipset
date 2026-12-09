@@ -5,10 +5,10 @@
 #   @source         None
 #   @id             geolite_asn_C_china_unicorn_ipset
 #   @uuid           6cd2c7eb-7fc9-30ec-b814-6f9ddafd687d
-#   @updated        Tue Dec 08 12:51:14 UTC 2026
-#   @entries        71,308,903 ips
-#                   12,359 subnets
-#                   12,359 lines
+#   @updated        Wed Dec 09 13:58:09 UTC 2026
+#   @entries        71,308,904 ips
+#                   12,360 subnets
+#                   12,360 lines
 #   @asn            AS4837, AS10099, AS10206, AS133118, AS133119
 #                   AS134542, AS134543, AS135061, AS136958, AS136959
 #                   AS137539, AS138421, AS140979, AS152120, AS17621
@@ -3862,6 +3862,7 @@
 2403:a200:a1ff::/48
 2403:a200:a2ff::/48
 2403:e7c0:3::/48
+2404:4540::/48
 2404:6500:dcb3::/48
 2404:7600:101::/48
 2404:c940::/48

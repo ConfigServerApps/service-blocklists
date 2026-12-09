@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec  8 12:49:44 UTC 2026
-#   @entries        549,328 ips
-#                   294 subnets
-#                   294 lines
+#   @updated        Wed Dec  9 13:55:50 UTC 2026
+#   @entries        549,330 ips
+#                   296 subnets
+#                   296 lines
 #   @country        Trinidad Tobago (TT)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -252,7 +252,9 @@
 2803:c0d0::/32
 2803:c1d0::/32
 2803:cd80::/32
-2a02:26f7:f700::/48
+2a02:26f7:f700:4000::/64
+2a02:26f7:f700:4d80::/62
+2a02:26f7:f700:4d84::/63
 2a02:26f7:f701:4000::/64
 2a02:26f7:f702:4000::/64
 2a02:26f7:f702:4d80::/62

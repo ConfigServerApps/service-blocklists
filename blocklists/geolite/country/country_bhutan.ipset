@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec  8 12:49:00 UTC 2026
-#   @entries        54,401 ips
-#                   260 subnets
-#                   260 lines
+#   @updated        Wed Dec  9 13:54:34 UTC 2026
+#   @entries        54,337 ips
+#                   259 subnets
+#                   259 lines
 #   @country        Bhutan (BT)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -115,7 +115,6 @@
 146.75.214.44/31
 149.126.9.128/29
 150.228.178.0/23
-154.30.29.192/26
 157.10.120.0/21
 157.10.128.0/23
 157.10.136.0/21

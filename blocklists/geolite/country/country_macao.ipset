@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec  8 12:49:28 UTC 2026
-#   @entries        379,289 ips
-#                   745 subnets
-#                   745 lines
+#   @updated        Wed Dec  9 13:55:24 UTC 2026
+#   @entries        379,033 ips
+#                   744 subnets
+#                   744 lines
 #   @country        Macao (MO)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -42,7 +42,6 @@
 60.246.0.0/16
 62.197.154.0/24
 74.119.64.0/21
-82.152.142.0/24
 84.252.92.0/24
 103.5.218.0/23
 103.43.108.0/22
@@ -750,6 +749,7 @@
 2a0b:4e07:3:4460::/60
 2a0c:9a40:9205::/48
 2a0e:97c0:7d7::/48
+2a0f:1cc5:402::/48
 2a0f:1cc5:7b0::/44
 2a0f:1cc5:450e::/48
 2a0f:6280:1d10::/44
@@ -760,4 +760,3 @@
 2a14:60c7:8051::/48
 2a14:60c7:8052::/47
 2a14:60c7:8054::/48
-2a14:7581:fbf0::/44

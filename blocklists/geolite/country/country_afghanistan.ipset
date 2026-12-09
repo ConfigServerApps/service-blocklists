@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec  8 12:48:54 UTC 2026
-#   @entries        185,836 ips
-#                   733 subnets
-#                   733 lines
+#   @updated        Wed Dec  9 13:54:24 UTC 2026
+#   @entries        185,772 ips
+#                   732 subnets
+#                   732 lines
 #   @country        Afghanistan (AF)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -203,7 +203,6 @@
 146.75.214.38/31
 149.54.0.0/17
 152.36.192.0/19
-154.30.28.0/26
 154.57.200.0/24
 154.57.203.0/24
 154.57.204.0/23

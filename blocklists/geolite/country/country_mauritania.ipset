@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec  8 12:49:29 UTC 2026
-#   @entries        58,420 ips
-#                   167 subnets
-#                   167 lines
+#   @updated        Wed Dec  9 13:55:24 UTC 2026
+#   @entries        58,356 ips
+#                   166 subnets
+#                   166 lines
 #   @country        Mauritania (MR)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -87,7 +87,6 @@
 146.75.182.46/31
 146.75.210.46/31
 153.67.62.0/23
-154.30.27.128/26
 159.26.127.104/30
 160.225.255.0/24
 162.120.131.67/32

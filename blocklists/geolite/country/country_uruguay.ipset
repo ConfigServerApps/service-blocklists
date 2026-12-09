@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec  8 12:49:57 UTC 2026
-#   @entries        2,491,798 ips
-#                   432 subnets
-#                   432 lines
+#   @updated        Wed Dec  9 13:56:13 UTC 2026
+#   @entries        2,491,797 ips
+#                   431 subnets
+#                   431 lines
 #   @country        Uruguay (UY)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -387,8 +387,7 @@
 2803:dd90::/32
 2803:f120::/32
 2a01:ce90:b000::/36
-2a02:26f7:d880:4000::/64
-2a02:26f7:d880:4e80::/64
+2a02:26f7:d880::/48
 2a02:26f7:d881:4000::/64
 2a02:26f7:d884:4000::/64
 2a02:26f7:d884:4e80::/64

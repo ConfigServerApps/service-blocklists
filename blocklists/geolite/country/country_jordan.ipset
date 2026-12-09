@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec  8 12:49:24 UTC 2026
-#   @entries        666,556 ips
-#                   634 subnets
-#                   634 lines
+#   @updated        Wed Dec  9 13:55:16 UTC 2026
+#   @entries        666,557 ips
+#                   633 subnets
+#                   633 lines
 #   @country        Jordan (JO)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -161,8 +161,7 @@
 104.28.130.89/32
 104.28.130.90/31
 104.28.130.92/30
-104.28.131.85/32
-104.28.131.86/31
+104.28.131.84/30
 104.28.131.88/30
 104.28.136.204/32
 104.28.138.113/32

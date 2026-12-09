@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec  8 12:49:24 UTC 2026
-#   @entries        282,580 ips
-#                   382 subnets
-#                   382 lines
+#   @updated        Wed Dec  9 13:55:16 UTC 2026
+#   @entries        282,578 ips
+#                   380 subnets
+#                   380 lines
 #   @country        Jamaica (JM)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -325,9 +325,7 @@
 2a02:26f7:bdc0:4800::/62
 2a02:26f7:bdc0:4804::/64
 2a02:26f7:bdc1:4000::/64
-2a02:26f7:bdc2:4000::/64
-2a02:26f7:bdc2:4800::/62
-2a02:26f7:bdc2:4804::/64
+2a02:26f7:bdc2::/48
 2a02:26f7:bdc3:4000::/64
 2a02:26f7:bdc4:4000::/64
 2a02:26f7:bdc4:4800::/62

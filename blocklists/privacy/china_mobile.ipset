@@ -5,10 +5,10 @@
 #   @source         https://blocklist.configserver.dev/
 #   @id             privacy_china_mobile_ipset
 #   @uuid           80032055-9a34-36f4-aca3-50da4f85f491
-#   @updated        Tue Dec 08 12:09:04 UTC 2026
-#   @entries        45,653,431 ips
-#                   755 subnets
-#                   755 lines
+#   @updated        Wed Dec 09 13:06:51 UTC 2026
+#   @entries        45,653,435 ips
+#                   759 subnets
+#                   759 lines
 #   @asn            AS9808, AS134810, AS131486, AS131516, AS135629
 #                   AS137718, AS58453, AS58807, AS10212, AS132510
 #                   AS56048, AS209141, AS56040, AS56046, AS56041
@@ -625,8 +625,11 @@
 2402:9f80::/32
 2402:db40::/32
 2402:e880::/32
+2402:f140:ff20::/48
+2402:f140:ff21::/48
 2402:f140:ff22::/48
 2402:f140:ff23::/48
+2402:f140:ff24::/48
 2403:1d80::/48
 2403:1ec0::/32
 2403:4c80::/48
@@ -776,4 +779,5 @@
 240a:42f8::/31
 240a:42fa::/31
 240f:c000::/24
+2602:f2dc:e5::/48
 2a0a:dbc0::/29

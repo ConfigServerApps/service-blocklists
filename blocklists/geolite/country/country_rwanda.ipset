@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec  8 12:49:39 UTC 2026
-#   @entries        317,846 ips
-#                   221 subnets
-#                   221 lines
+#   @updated        Wed Dec  9 13:55:43 UTC 2026
+#   @entries        317,782 ips
+#                   220 subnets
+#                   220 lines
 #   @country        Rwanda (RW)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -102,7 +102,6 @@
 146.75.185.164/31
 146.75.198.24/31
 146.75.224.28/31
-154.30.24.0/26
 154.68.64.0/18
 154.113.23.64/29
 154.113.23.72/31

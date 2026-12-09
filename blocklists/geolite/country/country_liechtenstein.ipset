@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec  8 12:49:26 UTC 2026
-#   @entries        108,229 ips
-#                   499 subnets
-#                   499 lines
+#   @updated        Wed Dec  9 13:55:20 UTC 2026
+#   @entries        108,231 ips
+#                   501 subnets
+#                   501 lines
 #   @country        Liechtenstein (LI)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -432,7 +432,9 @@
 2a00:da60::/29
 2a00:f8c0::/32
 2a02:380::/31
-2a02:26f7:ba40::/46
+2a02:26f7:ba40:4000::/64
+2a02:26f7:ba40:cb40::/63
+2a02:26f7:ba41:4000::/64
 2a02:26f7:ba44:4000::/64
 2a02:26f7:ba44:cb40::/63
 2a02:26f7:ba45:4000::/64

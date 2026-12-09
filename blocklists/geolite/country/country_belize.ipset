@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec  8 12:49:00 UTC 2026
-#   @entries        122,433 ips
-#                   313 subnets
-#                   313 lines
+#   @updated        Wed Dec  9 13:54:34 UTC 2026
+#   @entries        122,435 ips
+#                   315 subnets
+#                   315 lines
 #   @country        Belize (BZ)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -249,7 +249,9 @@
 2a02:26f7:c040:cfc0::/62
 2a02:26f7:c040:cfc4::/63
 2a02:26f7:c041:4000::/64
-2a02:26f7:c042::/48
+2a02:26f7:c042:4000::/64
+2a02:26f7:c042:cfc0::/62
+2a02:26f7:c042:cfc4::/63
 2a02:26f7:c043:4000::/64
 2a02:26f7:c048:4000::/64
 2a02:26f7:c048:cfc0::/62

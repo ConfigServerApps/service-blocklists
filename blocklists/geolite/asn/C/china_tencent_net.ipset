@@ -5,7 +5,7 @@
 #   @source         None
 #   @id             geolite_asn_C_china_tencent_net_ipset
 #   @uuid           2c3a7a6d-3f12-38da-9645-014fb9f444b0
-#   @updated        Tue Dec 08 12:51:12 UTC 2026
+#   @updated        Wed Dec 09 13:58:06 UTC 2026
 #   @entries        8,682,141 ips
 #                   777 subnets
 #                   777 lines
@@ -738,7 +738,7 @@
 240d:c010:1fc::/46
 240d:c010:200::/47
 240d:c010:202::/48
-240d:c010:209::/48
+240d:c010:208::/47
 240d:c010:20::/44
 240d:c010:20f::/48
 240d:c010:31::/48

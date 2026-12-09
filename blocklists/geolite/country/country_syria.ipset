@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec  8 12:49:42 UTC 2026
-#   @entries        1,319,182 ips
-#                   404 subnets
-#                   404 lines
+#   @updated        Wed Dec  9 13:55:48 UTC 2026
+#   @entries        1,319,118 ips
+#                   403 subnets
+#                   403 lines
 #   @country        Syria (SY)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -158,7 +158,6 @@
 145.249.64.0/19
 150.228.106.0/23
 153.56.181.0/24
-154.30.30.128/26
 159.26.127.160/30
 159.200.234.0/23
 162.19.214.253/32

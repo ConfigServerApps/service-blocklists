@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec  8 12:48:54 UTC 2026
-#   @entries        14,283 ips
-#                   147 subnets
-#                   147 lines
+#   @updated        Wed Dec  9 13:54:24 UTC 2026
+#   @entries        13,003 ips
+#                   145 subnets
+#                   145 lines
 #   @country        Anguilla (AI)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -23,8 +23,6 @@
 67.215.79.54/31
 69.57.224.0/24
 69.57.226.0/23
-69.57.234.0/24
-69.57.248.0/22
 76.76.176.0/22
 90.96.184.206/32
 104.28.8.13/32

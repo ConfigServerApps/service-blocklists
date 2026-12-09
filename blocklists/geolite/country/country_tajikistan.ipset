@@ -5,8 +5,8 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec  8 12:49:43 UTC 2026
-#   @entries        98,207 ips
+#   @updated        Wed Dec  9 13:55:49 UTC 2026
+#   @entries        98,399 ips
 #                   277 subnets
 #                   277 lines
 #   @country        Tajikistan (TJ)
@@ -16,6 +16,7 @@
 #   No description provided
 # #
 
+5.34.242.0/24
 37.98.152.0/21
 45.15.177.12/30
 45.15.177.76/30
@@ -117,7 +118,6 @@
 146.75.160.142/31
 150.228.206.0/23
 153.56.136.0/24
-154.30.28.128/26
 154.61.173.0/24
 156.246.166.0/23
 158.46.184.0/23
