@@ -5,10 +5,10 @@
 #   @source         None
 #   @id             geolite_asn_P_palo_alto_networks_ipset
 #   @uuid           594d0beb-bea9-314d-8dc8-8c9d1e321ce0
-#   @updated        Thu Dec 10 16:42:13 UTC 2026
-#   @entries        14,596 ips
-#                   45 subnets
-#                   45 lines
+#   @updated        Fri Dec 11 17:35:32 UTC 2026
+#   @entries        15,108 ips
+#                   47 subnets
+#                   47 lines
 #   @asn            AS54538, AS64280, AS2763, AS396421
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -41,9 +41,11 @@
 144.125.209.0/24
 144.125.211.0/24
 147.185.136.0/24
+153.72.119.0/24
 153.72.209.0/24
 154.59.123.0/24
 154.59.126.0/24
+156.151.197.0/24
 165.85.144.0/23
 165.85.149.0/24
 165.85.151.0/24

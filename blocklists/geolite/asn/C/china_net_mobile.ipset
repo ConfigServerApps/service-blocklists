@@ -5,10 +5,10 @@
 #   @source         None
 #   @id             geolite_asn_C_china_net_mobile_ipset
 #   @uuid           faa454f5-0fb2-35dc-8b4d-210d9df65d95
-#   @updated        Thu Dec 10 16:41:24 UTC 2026
-#   @entries        22,833,987 ips
-#                   5,401 subnets
-#                   5,401 lines
+#   @updated        Fri Dec 11 17:34:39 UTC 2026
+#   @entries        22,833,731 ips
+#                   5,403 subnets
+#                   5,403 lines
 #   @asn            AS9808, AS24400, AS24444, AS38019, AS24547
 #                   AS24445, AS24311
 #   @expires        6 hours
@@ -2498,7 +2498,9 @@
 183.240.41.0/24
 183.240.46.0/23
 183.240.48.0/20
-183.240.64.0/21
+183.240.64.0/24
+183.240.66.0/23
+183.240.68.0/22
 183.240.72.0/22
 183.240.76.0/23
 183.240.78.0/24

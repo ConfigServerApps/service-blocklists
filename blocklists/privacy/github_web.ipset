@@ -5,10 +5,10 @@
 #   @source         https://blocklist.configserver.dev/
 #   @id             privacy_github_web_ipset
 #   @uuid           7f115707-9d27-30a9-9f20-40108de7006c
-#   @updated        Thu Dec 10 16:01:51 UTC 2026
-#   @entries        11,412 ips
-#                   70 subnets
-#                   102 lines
+#   @updated        Fri Dec 11 16:59:04 UTC 2026
+#   @entries        11,476 ips
+#                   74 subnets
+#                   106 lines
 #   @expires        4 hours
 #   @category       Uncategorized
 #
@@ -107,7 +107,11 @@
 172.130.99.48/28
 172.130.153.16/28
 172.130.201.80/28
+172.131.120.80/28
+172.134.53.0/28
+172.134.120.128/28
 172.139.64.112/28
+172.170.96.144/28
 172.182.252.130
 172.182.252.133
 172.194.155.208/28

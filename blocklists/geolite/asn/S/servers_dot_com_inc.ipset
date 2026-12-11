@@ -5,10 +5,10 @@
 #   @source         None
 #   @id             geolite_asn_S_servers_dot_com_inc_ipset
 #   @uuid           4778f4be-7daf-3f30-8c4e-a90dc6448f15
-#   @updated        Thu Dec 10 16:42:25 UTC 2026
-#   @entries        514,324 ips
-#                   386 subnets
-#                   386 lines
+#   @updated        Fri Dec 11 17:35:45 UTC 2026
+#   @entries        515,348 ips
+#                   389 subnets
+#                   389 lines
 #   @asn            AS7979
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -144,6 +144,9 @@
 153.75.57.0/24
 153.75.58.0/24
 153.75.62.0/24
+153.78.128.0/23
+153.78.130.0/24
+153.78.132.0/24
 153.78.253.0/24
 153.78.254.0/23
 154.13.221.0/24

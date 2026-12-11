@@ -5,10 +5,10 @@
 #   @source         None
 #   @id             geolite_asn_N_namecheap_ipset
 #   @uuid           256a444b-17a9-3c96-95fd-d6d6be833532
-#   @updated        Thu Dec 10 16:42:07 UTC 2026
-#   @entries        83,971 ips
-#                   34 subnets
-#                   34 lines
+#   @updated        Fri Dec 11 17:35:26 UTC 2026
+#   @entries        86,275 ips
+#                   38 subnets
+#                   38 lines
 #   @asn            AS22612
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -23,6 +23,10 @@
 69.57.160.0/22
 104.207.64.0/19
 104.219.248.0/22
+153.79.225.0/24
+153.79.226.0/23
+153.79.228.0/22
+153.79.232.0/23
 153.79.247.0/24
 153.79.248.0/21
 159.198.32.0/20

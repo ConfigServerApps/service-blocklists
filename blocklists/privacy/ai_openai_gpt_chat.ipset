@@ -5,10 +5,10 @@
 #   @source         https://blocklist.configserver.dev/
 #   @id             privacy_ai_openai_gpt_chat_ipset
 #   @uuid           220cd78d-2085-3f93-956d-48a39e1af6b7
-#   @updated        Thu Dec 10 15:41:45 UTC 2026
-#   @entries        71,376 ips
-#                   339 subnets
-#                   339 lines
+#   @updated        Fri Dec 11 16:42:14 UTC 2026
+#   @entries        71,344 ips
+#                   338 subnets
+#                   338 lines
 #   @expires        4 hours
 #   @category       Uncategorized
 #
@@ -29,7 +29,6 @@
 4.201.52.48/28
 4.201.58.144/28
 4.201.67.32/28
-4.201.67.144/28
 4.201.102.32/27
 4.201.102.96/28
 4.201.232.64/28
@@ -121,7 +120,7 @@
 20.189.206.112/28
 20.192.5.176/28
 20.194.1.0/28
-20.195.206.224/27
+20.195.206.224/28
 20.196.92.176/28
 20.196.213.160/28
 20.197.251.144/28

@@ -5,10 +5,10 @@
 #   @source         None
 #   @id             geolite_asn_F_facebook_ipset
 #   @uuid           afbb53ee-6225-38d8-989a-689b1765e5b3
-#   @updated        Thu Dec 10 16:41:48 UTC 2026
-#   @entries        479,275 ips
-#                   123 subnets
-#                   123 lines
+#   @updated        Fri Dec 11 17:35:05 UTC 2026
+#   @entries        479,276 ips
+#                   124 subnets
+#                   124 lines
 #   @asn            AS32934, AS63293, AS54115
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -139,3 +139,4 @@
 2c0f:ef78:5::/48
 2c0f:ef78:9::/48
 2c0f:ef78:c::/47
+2c0f:ef78:e::/48

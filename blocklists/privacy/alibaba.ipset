@@ -5,10 +5,10 @@
 #   @source         https://blocklist.configserver.dev/
 #   @id             privacy_alibaba_ipset
 #   @uuid           2adb4568-db20-33bf-acfd-c9621d04eda6
-#   @updated        Thu Dec 10 15:42:24 UTC 2026
-#   @entries        23,968,919 ips
-#                   214 subnets
-#                   214 lines
+#   @updated        Fri Dec 11 16:42:58 UTC 2026
+#   @entries        23,969,943 ips
+#                   215 subnets
+#                   215 lines
 #   @asn            AS37963, AS45102, AS24429, AS134963
 #   @expires        4 hours
 #   @category       Uncategorized
@@ -173,6 +173,7 @@
 195.14.130.0/24
 195.14.154.0/24
 195.14.157.0/24
+196.250.200.0/22
 198.11.128.0/18
 199.190.46.0/24
 202.6.94.0/24

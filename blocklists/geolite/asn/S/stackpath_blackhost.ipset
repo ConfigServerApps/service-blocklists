@@ -5,10 +5,10 @@
 #   @source         None
 #   @id             geolite_asn_S_stackpath_blackhost_ipset
 #   @uuid           95578599-7c46-3c63-b355-138ec448d5fe
-#   @updated        Thu Dec 10 16:42:30 UTC 2026
-#   @entries        7,942 ips
-#                   27 subnets
-#                   27 lines
+#   @updated        Fri Dec 11 17:35:49 UTC 2026
+#   @entries        7,686 ips
+#                   26 subnets
+#                   26 lines
 #   @asn            AS12989, AS67211
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -21,7 +21,6 @@
 43.240.150.0/24
 43.255.81.0/24
 45.12.60.0/24
-64.22.82.0/24
 79.182.16.0/24
 79.182.20.0/24
 86.54.28.0/22

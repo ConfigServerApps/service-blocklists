@@ -5,10 +5,10 @@
 #   @source         None
 #   @id             geolite_asn_S_shodan_io_ipset
 #   @uuid           7389e625-927e-39ad-919b-450a2f4936ae
-#   @updated        Thu Dec 10 16:42:27 UTC 2026
-#   @entries        3,284,244 ips
-#                   223 subnets
-#                   223 lines
+#   @updated        Fri Dec 11 17:35:47 UTC 2026
+#   @entries        3,283,988 ips
+#                   222 subnets
+#                   222 lines
 #   @asn            AS10439, AS14061, AS12989
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -31,7 +31,6 @@
 45.12.60.0/24
 45.55.0.0/16
 46.101.0.0/16
-64.22.82.0/24
 64.23.128.0/17
 64.225.0.0/17
 64.226.64.0/18
