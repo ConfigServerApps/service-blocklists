@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 11 17:32:27 UTC 2026
-#   @entries        2,647,519 ips
-#                   1,569 subnets
-#                   1,569 lines
+#   @updated        Sat Dec 12 16:32:26 UTC 2026
+#   @entries        2,647,535 ips
+#                   1,571 subnets
+#                   1,571 lines
 #   @country        Slovenia (SI)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -1035,6 +1035,8 @@
 208.127.252.188/31
 208.127.252.190/32
 208.167.192.72/29
+208.167.193.192/29
+208.167.199.16/29
 209.16.140.0/22
 209.16.152.0/22
 209.206.3.128/25

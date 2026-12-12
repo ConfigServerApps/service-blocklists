@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 11 17:32:06 UTC 2026
-#   @entries        679,219 ips
-#                   441 subnets
-#                   441 lines
+#   @updated        Sat Dec 12 16:32:10 UTC 2026
+#   @entries        679,235 ips
+#                   443 subnets
+#                   443 lines
 #   @country        Malta (MT)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -312,6 +312,8 @@
 195.245.251.0/24
 200.162.144.0/24
 208.167.192.88/29
+208.167.193.208/29
+208.167.199.80/29
 212.56.128.0/19
 212.65.96.0/19
 212.115.172.136/30

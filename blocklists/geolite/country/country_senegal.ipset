@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 11 17:32:27 UTC 2026
-#   @entries        416,393 ips
-#                   247 subnets
-#                   247 lines
+#   @updated        Sat Dec 12 16:32:26 UTC 2026
+#   @entries        416,906 ips
+#                   250 subnets
+#                   250 lines
 #   @country        Senegal (SN)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -32,6 +32,8 @@
 69.84.203.192/26
 74.118.126.200/30
 74.244.84.0/23
+74.245.19.0/24
+74.245.20.0/24
 79.135.105.152/29
 80.15.245.0/24
 85.255.21.240/28
@@ -177,6 +179,7 @@
 2001:43fe:c800::/48
 2400:cb00:147::/48
 2401:3620:232:cf::/64
+2605:59c0:5041::/48
 2605:59c0:5c00::/38
 2605:59c8:5400::/40
 2606:40:f1:1000::/54

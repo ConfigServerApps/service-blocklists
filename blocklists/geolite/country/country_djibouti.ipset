@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 11 17:31:34 UTC 2026
-#   @entries        58,417 ips
-#                   164 subnets
-#                   164 lines
+#   @updated        Sat Dec 12 16:31:46 UTC 2026
+#   @entries        58,930 ips
+#                   167 subnets
+#                   167 lines
 #   @country        Djibouti (DJ)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -21,6 +21,8 @@
 63.220.197.58/31
 63.246.41.192/26
 74.118.126.44/30
+74.245.21.0/24
+74.245.22.0/24
 87.81.254.216/31
 90.96.179.217/32
 94.192.64.216/31
@@ -127,6 +129,7 @@
 2600:70ff:d83e::/48
 2600:70ff:d840::/48
 2605:59c0:1400::/40
+2605:59c0:5042::/48
 2605:59c8:5800::/38
 2606:40:a9:a400::/54
 2606:40:230e::/54

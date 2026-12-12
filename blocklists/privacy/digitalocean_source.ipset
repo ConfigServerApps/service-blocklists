@@ -5,10 +5,10 @@
 #   @source         https://blocklist.configserver.dev/
 #   @id             privacy_digitalocean_source_ipset
 #   @uuid           5a60c616-13fc-3996-bc28-f3ef852f3592
-#   @updated        Fri Dec 11 16:58:17 UTC 2026
-#   @entries        3,160,981 ips
-#                   338 subnets
-#                   338 lines
+#   @updated        Sat Dec 12 16:08:09 UTC 2026
+#   @entries        3,162,005 ips
+#                   339 subnets
+#                   339 lines
 #   @expires        4 hours
 #   @category       Uncategorized
 #
@@ -159,6 +159,7 @@
 168.144.0.0/17
 168.144.128.0/18
 168.144.192.0/21
+168.144.200.0/22
 168.144.208.0/20
 168.144.228.0/22
 168.144.232.0/21

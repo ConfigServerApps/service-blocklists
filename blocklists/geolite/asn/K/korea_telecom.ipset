@@ -5,10 +5,10 @@
 #   @source         None
 #   @id             geolite_asn_K_korea_telecom_ipset
 #   @uuid           920b9401-3747-37f3-95cd-73aeb22cea07
-#   @updated        Fri Dec 11 17:35:22 UTC 2026
-#   @entries        46,441,495 ips
-#                   5,641 subnets
-#                   5,641 lines
+#   @updated        Sat Dec 12 16:34:15 UTC 2026
+#   @entries        46,440,983 ips
+#                   5,640 subnets
+#                   5,640 lines
 #   @asn            AS4766, AS45400, AS4040
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -924,7 +924,6 @@
 104.253.103.0/24
 104.253.127.0/24
 109.65.16.0/23
-109.66.28.0/23
 109.66.90.0/23
 109.66.168.0/21
 109.66.234.0/23

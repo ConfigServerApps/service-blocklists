@@ -5,7 +5,7 @@
 #   @source         https://my.pingdom.com/probes/ipv4 | https://my.pingdom.com/probes/ipv6
 #   @id             privacy_pingdom_ipset
 #   @uuid           b5c33ba7-0bce-3d84-b803-c055dbe15e0f
-#   @updated        Fri Dec 11 17:04:18 UTC 2026
+#   @updated        Sat Dec 12 16:11:55 UTC 2026
 #   @entries        210 ips
 #                   1 subnets
 #                   209 lines

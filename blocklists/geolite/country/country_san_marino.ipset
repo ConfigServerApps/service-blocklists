@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 11 17:32:27 UTC 2026
-#   @entries        40,494 ips
-#                   186 subnets
-#                   186 lines
+#   @updated        Sat Dec 12 16:32:26 UTC 2026
+#   @entries        40,510 ips
+#                   187 subnets
+#                   187 lines
 #   @country        San Marino (SM)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -125,6 +125,7 @@
 194.183.78.0/23
 194.183.80.0/20
 203.31.217.0/24
+208.167.201.64/28
 209.206.29.224/28
 217.172.200.0/21
 2001:470:b:3fd::/64

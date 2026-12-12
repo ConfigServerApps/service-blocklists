@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 11 17:32:53 UTC 2026
-#   @entries        155,671 ips
-#                   243 subnets
-#                   243 lines
+#   @updated        Sat Dec 12 16:32:44 UTC 2026
+#   @entries        155,927 ips
+#                   244 subnets
+#                   244 lines
 #   @country        United States Virgin Islands (VI)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -26,6 +26,7 @@
 24.41.150.0/23
 24.41.213.0/24
 24.41.242.0/24
+24.42.3.0/24
 24.54.232.0/24
 24.55.69.0/24
 24.55.160.0/24

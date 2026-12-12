@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 11 17:31:27 UTC 2026
-#   @entries        1,135,146 ips
-#                   1,407 subnets
-#                   1,407 lines
+#   @updated        Sat Dec 12 16:31:41 UTC 2026
+#   @entries        1,135,162 ips
+#                   1,409 subnets
+#                   1,409 lines
 #   @country        Cyprus (CY)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -756,6 +756,8 @@
 203.188.190.0/24
 204.155.251.170/32
 208.167.192.40/29
+208.167.193.160/29
+208.167.199.48/29
 209.206.4.0/24
 212.14.67.200/29
 212.14.90.120/29

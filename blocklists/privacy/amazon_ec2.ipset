@@ -5,10 +5,10 @@
 #   @source         https://ip-ranges.amazonaws.com/ip-ranges.json
 #   @id             privacy_amazon_ec2_ipset
 #   @uuid           8d68f156-5dad-39a6-83ee-bd1a62e6fd09
-#   @updated        Fri Dec 11 16:42:19 UTC 2026
-#   @entries        80,268,349 ips
-#                   712 subnets
-#                   719 lines
+#   @updated        Sat Dec 12 15:54:18 UTC 2026
+#   @entries        80,333,885 ips
+#                   713 subnets
+#                   720 lines
 #   @expires        6 hours
 #   @category       Privacy
 #
@@ -515,6 +515,7 @@
 56.136.0.0/15
 56.155.0.0/16
 56.228.0.0/16
+56.244.0.0/16
 57.180.0.0/14
 63.32.0.0/14
 63.176.0.0/12

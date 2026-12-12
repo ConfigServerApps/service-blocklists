@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 11 17:32:54 UTC 2026
-#   @entries        16,186 ips
-#                   293 subnets
-#                   293 lines
+#   @updated        Sat Dec 12 16:32:45 UTC 2026
+#   @entries        16,442 ips
+#                   294 subnets
+#                   294 lines
 #   @country        Vanuatu (VU)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -42,6 +42,7 @@
 103.101.192.0/24
 103.103.61.154/31
 103.103.61.156/31
+103.125.232.0/24
 103.226.22.0/23
 104.28.15.88/31
 104.28.15.90/32
@@ -257,7 +258,7 @@
 2a07:d883:440::/42
 2a07:d883:480::/41
 2a07:d883:500::/40
-2a07:d883:706::/47
+2a07:d883:707::/48
 2a07:d883:708::/45
 2a07:d883:710::/44
 2a07:d883:720::/43

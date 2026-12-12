@@ -5,7 +5,7 @@
 #   @source         https://ip-ranges.amazonaws.com/ip-ranges.json
 #   @id             privacy_amazon_aws_ipset
 #   @uuid           0dad23a4-276f-3f28-9f0b-3d543e375f70
-#   @updated        Fri Dec 11 16:42:16 UTC 2026
+#   @updated        Sat Dec 12 15:54:16 UTC 2026
 #   @entries        101,981,897 ips
 #                   1,617 subnets
 #                   1,764 lines

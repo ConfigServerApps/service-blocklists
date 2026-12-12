@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 11 17:32:53 UTC 2026
-#   @entries        15,303 ips
-#                   116 subnets
-#                   116 lines
+#   @updated        Sat Dec 12 16:32:44 UTC 2026
+#   @entries        15,319 ips
+#                   117 subnets
+#                   117 lines
 #   @country        Vatican City Holy See (VA)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -58,6 +58,7 @@
 193.43.102.0/23
 193.43.128.0/22
 195.123.237.55/32
+208.167.201.80/28
 212.77.0.0/19
 2001:470:d:b7::/64
 2001:470:19:10::/64
