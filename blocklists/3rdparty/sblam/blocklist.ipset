@@ -5,10 +5,10 @@
 #   @source         https://sblam.com/blacklist.txt
 #   @id             3rdparty_sblam_blocklist_ipset
 #   @uuid           ff6dd157-e447-37cf-9e44-7134fb901680
-#   @updated        Fri Dec 11 05:18:21 UTC 2026
-#   @entries        0 ips
-#                   0 subnets
-#                   0 lines
+#   @updated        Sat Dec 12 01:16:24 UTC 2026
+#   @entries        4,294,967,296 ips
+#                   1 subnets
+#                   9 lines
 #   @expires        4 hours
 #   @category       3rdParty
 #
@@ -32,3 +32,12 @@
 #   environment requirements.
 # #
 
+0.0.0.0/0
+</body>
+</html>
+<body>
+<center><h1>410
+<head><title>410
+<html>
+Gone</h1></center>
+Gone</title></head>

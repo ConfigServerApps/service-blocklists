@@ -5,7 +5,7 @@
 #   @source         https://raw.githubusercontent.com/bitwire-it/ipblocklist/main/inbound.txt
 #   @id             3rdparty_bitwire_inbound_ipset
 #   @uuid           21b38f33-9108-3a6f-9f11-a7488d001146
-#   @updated        Fri Dec 11 05:13:56 UTC 2026
+#   @updated        Sat Dec 12 01:11:35 UTC 2026
 #   @entries        23,678,089 ips
 #                   269,621 subnets
 #                   4,043,702 lines
