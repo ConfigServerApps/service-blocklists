@@ -5,10 +5,10 @@
 #   @source         https://iplists.firehol.org/files/cybercrime.ipset
 #   @id             3rdparty_firehol_cybercrime_ipset
 #   @uuid           0ed566eb-4d6c-3794-9727-282a6cc32127
-#   @updated        Sat Dec 12 19:24:16 UTC 2026
-#   @entries        552 ips
+#   @updated        Sun Dec 13 08:33:17 UTC 2026
+#   @entries        553 ips
 #                   1 subnets
-#                   551 lines
+#                   552 lines
 #   @expires        4 hours
 #   @category       3rdParty
 #
@@ -205,6 +205,7 @@
 47.129.151.72
 47.246.171.154
 47.246.171.218
+48.202.189.21
 48.210.67.42
 48.210.67.80
 51.20.127.28
