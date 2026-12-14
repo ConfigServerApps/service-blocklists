@@ -5,7 +5,7 @@
 #   @source         https://view.sentinel.turris.cz/greylist-data/greylist-latest.csv
 #   @id             3rdparty_sentinel_turris_greylist_ipset
 #   @uuid           59b4c9ab-a8a6-3781-8dc1-c7d22dc974ab
-#   @updated        Mon Dec 14 03:10:11 UTC 2026
+#   @updated        Mon Dec 14 20:34:14 UTC 2026
 #   @entries        10,816 ips
 #                   407 subnets
 #                   10,222 lines

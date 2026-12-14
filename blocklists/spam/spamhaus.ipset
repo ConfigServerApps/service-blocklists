@@ -5,10 +5,10 @@
 #   @source         https://www.spamhaus.org/drop/drop.txt
 #   @id             spam_spamhaus_ipset
 #   @uuid           58ac5de8-785d-356a-ab2b-8be8960e311b
-#   @updated        Mon Dec 14 03:10:14 UTC 2026
-#   @entries        15,120,896 ips
-#                   1,622 subnets
-#                   1,622 lines
+#   @updated        Mon Dec 14 20:34:16 UTC 2026
+#   @entries        15,120,640 ips
+#                   1,621 subnets
+#                   1,621 lines
 #   @expires        6 hours
 #   @category       Spam
 #
@@ -436,7 +436,6 @@
 94.26.88.0/24
 94.26.105.0/24
 94.26.106.0/24
-94.74.164.0/24
 94.154.40.0/24
 94.154.43.0/24
 94.154.46.0/24
