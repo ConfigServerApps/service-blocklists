@@ -5,10 +5,10 @@
 #   @source         https://blocklist.configserver.dev/
 #   @id             privacy_twitter_x_ipset
 #   @uuid           91063083-a070-366f-9e33-fc5c7619e8a2
-#   @updated        Sun Dec 13 14:56:09 UTC 2026
-#   @entries        49,157 ips
-#                   22 subnets
-#                   22 lines
+#   @updated        Mon Dec 14 16:38:51 UTC 2026
+#   @entries        49,158 ips
+#                   23 subnets
+#                   23 lines
 #   @asn            AS13414, AS63179, AS35995, AS54888
 #   @expires        4 hours
 #   @category       Uncategorized
@@ -37,4 +37,5 @@
 2606:1f80::/32
 2606:ec80:10::/44
 2606:ec80:50::/44
+2606:ec80:60::/44
 2a04:9d40::/29
