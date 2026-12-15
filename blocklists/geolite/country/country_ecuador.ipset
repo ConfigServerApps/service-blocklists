@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Mon Dec 14 17:06:53 UTC 2026
-#   @entries        2,895,797 ips
-#                   1,363 subnets
-#                   1,363 lines
+#   @updated        Tue Dec 15 21:26:23 UTC 2026
+#   @entries        2,896,565 ips
+#                   1,365 subnets
+#                   1,365 lines
 #   @country        Ecuador (EC)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -91,6 +91,7 @@
 45.80.196.0/22
 45.135.54.128/26
 45.150.84.0/24
+45.150.86.0/24
 45.161.32.0/22
 45.162.72.0/22
 45.163.204.0/22
@@ -766,6 +767,7 @@
 201.183.0.0/16
 201.217.64.0/18
 201.218.0.0/18
+201.218.138.0/23
 201.219.0.0/18
 201.221.127.0/24
 201.234.80.0/21

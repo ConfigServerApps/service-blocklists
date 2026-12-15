@@ -5,10 +5,10 @@
 #   @source         None
 #   @id             geolite_asn_C_china_telecom_ipset
 #   @uuid           9438e3e3-38bf-30e5-9152-7c6b25c7e392
-#   @updated        Mon Dec 14 17:09:03 UTC 2026
-#   @entries        108,186,139 ips
-#                   17,440 subnets
-#                   17,440 lines
+#   @updated        Tue Dec 15 21:29:11 UTC 2026
+#   @entries        108,186,395 ips
+#                   17,441 subnets
+#                   17,441 lines
 #   @asn            AS4811, AS4134, AS131285, AS131325, AS132225
 #                   AS132437, AS132833, AS4816, AS4835, AS140359
 #                   AS23764, AS4809, AS4812
@@ -8805,6 +8805,7 @@
 218.94.118.0/23
 218.94.120.0/21
 218.94.128.0/19
+218.94.214.0/24
 218.95.0.0/19
 218.95.32.0/22
 218.95.36.0/24

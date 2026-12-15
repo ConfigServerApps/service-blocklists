@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Mon Dec 14 17:06:45 UTC 2026
-#   @entries        1,712,711 ips
-#                   487 subnets
-#                   487 lines
+#   @updated        Tue Dec 15 21:26:12 UTC 2026
+#   @entries        1,712,967 ips
+#                   488 subnets
+#                   488 lines
 #   @country        Cote d'Ivoire (CI)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -52,6 +52,7 @@
 41.84.160.0/19
 41.87.32.0/19
 41.139.64.0/18
+41.180.151.0/24
 41.189.32.0/19
 41.189.96.0/19
 41.189.128.0/19

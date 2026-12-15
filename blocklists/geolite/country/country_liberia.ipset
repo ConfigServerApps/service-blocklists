@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Mon Dec 14 17:07:13 UTC 2026
-#   @entries        44,069 ips
-#                   187 subnets
-#                   187 lines
+#   @updated        Tue Dec 15 21:26:47 UTC 2026
+#   @entries        44,071 ips
+#                   189 subnets
+#                   189 lines
 #   @country        Liberia (LR)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -70,6 +70,7 @@
 104.29.196.172/32
 129.222.84.0/23
 136.23.0.127/32
+136.23.2.56/32
 138.249.177.0/24
 140.248.24.80/31
 140.248.41.80/31
@@ -134,6 +135,7 @@
 2606:40:2241:8000::/54
 2606:40:22c1:a000::/54
 2606:40:2971:fc00::/54
+2606:40:2978:e000::/54
 2606:54c0:47b8::/45
 2606:54c0:47c0::/45
 2606:54c1:1:122::/64

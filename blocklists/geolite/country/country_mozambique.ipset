@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Mon Dec 14 17:07:17 UTC 2026
-#   @entries        476,941 ips
-#                   281 subnets
-#                   281 lines
+#   @updated        Tue Dec 15 21:26:51 UTC 2026
+#   @entries        477,197 ips
+#                   282 subnets
+#                   282 lines
 #   @country        Mozambique (MZ)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -25,6 +25,7 @@
 41.79.251.0/28
 41.94.0.0/16
 41.138.224.0/20
+41.180.242.0/24
 41.191.72.0/22
 41.220.32.0/20
 41.220.160.0/20

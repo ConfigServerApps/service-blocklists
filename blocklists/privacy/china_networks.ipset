@@ -5,10 +5,10 @@
 #   @source         https://blocklist.configserver.dev/
 #   @id             privacy_china_networks_ipset
 #   @uuid           9f2371db-0cde-3d2c-bba7-890381e775ae
-#   @updated        Mon Dec 14 16:27:52 UTC 2026
-#   @entries        6,330,136 ips
-#                   471 subnets
-#                   471 lines
+#   @updated        Tue Dec 15 20:48:22 UTC 2026
+#   @entries        6,330,648 ips
+#                   472 subnets
+#                   472 lines
 #   @asn            AS4847
 #   @expires        4 hours
 #   @category       Uncategorized
@@ -409,7 +409,8 @@
 218.240.0.0/18
 218.240.160.0/21
 218.240.168.0/24
-218.240.176.0/24
+218.240.176.0/23
+218.240.179.0/24
 218.240.255.0/24
 218.241.0.0/19
 218.241.152.0/21

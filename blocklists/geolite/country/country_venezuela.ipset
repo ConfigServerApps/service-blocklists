@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Mon Dec 14 17:07:47 UTC 2026
-#   @entries        7,722,645 ips
-#                   1,688 subnets
-#                   1,688 lines
+#   @updated        Tue Dec 15 21:27:30 UTC 2026
+#   @entries        7,722,389 ips
+#                   1,687 subnets
+#                   1,687 lines
 #   @country        Venezuela (VE)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -1013,7 +1013,6 @@
 206.48.54.0/23
 206.49.165.0/32
 206.49.166.0/32
-206.62.4.0/24
 206.62.160.0/19
 206.85.164.0/22
 207.60.128.0/23

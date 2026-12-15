@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Mon Dec 14 17:07:04 UTC 2026
-#   @entries        8,188 ips
-#                   141 subnets
-#                   141 lines
+#   @updated        Tue Dec 15 21:26:36 UTC 2026
+#   @entries        8,190 ips
+#                   143 subnets
+#                   143 lines
 #   @country        Guinea-Bissau (GW)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -52,6 +52,7 @@
 104.29.203.127/32
 104.29.203.128/31
 136.23.0.124/32
+136.23.2.53/32
 136.23.5.101/32
 136.23.26.90/32
 140.248.40.128/31
@@ -98,6 +99,7 @@
 2606:40:22e1:8000::/54
 2606:40:2385:9400::/54
 2606:40:2971:f000::/54
+2606:40:2978:d400::/54
 2606:54c0:3900::/45
 2606:54c1:1:2f7::/64
 2606:54c3:0:7a6::/64

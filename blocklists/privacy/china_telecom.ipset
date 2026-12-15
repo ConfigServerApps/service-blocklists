@@ -5,10 +5,10 @@
 #   @source         https://blocklist.configserver.dev/
 #   @id             privacy_china_telecom_ipset
 #   @uuid           2953bb09-3cee-3d6f-8892-cb3d53c3faf0
-#   @updated        Mon Dec 14 16:27:58 UTC 2026
-#   @entries        128,067,066 ips
-#                   1,627 subnets
-#                   1,627 lines
+#   @updated        Tue Dec 15 20:48:29 UTC 2026
+#   @entries        128,067,322 ips
+#                   1,628 subnets
+#                   1,628 lines
 #   @asn            AS4811, AS4134, AS131285, AS131325, AS132225
 #                   AS132437, AS132833, AS4816, AS4835, AS140359
 #                   AS23764, AS4809, AS4812
@@ -451,6 +451,7 @@
 103.221.142.0/23
 103.221.168.0/22
 103.222.32.0/23
+103.222.34.0/24
 103.222.40.0/22
 103.222.152.0/22
 103.227.76.0/22

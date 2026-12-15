@@ -5,8 +5,8 @@
 #   @source         None
 #   @id             geolite_asn_S_spacex_starlink_ipset
 #   @uuid           ed411cb7-f50c-3bb5-8ce8-7a7226213d9e
-#   @updated        Mon Dec 14 17:10:00 UTC 2026
-#   @entries        1,125,784 ips
+#   @updated        Tue Dec 15 21:30:16 UTC 2026
+#   @entries        1,124,760 ips
 #                   12,463 subnets
 #                   12,463 lines
 #   @asn            AS14593, AS34602, AS45700, AS25076, AS212210
@@ -104,7 +104,7 @@
 91.204.130.0/24
 93.170.94.0/23
 94.141.164.0/22
-94.141.168.0/21
+94.141.172.0/22
 94.141.176.0/20
 95.47.174.0/24
 98.97.0.0/17

@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Mon Dec 14 17:07:16 UTC 2026
-#   @entries        559,951 ips
-#                   233 subnets
-#                   233 lines
+#   @updated        Tue Dec 15 21:26:51 UTC 2026
+#   @entries        560,207 ips
+#                   234 subnets
+#                   234 lines
 #   @country        Malawi (MW)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -26,6 +26,7 @@
 41.78.248.0/22
 41.79.88.0/22
 41.87.0.0/19
+41.180.155.0/24
 41.190.92.0/22
 41.216.228.0/22
 41.217.216.0/22

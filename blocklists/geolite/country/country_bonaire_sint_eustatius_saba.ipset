@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Mon Dec 14 17:06:41 UTC 2026
-#   @entries        29,505 ips
-#                   118 subnets
-#                   118 lines
+#   @updated        Tue Dec 15 21:26:07 UTC 2026
+#   @entries        29,516 ips
+#                   129 subnets
+#                   129 lines
 #   @country        Bonaire Sint Eustatius Saba (BQ)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -133,4 +133,15 @@
 2a09:bac5:568::/45
 2a09:bac6:568::/45
 2a0b:4e07:3:5350::/60
+2a10:cdc0::/33
+2a10:cdc0:8000::/34
+2a10:cdc0:c000::/35
+2a10:cdc0:e000::/36
+2a10:cdc0:f000::/37
+2a10:cdc0:f800::/38
+2a10:cdc0:fc00::/39
+2a10:cdc0:fe00::/40
+2a10:cdc1::/32
+2a10:cdc2::/31
+2a10:cdc4::/30
 2a13:9500:1e4:1c4::/64

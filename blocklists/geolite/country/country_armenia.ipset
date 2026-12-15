@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Mon Dec 14 17:06:36 UTC 2026
-#   @entries        644,240 ips
-#                   822 subnets
-#                   822 lines
+#   @updated        Tue Dec 15 21:26:02 UTC 2026
+#   @entries        634,000 ips
+#                   823 subnets
+#                   823 lines
 #   @country        Armenia (AM)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -201,7 +201,8 @@
 132.243.186.0/23
 132.243.188.0/24
 134.82.75.32/29
-137.44.128.0/18
+137.44.168.0/21
+137.44.176.0/20
 137.44.192.0/19
 137.44.224.0/22
 138.124.81.0/24

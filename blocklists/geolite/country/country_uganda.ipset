@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Mon Dec 14 17:07:35 UTC 2026
-#   @entries        1,465,073 ips
-#                   384 subnets
-#                   384 lines
+#   @updated        Tue Dec 15 21:27:13 UTC 2026
+#   @entries        1,466,865 ips
+#                   387 subnets
+#                   387 lines
 #   @country        Uganda (UG)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -84,6 +84,9 @@
 102.80.0.0/13
 102.134.140.0/22
 102.134.144.0/21
+102.140.208.0/22
+102.140.213.0/24
+102.140.214.0/23
 102.142.224.0/20
 102.164.120.0/24
 102.200.127.0/24

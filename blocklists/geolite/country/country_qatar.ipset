@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Mon Dec 14 17:07:26 UTC 2026
-#   @entries        1,319,170 ips
-#                   847 subnets
-#                   847 lines
+#   @updated        Tue Dec 15 21:27:02 UTC 2026
+#   @entries        1,319,426 ips
+#                   848 subnets
+#                   848 lines
 #   @country        Qatar (QA)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -192,6 +192,7 @@
 87.84.9.0/24
 89.106.3.0/24
 89.211.0.0/16
+89.213.145.0/24
 90.96.181.54/31
 90.96.181.56/32
 91.102.181.0/24

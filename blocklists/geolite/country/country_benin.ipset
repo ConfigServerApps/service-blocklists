@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Mon Dec 14 17:06:40 UTC 2026
-#   @entries        157,764 ips
-#                   198 subnets
-#                   198 lines
+#   @updated        Tue Dec 15 21:26:06 UTC 2026
+#   @entries        157,766 ips
+#                   200 subnets
+#                   200 lines
 #   @country        Benin (BJ)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -75,6 +75,7 @@
 104.29.202.122/32
 136.22.14.101/32
 136.23.0.115/32
+136.23.2.44/32
 137.255.0.0/16
 140.248.40.6/31
 140.248.57.24/32
@@ -147,6 +148,7 @@
 2606:40:22c0::/54
 2606:40:22e0:4000::/54
 2606:40:2971:cc00::/54
+2606:40:2978:b000::/54
 2606:54c0:510::/45
 2606:54c1:1:2ab::/64
 2606:54c3:0:9af::/64

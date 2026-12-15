@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Mon Dec 14 17:06:43 UTC 2026
-#   @entries        171,585 ips
-#                   249 subnets
-#                   249 lines
+#   @updated        Tue Dec 15 21:26:09 UTC 2026
+#   @entries        171,841 ips
+#                   250 subnets
+#                   250 lines
 #   @country        Botswana (BW)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -38,6 +38,7 @@
 41.87.184.0/21
 41.138.72.0/21
 41.173.180.0/23
+41.180.137.0/24
 41.190.244.0/22
 41.191.64.0/22
 41.191.216.0/22
