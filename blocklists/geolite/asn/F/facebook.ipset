@@ -5,7 +5,7 @@
 #   @source         None
 #   @id             geolite_asn_F_facebook_ipset
 #   @uuid           afbb53ee-6225-38d8-989a-689b1765e5b3
-#   @updated        Tue Dec 15 21:29:32 UTC 2026
+#   @updated        Wed Dec 16 13:33:17 UTC 2026
 #   @entries        479,277 ips
 #                   125 subnets
 #                   125 lines
@@ -111,12 +111,12 @@
 2a03:2887:ff27::/48
 2a03:2887:ff28::/46
 2a03:2887:ff2e::/47
-2a03:2887:ff30::/48
 2a03:2887:ff33::/48
 2a03:2887:ff37::/48
 2a03:2887:ff38::/46
 2a03:2887:ff3e::/47
-2a03:2887:ff40::/46
+2a03:2887:ff41::/48
+2a03:2887:ff42::/47
 2a03:2887:ff44::/47
 2a03:2887:ff48::/46
 2a03:2887:ff4d::/48
