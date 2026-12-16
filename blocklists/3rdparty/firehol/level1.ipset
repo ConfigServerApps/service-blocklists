@@ -5,10 +5,10 @@
 #   @source         https://iplists.firehol.org/files/firehol_level1.netset
 #   @id             3rdparty_firehol_level1_ipset
 #   @uuid           24a6cf25-6e33-36a1-8828-a4a57e0cede2
-#   @updated        Wed Dec 16 09:22:29 UTC 2026
-#   @entries        611,248,449 ips
-#                   4,609 subnets
-#                   4,610 lines
+#   @updated        Wed Dec 16 20:53:08 UTC 2026
+#   @entries        611,248,705 ips
+#                   4,610 subnets
+#                   4,611 lines
 #   @expires        4 hours
 #   @category       3rdParty
 #
@@ -114,6 +114,7 @@
 31.129.49.0/24
 31.217.252.0/24
 31.222.236.0/24
+35.210.63.0/24
 36.0.8.0/21
 36.0.128.0/17
 36.37.32.0/22
