@@ -5,10 +5,10 @@
 #   @source         https://iplists.firehol.org/files/dshield_30d.netset
 #   @id             3rdparty_firehol_dshield_30d_ipset
 #   @uuid           c4c04fbf-ebfa-36e9-b445-7f04c9289cc6
-#   @updated        Thu Dec 17 04:05:58 UTC 2026
-#   @entries        19,200 ips
-#                   73 subnets
-#                   73 lines
+#   @updated        Thu Dec 17 11:00:18 UTC 2026
+#   @entries        19,456 ips
+#                   74 subnets
+#                   74 lines
 #   @expires        4 hours
 #   @category       3rdParty
 #
@@ -66,6 +66,7 @@
 77.239.124.0/24
 78.128.114.0/24
 79.124.40.0/24
+85.155.15.0/24
 85.217.140.0/24
 85.217.149.0/24
 86.38.187.0/24
