@@ -5,8 +5,8 @@
 #   @source         https://ip-ranges.amazonaws.com/ip-ranges.json
 #   @id             privacy_amazon_aws_ipset
 #   @uuid           0dad23a4-276f-3f28-9f0b-3d543e375f70
-#   @updated        Wed Dec 16 12:41:34 UTC 2026
-#   @entries        101,986,027 ips
+#   @updated        Thu Dec 17 07:36:53 UTC 2026
+#   @entries        101,986,031 ips
 #                   1,620 subnets
 #                   1,767 lines
 #   @expires        6 hours
@@ -430,8 +430,8 @@
 15.248.167.24/30
 15.248.168.0/21
 15.248.176.0/20
-15.248.192.0/30
-15.248.192.4/31
+15.248.192.0/29
+15.248.192.8/31
 15.248.193.0/31
 15.248.194.0/23
 15.248.198.0/24

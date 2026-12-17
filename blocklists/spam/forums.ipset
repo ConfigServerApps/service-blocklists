@@ -5,7 +5,7 @@
 #   @source         https://blocklist.configserver.dev/spam/forums.ipset
 #   @id             spam_forums_ipset
 #   @uuid           ff3c0a35-87d2-3046-b011-1397e2458196
-#   @updated        Wed Dec 16 13:03:06 UTC 2026
+#   @updated        Thu Dec 17 08:03:16 UTC 2026
 #   @entries        10,406 ips
 #                   188 subnets
 #                   10,138 lines
