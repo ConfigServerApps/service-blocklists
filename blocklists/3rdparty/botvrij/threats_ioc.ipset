@@ -5,10 +5,10 @@
 #   @source         http://www.botvrij.eu/data/ioclist.ip-dst.raw
 #   @id             3rdparty_botvrij_threats_ioc_ipset
 #   @uuid           5d583ce2-60ac-3dff-a28a-b60d6709b3d6
-#   @updated        Fri Dec 18 03:13:43 UTC 2026
-#   @entries        46 ips
+#   @updated        Fri Dec 18 10:29:30 UTC 2026
+#   @entries        47 ips
 #                   0 subnets
-#                   46 lines
+#                   47 lines
 #   @expires        4 hours
 #   @category       3rdParty
 #
@@ -28,6 +28,7 @@
 # #
 
 2.249.119.198
+5.161.217.124
 5.252.179.25
 24.113.137.50
 50.246.30.1
