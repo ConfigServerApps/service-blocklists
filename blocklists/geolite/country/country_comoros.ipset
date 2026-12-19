@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 18 07:39:52 UTC 2026
-#   @entries        10,179 ips
-#                   122 subnets
-#                   122 lines
+#   @updated        Sat Dec 19 07:10:40 UTC 2026
+#   @entries        10,182 ips
+#                   124 subnets
+#                   124 lines
 #   @country        Comoros (KM)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -20,6 +20,7 @@
 5.62.60.98/31
 41.180.150.0/24
 41.194.33.0/24
+69.195.189.112/31
 74.118.126.112/30
 79.135.105.72/30
 80.88.136.136/29
@@ -91,6 +92,7 @@
 2600:70ff:c81c::/48
 2600:70ff:d08c::/48
 2605:59c0:6c00::/40
+2605:59c7:a000:418::/64
 2606:54c0:4668::/45
 2606:54c1:1:3c4::/64
 2606:54c3:0:255::/64

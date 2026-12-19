@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 18 07:40:11 UTC 2026
-#   @entries        13,268 ips
-#                   133 subnets
-#                   133 lines
+#   @updated        Sat Dec 19 07:11:01 UTC 2026
+#   @entries        13,271 ips
+#                   135 subnets
+#                   135 lines
 #   @country        Sao Tome Principe (ST)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -16,6 +16,7 @@
 #   No description provided
 # #
 
+69.195.161.228/31
 87.81.255.158/31
 90.96.176.242/32
 94.192.65.158/31
@@ -93,6 +94,7 @@
 2001:470:f83b::/48
 2001:470:fd6f::/48
 2401:3620:232:d3::/64
+2605:59c7:a000:3e::/64
 2606:40:43:800::/54
 2606:40:f1:1400::/54
 2606:40:21c2:8000::/54

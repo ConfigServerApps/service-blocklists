@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 18 07:40:02 UTC 2026
-#   @entries        11,030 ips
-#                   125 subnets
-#                   125 lines
+#   @updated        Sat Dec 19 07:10:52 UTC 2026
+#   @entries        11,033 ips
+#                   127 subnets
+#                   127 lines
 #   @country        Nauru (NR)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -19,6 +19,7 @@
 43.230.6.0/24
 45.11.240.192/26
 45.138.10.40/30
+69.195.183.82/31
 87.81.255.104/31
 90.96.187.169/32
 94.192.65.104/31
@@ -89,6 +90,7 @@
 2406:2d40:a200::/40
 2600:70ff:a420::/48
 2600:70ff:a43b::/48
+2605:59c7:a000:33d::/64
 2606:40:a2:1c00::/54
 2606:40:ba:1000::/54
 2606:40:217e:e000::/54

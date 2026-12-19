@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 18 07:40:11 UTC 2026
-#   @entries        17,163 ips
-#                   131 subnets
-#                   131 lines
+#   @updated        Sat Dec 19 07:11:01 UTC 2026
+#   @entries        17,166 ips
+#                   133 subnets
+#                   133 lines
 #   @country        Turks Caicos Islands (TC)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -22,6 +22,7 @@
 45.138.10.84/30
 65.255.48.0/20
 66.54.226.144/28
+69.195.165.132/31
 90.96.178.194/32
 104.28.13.61/32
 104.28.13.62/31
@@ -101,6 +102,7 @@
 2604:a180:5000::/36
 2604:a180:a000::/35
 2605:59c0:7500::/40
+2605:59c7:a000:b4::/64
 2606:40:3:6400::/54
 2606:40:67:5c00::/54
 2606:40:20f6:2000::/54

@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 18 07:39:57 UTC 2026
-#   @entries        976 ips
-#                   112 subnets
-#                   112 lines
+#   @updated        Sat Dec 19 07:10:46 UTC 2026
+#   @entries        977 ips
+#                   113 subnets
+#                   113 lines
 #   @country        Norfolk Island (NF)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -84,6 +84,7 @@
 2001:470:fbf2::/48
 2001:df0:20c::/48
 2401:3620:232:a7::/64
+2605:59c7:a000:1367::/64
 2606:40:a2:1800::/54
 2606:40:b2:2800::/54
 2606:40:ba:c00::/54

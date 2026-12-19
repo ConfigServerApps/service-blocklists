@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 18 07:39:54 UTC 2026
-#   @entries        79,689 ips
-#                   349 subnets
-#                   349 lines
+#   @updated        Sat Dec 19 07:10:43 UTC 2026
+#   @entries        79,692 ips
+#                   351 subnets
+#                   351 lines
 #   @country        Monaco (MC)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -39,6 +39,7 @@
 62.68.85.0/24
 66.234.156.0/25
 69.84.203.0/26
+69.195.191.8/31
 75.125.125.0/24
 80.94.96.0/20
 82.113.0.0/19
@@ -299,6 +300,7 @@
 2001:470:b528::/48
 2001:470:c97d::/48
 2401:3620:232:90::/64
+2605:59c7:a000:452::/64
 2606:40:82:1c00::/54
 2606:40:a9:c800::/54
 2606:40:c9:7c00::/54

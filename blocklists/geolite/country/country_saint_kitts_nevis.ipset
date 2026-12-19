@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 18 07:39:52 UTC 2026
-#   @entries        37,999 ips
-#                   184 subnets
-#                   184 lines
+#   @updated        Sat Dec 19 07:10:40 UTC 2026
+#   @entries        38,002 ips
+#                   186 subnets
+#                   186 lines
 #   @country        Saint Kitts Nevis (KN)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -27,6 +27,7 @@
 66.198.225.0/24
 67.213.158.0/24
 69.57.254.128/25
+69.195.191.2/31
 76.76.168.0/22
 76.76.180.0/24
 76.76.190.0/23
@@ -135,6 +136,7 @@
 2602:f3fc::/36
 2602:fb78::/40
 2605:59c0:7300::/40
+2605:59c7:a000:450::/64
 2605:9e40:8100::/40
 2605:9e40:8200::/40
 2606:40:3:3800::/54

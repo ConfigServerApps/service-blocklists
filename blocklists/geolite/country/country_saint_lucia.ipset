@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 18 07:39:53 UTC 2026
-#   @entries        40,513 ips
-#                   199 subnets
-#                   199 lines
+#   @updated        Sat Dec 19 07:10:42 UTC 2026
+#   @entries        40,516 ips
+#                   201 subnets
+#                   201 lines
 #   @country        Saint Lucia (LC)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -38,6 +38,7 @@
 69.80.8.0/21
 69.80.16.0/20
 69.80.32.0/22
+69.195.191.106/31
 72.14.98.0/24
 72.14.99.0/25
 76.76.188.0/23
@@ -146,6 +147,7 @@
 2001:505:150::/48
 2401:3620:232:86::/64
 2600:7c00::/28
+2605:59c7:a000:462::/64
 2606:40:3:4000::/54
 2606:40:67:3400::/54
 2606:40:20f5:c000::/54

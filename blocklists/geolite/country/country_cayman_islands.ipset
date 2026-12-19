@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 18 07:39:53 UTC 2026
-#   @entries        122,188 ips
-#                   274 subnets
-#                   274 lines
+#   @updated        Sat Dec 19 07:10:41 UTC 2026
+#   @entries        122,191 ips
+#                   276 subnets
+#                   276 lines
 #   @country        Cayman Islands (KY)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -41,6 +41,7 @@
 67.213.157.0/24
 67.213.159.0/24
 67.230.126.0/24
+69.195.169.150/31
 74.222.64.0/19
 74.244.186.0/23
 76.76.15.0/24
@@ -236,6 +237,7 @@
 2401:3620:232:83::/64
 2602:fb4d::/36
 2604:1780::/32
+2605:59c7:a000:144::/64
 2605:59c8:6e00::/40
 2606:40:3:3c00::/54
 2606:40:67:3000::/54

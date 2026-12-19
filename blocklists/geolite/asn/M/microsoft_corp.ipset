@@ -5,10 +5,10 @@
 #   @source         None
 #   @id             geolite_asn_M_microsoft_corp_ipset
 #   @uuid           cb89b344-4c64-316c-9c03-df8fce796121
-#   @updated        Fri Dec 18 07:41:56 UTC 2026
-#   @entries        82,680,382 ips
-#                   1,805 subnets
-#                   1,805 lines
+#   @updated        Sat Dec 19 07:12:48 UTC 2026
+#   @entries        82,680,638 ips
+#                   1,806 subnets
+#                   1,806 lines
 #   @asn            AS8075, AS8070, AS3598, AS8069, AS8068
 #                   AS59067, AS12076, AS54396, AS46182, AS30520
 #                   AS17144, AS58862, AS63314, AS45139, AS35106
@@ -709,6 +709,7 @@
 103.61.61.0/24
 103.61.62.0/23
 103.93.91.0/24
+103.94.156.0/24
 103.103.44.0/22
 103.131.148.0/23
 103.164.237.0/24

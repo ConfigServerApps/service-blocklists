@@ -5,10 +5,10 @@
 #   @source         https://blocklist.configserver.dev/
 #   @id             privacy_huawei_ipset
 #   @uuid           82f556dc-6e0f-353a-96ad-f52cf6d4a25a
-#   @updated        Fri Dec 18 07:11:08 UTC 2026
-#   @entries        3,843,602 ips
-#                   206 subnets
-#                   206 lines
+#   @updated        Sat Dec 19 06:47:19 UTC 2026
+#   @entries        4,040,210 ips
+#                   208 subnets
+#                   208 lines
 #   @asn            AS55990, AS136907, AS131444, AS141180, AS206204
 #                   AS206798, AS265443
 #   @expires        4 hours
@@ -194,6 +194,8 @@
 189.1.192.0/18
 189.28.96.0/19
 190.92.192.0/18
+191.141.0.0/16
+191.142.0.0/15
 193.84.248.0/23
 193.105.244.0/23
 201.77.32.0/20

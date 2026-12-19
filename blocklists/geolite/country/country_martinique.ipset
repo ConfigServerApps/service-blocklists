@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 18 07:39:55 UTC 2026
-#   @entries        259,762 ips
-#                   260 subnets
-#                   260 lines
+#   @updated        Sat Dec 19 07:10:44 UTC 2026
+#   @entries        259,765 ips
+#                   262 subnets
+#                   262 lines
 #   @country        Martinique (MQ)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -28,6 +28,7 @@
 46.238.160.0/21
 46.238.176.0/21
 46.238.188.0/22
+69.195.160.104/31
 80.243.240.0/21
 81.248.0.0/20
 81.248.64.0/18
@@ -225,6 +226,7 @@
 2001:470:fca6::/48
 2401:3620:232:9b::/64
 2605:59c0:be00::/40
+2605:59c7:a000:b::/64
 2605:59ca:8b00::/40
 2606:40:3:4800::/54
 2606:40:67:3c00::/54

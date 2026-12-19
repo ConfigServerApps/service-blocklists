@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 18 07:39:25 UTC 2026
-#   @entries        8,912 ips
-#                   129 subnets
-#                   129 lines
+#   @updated        Sat Dec 19 07:10:11 UTC 2026
+#   @entries        8,915 ips
+#                   131 subnets
+#                   131 lines
 #   @country        Central African Republic (CF)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -21,6 +21,7 @@
 41.78.120.0/22
 41.223.184.0/22
 57.82.56.0/23
+69.195.187.52/31
 84.254.150.0/24
 87.81.254.188/31
 88.202.65.0/24
@@ -98,6 +99,7 @@
 2001:470:ed08::/48
 2401:3620:232:32::/64
 2605:59c0:5a00::/39
+2605:59c7:a000:3c0::/64
 2606:54c0:1d50::/45
 2606:54c1:1:372::/64
 2606:54c3:0:499::/64

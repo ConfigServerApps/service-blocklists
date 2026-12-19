@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 18 07:39:55 UTC 2026
-#   @entries        22,364 ips
-#                   117 subnets
-#                   117 lines
+#   @updated        Sat Dec 19 07:10:44 UTC 2026
+#   @entries        22,367 ips
+#                   119 subnets
+#                   119 lines
 #   @country        Northern Mariana Islands (MP)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -25,6 +25,7 @@
 49.128.106.0/24
 69.44.202.0/24
 69.44.203.128/25
+69.195.191.108/31
 90.96.191.182/32
 101.99.246.153/32
 103.1.96.0/22
@@ -94,6 +95,7 @@
 2401:3620:232:9a::/64
 2401:4e40::/32
 2406:2d40:ad00::/40
+2605:59c7:a000:463::/64
 2606:54c0:48b0::/45
 2606:54c1:1:407::/64
 2606:54c3:0:bb::/64

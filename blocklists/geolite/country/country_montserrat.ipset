@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 18 07:39:55 UTC 2026
-#   @entries        2,615 ips
-#                   96 subnets
-#                   96 lines
+#   @updated        Sat Dec 19 07:10:44 UTC 2026
+#   @entries        2,618 ips
+#                   98 subnets
+#                   98 lines
 #   @country        Montserrat (MS)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -19,6 +19,7 @@
 45.62.191.176/28
 45.138.10.32/30
 66.96.114.64/26
+69.195.182.76/31
 74.244.148.0/23
 90.96.187.38/32
 104.28.11.238/31
@@ -64,6 +65,7 @@
 2001:470:ec3a::/48
 2401:3620:232:9d::/64
 2605:59c0:f00::/40
+2605:59c7:a000:319::/64
 2605:9e40:c000::/48
 2606:40:3:4c00::/54
 2606:40:67:4000::/54

@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 18 07:40:12 UTC 2026
-#   @entries        12,765 ips
-#                   127 subnets
-#                   127 lines
+#   @updated        Sat Dec 19 07:11:02 UTC 2026
+#   @entries        12,768 ips
+#                   129 subnets
+#                   129 lines
 #   @country        Tonga (TO)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -18,6 +18,7 @@
 
 43.255.148.0/22
 45.138.10.132/30
+69.195.187.54/31
 87.81.255.206/31
 90.96.189.155/32
 94.192.65.206/31
@@ -95,6 +96,7 @@
 2600:70ff:a405::/48
 2600:70ff:aa8c::/48
 2600:70ff:c030::/48
+2605:59c7:a000:3c1::/64
 2606:54c0:57a8::/45
 2606:54c1:1:373::/64
 2606:54c3:0:493::/64

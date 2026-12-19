@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 18 07:39:16 UTC 2026
-#   @entries        70,994 ips
-#                   398 subnets
-#                   398 lines
+#   @updated        Sat Dec 19 07:10:02 UTC 2026
+#   @entries        70,997 ips
+#                   400 subnets
+#                   400 lines
 #   @country        Andorra (AD)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -53,6 +53,7 @@
 67.215.95.220/32
 67.215.95.222/32
 69.84.202.128/26
+69.195.162.42/31
 75.125.118.0/24
 80.80.84.0/22
 80.80.92.0/22
@@ -337,6 +338,7 @@
 2001:470:ffd6::/48
 2001:3786:6969:600::/56
 2401:3620:232:b::/64
+2605:59c7:a000:4a::/64
 2606:40:c9:4000::/54
 2606:40:f0:c800::/54
 2606:40:2207::/54

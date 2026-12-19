@@ -5,10 +5,10 @@
 #   @source         None
 #   @id             geolite_asn_I_ionos_1and1_ipset
 #   @uuid           b5d9209a-39e3-34c3-8788-7ec3dac421ee
-#   @updated        Fri Dec 18 07:41:52 UTC 2026
-#   @entries        794,650 ips
-#                   200 subnets
-#                   200 lines
+#   @updated        Sat Dec 19 07:12:44 UTC 2026
+#   @entries        798,746 ips
+#                   201 subnets
+#                   201 lines
 #   @asn            AS8560, AS15418
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -17,6 +17,7 @@
 # #
 
 5.250.176.0/20
+31.70.0.0/20
 31.70.64.0/18
 31.70.128.0/18
 31.70.192.0/19

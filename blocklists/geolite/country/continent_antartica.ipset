@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 18 07:38:44 UTC 2026
-#   @entries        3,873 ips
-#                   925 subnets
-#                   925 lines
+#   @updated        Sat Dec 19 07:09:27 UTC 2026
+#   @entries        3,876 ips
+#                   927 subnets
+#                   927 lines
 #   @continent      Antartica (AN)
 #   @countries      Antarctica (AQ), Heard Island and McDonald Islands (HM), 
 #                   French Southern Territories (TF), South Georgia and the South Sandwich Islands (GS)Bouvet Island (BV), 
@@ -25,6 +25,7 @@
 31.6.16.0/32
 63.141.240.246/32
 69.30.251.141/32
+69.195.181.62/31
 79.110.169.137/32
 85.215.235.150/32
 90.96.186.159/32
@@ -837,6 +838,7 @@
 2604:17c0:80::/41
 2605:59c0:6500::/40
 2605:59c0:6800::/40
+2605:59c7:a000:2e6::/64
 2606:40:2240:2000::/54
 2606:40:294e:f400::/54
 2606:40:2993:3800::/54

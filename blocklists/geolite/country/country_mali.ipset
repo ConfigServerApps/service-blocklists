@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 18 07:39:55 UTC 2026
-#   @entries        95,781 ips
-#                   161 subnets
-#                   161 lines
+#   @updated        Sat Dec 19 07:10:44 UTC 2026
+#   @entries        95,784 ips
+#                   163 subnets
+#                   163 lines
 #   @country        Mali (ML)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -20,6 +20,7 @@
 41.203.192.0/20
 41.221.176.0/20
 66.102.47.192/26
+69.195.190.70/31
 74.244.86.0/23
 82.21.192.0/24
 85.255.21.112/28
@@ -119,6 +120,7 @@
 2001:43fe:7800::/48
 2401:3620:232:97::/64
 2605:59c0:8400::/40
+2605:59c7:a000:437::/64
 2605:59c8:5500::/40
 2606:54c0:4870::/45
 2606:54c1:1:3df::/64

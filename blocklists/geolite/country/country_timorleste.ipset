@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 18 07:40:12 UTC 2026
-#   @entries        30,269 ips
-#                   184 subnets
-#                   184 lines
+#   @updated        Sat Dec 19 07:11:02 UTC 2026
+#   @entries        30,272 ips
+#                   186 subnets
+#                   186 lines
 #   @country        Timor-Leste (TL)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -26,6 +26,7 @@
 45.89.99.112/30
 45.115.72.0/22
 59.153.132.0/22
+69.195.177.190/31
 87.81.255.202/31
 90.96.184.223/32
 94.192.65.202/31
@@ -149,6 +150,7 @@
 2406:2d40:9d00::/40
 2407:f2c0::/32
 2600:70ff:f088::/48
+2605:59c7:a000:264::/64
 2606:54c0:5788::/45
 2606:54c1:1:22e::/64
 2606:54c3:0:c71::/64

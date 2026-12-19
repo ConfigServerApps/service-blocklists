@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 18 07:39:35 UTC 2026
-#   @entries        5,618 ips
-#                   136 subnets
-#                   136 lines
+#   @updated        Sat Dec 19 07:10:21 UTC 2026
+#   @entries        5,621 ips
+#                   138 subnets
+#                   138 lines
 #   @country        Eritrea (ER)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -18,6 +18,7 @@
 
 5.62.60.121/32
 5.62.60.122/31
+69.195.174.62/31
 74.118.126.60/30
 79.135.105.48/30
 84.254.152.0/24
@@ -97,6 +98,7 @@
 2401:3620:232:4c::/64
 2600:70ff:d801::/48
 2605:59c0:1600::/40
+2605:59c7:a000:1e9::/64
 2606:40:a9:b000::/54
 2606:40:ec:7800::/54
 2606:40:21a0:6000::/54

@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 18 07:40:12 UTC 2026
-#   @entries        549,330 ips
-#                   296 subnets
-#                   296 lines
+#   @updated        Sat Dec 19 07:11:02 UTC 2026
+#   @entries        549,338 ips
+#                   300 subnets
+#                   300 lines
 #   @country        Trinidad Tobago (TT)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -34,6 +34,8 @@
 64.28.128.0/20
 66.96.115.0/26
 66.102.45.0/26
+69.195.174.168/30
+69.195.176.74/31
 76.74.77.32/29
 76.74.77.48/29
 83.137.198.64/29
@@ -223,6 +225,8 @@
 2401:3620:232:e2::/64
 2602:f8a3:f::/48
 2602:f8a3:1f::/48
+2605:59c7:a000:1f5::/64
+2605:59c7:a000:22f::/64
 2606:40:3:6800::/54
 2606:40:67:6000::/54
 2606:40:20f6:4000::/54

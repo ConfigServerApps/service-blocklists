@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 18 07:40:27 UTC 2026
-#   @entries        24,992 ips
-#                   161 subnets
-#                   161 lines
+#   @updated        Sat Dec 19 07:11:19 UTC 2026
+#   @entries        24,995 ips
+#                   163 subnets
+#                   163 lines
 #   @country        Saint Vincent Grenadines (VC)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -35,6 +35,7 @@
 69.80.55.0/24
 69.80.56.0/23
 69.80.58.0/24
+69.195.189.170/31
 72.14.99.128/25
 72.22.138.0/23
 72.51.76.0/22
@@ -125,6 +126,7 @@
 2600:70ff:a72d::/48
 2600:70ff:a97d::/48
 2602:fce4::/36
+2605:59c7:a000:41f::/64
 2606:40:3:6c00::/54
 2606:40:67:6400::/54
 2606:40:203c:e000::/54
