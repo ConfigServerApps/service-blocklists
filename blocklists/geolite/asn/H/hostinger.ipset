@@ -5,8 +5,8 @@
 #   @source         None
 #   @id             geolite_asn_H_hostinger_ipset
 #   @uuid           e07763a4-685e-3473-907b-becb39ce0880
-#   @updated        Sat Dec 19 07:12:43 UTC 2026
-#   @entries        1,500,707 ips
+#   @updated        Sun Dec 20 07:33:43 UTC 2026
+#   @entries        1,502,755 ips
 #                   476 subnets
 #                   476 lines
 #   @asn            AS47583
@@ -368,7 +368,7 @@
 189.31.32.0/20
 189.31.80.0/20
 189.31.96.0/20
-189.49.96.0/21
+189.49.96.0/20
 189.72.144.0/20
 189.72.176.0/20
 189.73.128.0/20

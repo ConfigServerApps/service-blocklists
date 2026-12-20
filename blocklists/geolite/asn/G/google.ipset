@@ -5,10 +5,10 @@
 #   @source         None
 #   @id             geolite_asn_G_google_ipset
 #   @uuid           73ba0958-f429-31c4-bcc0-a74e25c9aa74
-#   @updated        Sat Dec 19 07:12:40 UTC 2026
-#   @entries        2,590,044 ips
-#                   334 subnets
-#                   334 lines
+#   @updated        Sun Dec 20 07:33:39 UTC 2026
+#   @entries        2,590,043 ips
+#                   333 subnets
+#                   333 lines
 #   @asn            AS15169, AS36040, AS19425, AS22859, AS36039
 #                   AS40873, AS13949, AS26684, AS22577
 #   @expires        6 hours
@@ -295,7 +295,6 @@
 2001:4860:6000::/35
 2001:4860:8000::/33
 2001:4860::/36
-2400:e4c0:2::/64
 2404:6800::/32
 2404:f340:8000::/33
 2600:1902:1000::/36

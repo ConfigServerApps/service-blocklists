@@ -5,10 +5,10 @@
 #   @source         None
 #   @id             geolite_asn_B_bunnycdn_ipset
 #   @uuid           6d8d13b0-0aae-3cc9-a0f0-1326ee3b5dd7
-#   @updated        Sat Dec 19 07:12:02 UTC 2026
-#   @entries        4,368 ips
-#                   28 subnets
-#                   28 lines
+#   @updated        Sun Dec 20 07:32:47 UTC 2026
+#   @entries        5,392 ips
+#                   29 subnets
+#                   29 lines
 #   @asn            AS200325
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -25,6 +25,7 @@
 157.53.226.0/24
 185.120.23.0/24
 185.190.83.0/24
+192.119.172.0/22
 193.162.131.0/24
 194.156.156.0/24
 212.104.158.0/24
