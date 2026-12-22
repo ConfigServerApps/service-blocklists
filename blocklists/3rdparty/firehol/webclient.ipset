@@ -5,10 +5,10 @@
 #   @source         https://iplists.firehol.org/files/firehol_webclient.netset
 #   @id             3rdparty_firehol_webclient_ipset
 #   @uuid           63e8ab7f-8133-3dac-bd85-b0ab53e25e00
-#   @updated        Mon Dec 21 20:49:06 UTC 2026
-#   @entries        570 ips
+#   @updated        Tue Dec 22 05:02:11 UTC 2026
+#   @entries        572 ips
 #                   1 subnets
-#                   569 lines
+#                   571 lines
 #   @expires        4 hours
 #   @category       3rdParty
 #
@@ -311,6 +311,7 @@
 92.113.223.83
 93.152.221.8
 93.152.221.92
+93.152.221.174
 94.26.106.122
 94.26.106.162
 94.26.106.167
@@ -429,6 +430,7 @@
 145.239.69.106
 146.19.215.118
 146.70.86.158
+146.70.123.226
 146.70.144.56
 146.70.165.199
 146.190.72.66
