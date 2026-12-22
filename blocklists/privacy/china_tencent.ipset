@@ -5,10 +5,10 @@
 #   @source         https://blocklist.configserver.dev/
 #   @id             privacy_china_tencent_ipset
 #   @uuid           484c5ca9-c6b1-34dd-b49e-e06a79cc845b
-#   @updated        Mon Dec 21 07:46:05 UTC 2026
-#   @entries        9,995,082 ips
-#                   143 subnets
-#                   143 lines
+#   @updated        Tue Dec 22 08:07:41 UTC 2026
+#   @entries        9,997,386 ips
+#                   145 subnets
+#                   145 lines
 #   @asn            AS132203, AS45090, AS137876, AS132591, AS139341
 #   @expires        4 hours
 #   @category       Uncategorized
@@ -32,8 +32,10 @@
 43.146.0.0/17
 43.146.128.0/18
 43.146.192.0/20
-43.146.208.0/22
-43.146.212.0/23
+43.146.208.0/21
+43.146.216.0/22
+43.146.220.0/23
+43.146.222.0/24
 43.151.0.0/17
 43.152.0.0/13
 43.160.0.0/11

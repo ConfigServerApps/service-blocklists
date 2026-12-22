@@ -5,10 +5,10 @@
 #   @source         https://blocklist.configserver.dev/
 #   @id             privacy_bytedance_ipset
 #   @uuid           2812b2c7-ef89-317d-9384-532828085f39
-#   @updated        Mon Dec 21 07:34:04 UTC 2026
-#   @entries        1,165,912 ips
-#                   83 subnets
-#                   83 lines
+#   @updated        Tue Dec 22 07:55:22 UTC 2026
+#   @entries        1,165,914 ips
+#                   85 subnets
+#                   85 lines
 #   @asn            AS396986, AS138699, AS150436
 #   @expires        4 hours
 #   @category       Uncategorized
@@ -98,4 +98,6 @@
 2605:340::/32
 2800:380:5001::/48
 2800:380:5002::/48
+2800:810:209::/48
+2800:810:20a::/48
 2a00:4520:9::/48

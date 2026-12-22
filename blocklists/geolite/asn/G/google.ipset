@@ -5,7 +5,7 @@
 #   @source         None
 #   @id             geolite_asn_G_google_ipset
 #   @uuid           73ba0958-f429-31c4-bcc0-a74e25c9aa74
-#   @updated        Mon Dec 21 08:25:48 UTC 2026
+#   @updated        Tue Dec 22 08:48:39 UTC 2026
 #   @entries        2,590,043 ips
 #                   333 subnets
 #                   333 lines
@@ -325,7 +325,7 @@
 2600:1903::/32
 2605:ef80::/32
 2606:40::/32
-2606:ec80:20::/43
+2606:ec80:30::/44
 2606:ec80:40::/44
 2606:ec80::/44
 2607:f8b0::/32
