@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec 22 08:45:07 UTC 2026
-#   @entries        1,215,688 ips
-#                   604 subnets
-#                   604 lines
+#   @updated        Wed Dec 23 08:30:32 UTC 2026
+#   @entries        1,215,687 ips
+#                   603 subnets
+#                   603 lines
 #   @country        Bolivia (BO)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -69,7 +69,6 @@
 82.25.21.0/24
 82.25.32.0/24
 82.29.148.0/24
-82.118.19.239/32
 84.247.90.0/23
 87.81.249.224/31
 87.81.250.224/31

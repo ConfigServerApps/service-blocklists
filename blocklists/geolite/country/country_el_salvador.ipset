@@ -5,8 +5,8 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec 22 08:46:23 UTC 2026
-#   @entries        709,286 ips
+#   @updated        Wed Dec 23 08:31:31 UTC 2026
+#   @entries        709,541 ips
 #                   494 subnets
 #                   494 lines
 #   @country        El Salvador (SV)
@@ -26,7 +26,7 @@
 38.123.164.0/24
 38.135.200.0/22
 38.165.236.0/24
-38.211.194.163/32
+38.211.194.0/24
 38.225.80.0/22
 41.180.152.0/24
 45.5.12.0/24

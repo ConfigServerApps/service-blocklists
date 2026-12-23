@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec 22 08:46:19 UTC 2026
-#   @entries        1,898,099 ips
-#                   220 subnets
-#                   220 lines
+#   @updated        Wed Dec 23 08:31:27 UTC 2026
+#   @entries        1,898,098 ips
+#                   219 subnets
+#                   219 lines
 #   @country        Sudan (SD)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -36,7 +36,6 @@
 74.244.188.0/23
 79.135.105.148/30
 80.88.131.72/29
-82.118.19.243/32
 85.255.21.160/28
 87.81.249.218/31
 87.81.250.218/31

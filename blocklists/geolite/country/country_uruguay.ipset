@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec 22 08:46:48 UTC 2026
-#   @entries        2,491,869 ips
-#                   436 subnets
-#                   436 lines
+#   @updated        Wed Dec 23 08:31:50 UTC 2026
+#   @entries        2,491,613 ips
+#                   439 subnets
+#                   439 lines
 #   @country        Uruguay (UY)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -248,7 +248,10 @@
 189.25.104.110/32
 190.0.128.0/19
 190.64.0.0/16
-190.99.96.0/20
+190.99.96.0/22
+190.99.100.0/23
+190.99.103.0/24
+190.99.104.0/21
 190.108.0.0/21
 190.108.8.0/22
 190.108.12.0/25

@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec 22 08:45:56 UTC 2026
-#   @entries        99,004 ips
-#                   276 subnets
-#                   276 lines
+#   @updated        Wed Dec 23 08:31:09 UTC 2026
+#   @entries        99,003 ips
+#                   275 subnets
+#                   275 lines
 #   @country        Laos (LA)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -167,7 +167,6 @@
 189.104.216.0/24
 192.109.41.128/29
 194.169.168.0/24
-195.123.237.87/32
 195.158.206.128/26
 195.158.206.192/27
 195.158.206.224/28

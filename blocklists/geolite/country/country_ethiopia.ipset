@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec 22 08:45:29 UTC 2026
-#   @entries        375,517 ips
-#                   218 subnets
-#                   218 lines
+#   @updated        Wed Dec 23 08:30:49 UTC 2026
+#   @entries        375,516 ips
+#                   217 subnets
+#                   217 lines
 #   @country        Ethiopia (ET)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -123,7 +123,6 @@
 186.247.71.0/24
 192.109.41.216/29
 194.116.208.0/24
-195.123.237.52/32
 196.49.98.0/24
 196.60.116.0/24
 196.97.16.0/22

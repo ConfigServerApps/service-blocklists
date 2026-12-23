@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec 22 08:45:18 UTC 2026
-#   @entries        59,446 ips
-#                   188 subnets
-#                   188 lines
+#   @updated        Wed Dec 23 08:30:40 UTC 2026
+#   @entries        59,445 ips
+#                   187 subnets
+#                   187 lines
 #   @country        Cape Verde (CV)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -118,7 +118,6 @@
 185.112.135.17/32
 185.121.178.140/30
 186.247.62.0/24
-195.123.237.80/32
 196.49.96.0/24
 196.60.112.0/24
 197.255.128.0/20

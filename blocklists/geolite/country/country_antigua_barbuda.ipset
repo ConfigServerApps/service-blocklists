@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec 22 08:45:01 UTC 2026
-#   @entries        135,444 ips
-#                   289 subnets
-#                   289 lines
+#   @updated        Wed Dec 23 08:30:27 UTC 2026
+#   @entries        136,724 ips
+#                   290 subnets
+#                   290 lines
 #   @country        Antigua Barbuda (AG)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -36,7 +36,7 @@
 66.85.40.0/24
 67.215.95.213/32
 69.50.64.0/20
-69.57.225.0/24
+69.57.224.0/22
 69.57.228.0/23
 69.57.231.0/24
 69.57.233.0/24
@@ -143,6 +143,7 @@
 204.14.251.210/32
 204.16.112.0/22
 205.217.245.0/24
+205.217.246.0/23
 205.217.248.0/22
 206.83.13.0/24
 206.214.20.0/22

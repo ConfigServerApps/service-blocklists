@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec 22 08:46:23 UTC 2026
-#   @entries        91,182 ips
-#                   190 subnets
-#                   190 lines
+#   @updated        Wed Dec 23 08:31:30 UTC 2026
+#   @entries        91,181 ips
+#                   189 subnets
+#                   189 lines
 #   @country        Sierra Leone (SL)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -23,7 +23,6 @@
 45.138.10.252/30
 69.195.179.184/31
 74.118.126.196/30
-82.118.19.252/32
 87.81.255.168/31
 90.96.185.220/32
 94.192.65.168/31

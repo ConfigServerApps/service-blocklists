@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec 22 08:45:59 UTC 2026
-#   @entries        709,956 ips
-#                   428 subnets
-#                   428 lines
+#   @updated        Wed Dec 23 08:31:11 UTC 2026
+#   @entries        709,957 ips
+#                   429 subnets
+#                   429 lines
 #   @country        Macedonia Republic (MK)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -442,5 +442,6 @@
 2a13:9500:1e4:b5::/64
 2a13:9500:1e4:47e::/64
 2a13:ac00::/29
+2a13:c8c3:c000::/36
 2a14:2680::/29
 2a14:7580:c300::/40

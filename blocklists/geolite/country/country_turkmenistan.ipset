@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec 22 08:46:25 UTC 2026
-#   @entries        26,599 ips
-#                   163 subnets
-#                   163 lines
+#   @updated        Wed Dec 23 08:31:32 UTC 2026
+#   @entries        26,598 ips
+#                   162 subnets
+#                   162 lines
 #   @country        Turkmenistan (TM)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -94,7 +94,6 @@
 185.246.72.0/22
 192.109.41.240/29
 194.117.52.192/26
-195.123.237.42/32
 212.60.154.0/24
 216.250.8.0/21
 217.8.117.0/24

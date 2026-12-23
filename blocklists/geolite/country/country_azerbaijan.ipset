@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec 22 08:45:05 UTC 2026
-#   @entries        790,180 ips
-#                   698 subnets
-#                   698 lines
+#   @updated        Wed Dec 23 08:30:30 UTC 2026
+#   @entries        790,692 ips
+#                   699 subnets
+#                   699 lines
 #   @country        Azerbaijan (AZ)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -120,6 +120,7 @@
 89.41.0.0/21
 89.124.248.0/23
 89.147.192.0/18
+89.213.132.0/23
 89.219.36.0/22
 89.219.40.0/21
 89.219.48.0/20

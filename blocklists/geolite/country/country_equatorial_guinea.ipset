@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec 22 08:45:42 UTC 2026
-#   @entries        21,469 ips
-#                   137 subnets
-#                   137 lines
+#   @updated        Wed Dec 23 08:30:59 UTC 2026
+#   @entries        21,468 ips
+#                   136 subnets
+#                   136 lines
 #   @country        Equatorial Guinea (GQ)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -88,7 +88,6 @@
 193.251.153.0/24
 193.251.218.0/23
 193.251.222.0/23
-195.123.237.58/32
 196.251.240.0/22
 197.214.64.0/20
 2001:470:36:ea::/64

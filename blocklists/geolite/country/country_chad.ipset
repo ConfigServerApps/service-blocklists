@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec 22 08:46:24 UTC 2026
-#   @entries        29,262 ips
-#                   180 subnets
-#                   180 lines
+#   @updated        Wed Dec 23 08:31:31 UTC 2026
+#   @entries        29,261 ips
+#                   179 subnets
+#                   179 lines
 #   @country        Chad (TD)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -114,7 +114,6 @@
 172.225.243.96/28
 179.64.64.0/23
 187.13.249.0/24
-195.123.237.91/32
 196.49.92.0/24
 196.60.106.0/24
 196.223.42.0/24

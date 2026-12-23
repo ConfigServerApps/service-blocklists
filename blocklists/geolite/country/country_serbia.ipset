@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec 22 08:46:16 UTC 2026
-#   @entries        2,330,841 ips
-#                   1,442 subnets
-#                   1,442 lines
+#   @updated        Wed Dec 23 08:31:25 UTC 2026
+#   @entries        2,330,843 ips
+#                   1,444 subnets
+#                   1,444 lines
 #   @country        Serbia (RS)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -445,6 +445,7 @@
 104.30.170.67/32
 104.30.171.184/32
 104.30.174.6/32
+104.30.184.208/32
 104.239.6.0/23
 109.72.48.0/20
 109.92.0.0/15
@@ -1401,6 +1402,7 @@
 2a09:bac0:1000:1266::/64
 2a09:bac0:1000:13e0::/64
 2a09:bac0:1000:163a::/64
+2a09:bac0:1000:1dba::/64
 2a09:bac0:1001:a0::/64
 2a09:bac0:1001:52d::/64
 2a09:bac1:6100::/41

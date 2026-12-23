@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec 22 08:45:45 UTC 2026
-#   @entries        2,462,217 ips
-#                   1,151 subnets
-#                   1,151 lines
+#   @updated        Wed Dec 23 08:31:01 UTC 2026
+#   @entries        2,466,569 ips
+#                   1,153 subnets
+#                   1,153 lines
 #   @country        Croatia (HR)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -193,6 +193,7 @@
 89.18.32.0/20
 89.18.48.0/21
 89.18.56.0/22
+89.18.63.0/24
 89.34.1.0/24
 89.164.0.0/16
 89.172.0.0/16
@@ -858,6 +859,7 @@
 213.228.218.48/28
 213.228.236.228/30
 213.228.255.88/29
+213.253.64.0/20
 213.253.96.0/23
 213.253.99.0/24
 213.253.102.0/23

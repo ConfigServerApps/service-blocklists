@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec 22 08:46:24 UTC 2026
-#   @entries        357,693 ips
-#                   164 subnets
-#                   164 lines
+#   @updated        Wed Dec 23 08:31:31 UTC 2026
+#   @entries        357,692 ips
+#                   163 subnets
+#                   163 lines
 #   @country        Togo (TG)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -103,7 +103,6 @@
 172.226.70.16/28
 185.112.133.25/32
 193.9.39.0/24
-195.123.237.101/32
 196.49.44.0/24
 196.60.42.0/24
 196.168.0.0/14

@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec 22 08:46:23 UTC 2026
-#   @entries        31,276 ips
-#                   180 subnets
-#                   180 lines
+#   @updated        Wed Dec 23 08:31:31 UTC 2026
+#   @entries        31,275 ips
+#                   179 subnets
+#                   179 lines
 #   @country        South Sudan (SS)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -27,7 +27,6 @@
 74.118.126.208/30
 74.244.83.0/24
 79.135.105.164/30
-82.118.19.245/32
 84.254.180.0/24
 87.81.255.182/31
 90.96.184.3/32

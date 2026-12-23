@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec 22 08:45:07 UTC 2026
-#   @entries        124,897 ips
-#                   441 subnets
-#                   441 lines
+#   @updated        Wed Dec 23 08:30:31 UTC 2026
+#   @entries        124,896 ips
+#                   440 subnets
+#                   440 lines
 #   @country        Bermuda (BM)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -260,7 +260,6 @@
 192.40.84.0/22
 192.156.199.0/24
 193.84.183.64/28
-195.123.237.60/32
 196.1.107.0/24
 196.12.64.0/18
 198.182.170.0/24

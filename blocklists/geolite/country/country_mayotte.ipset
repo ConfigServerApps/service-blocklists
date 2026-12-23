@@ -5,8 +5,8 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec 22 08:46:50 UTC 2026
-#   @entries        84,154 ips
+#   @updated        Wed Dec 23 08:31:52 UTC 2026
+#   @entries        82,106 ips
 #                   123 subnets
 #                   123 lines
 #   @country        Mayotte (YT)
@@ -16,7 +16,7 @@
 #   No description provided
 # #
 
-5.57.96.0/20
+5.57.96.0/21
 5.102.72.0/24
 41.242.116.0/22
 69.195.168.4/31

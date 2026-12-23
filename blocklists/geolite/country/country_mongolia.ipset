@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec 22 08:45:59 UTC 2026
-#   @entries        186,811 ips
-#                   515 subnets
-#                   515 lines
+#   @updated        Wed Dec 23 08:31:12 UTC 2026
+#   @entries        186,813 ips
+#                   517 subnets
+#                   517 lines
 #   @country        Mongolia (MN)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -151,6 +151,7 @@
 104.29.199.74/32
 104.29.204.117/32
 104.29.204.118/31
+104.30.184.248/32
 112.72.0.0/20
 115.187.88.0/22
 119.40.96.0/21
@@ -498,6 +499,7 @@
 2a04:4e41:7613::/48
 2a07:d887:9200::/40
 2a09:a702:16::/47
+2a09:bac0:1000:1de5::/64
 2a09:bac1:4b80:8::/64
 2a09:bac1:4b80:1520::/64
 2a09:bac1:4b80:2058::/64

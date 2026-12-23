@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec 22 08:46:51 UTC 2026
-#   @entries        240,329 ips
-#                   361 subnets
-#                   361 lines
+#   @updated        Wed Dec 23 08:31:52 UTC 2026
+#   @entries        240,328 ips
+#                   360 subnets
+#                   360 lines
 #   @country        Zimbabwe (ZW)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -89,7 +89,6 @@
 77.246.48.0/21
 80.88.131.64/29
 80.88.131.152/29
-82.118.19.247/32
 84.254.153.0/24
 87.81.255.238/31
 90.96.177.50/32

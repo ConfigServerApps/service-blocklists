@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec 22 08:45:42 UTC 2026
-#   @entries        36,900 ips
-#                   260 subnets
-#                   260 lines
+#   @updated        Wed Dec 23 08:30:59 UTC 2026
+#   @entries        36,899 ips
+#                   259 subnets
+#                   259 lines
 #   @country        Greenland (GL)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -135,7 +135,6 @@
 188.72.71.0/24
 192.109.41.8/29
 194.177.224.0/19
-195.123.237.89/32
 2001:470:d:3cc::/64
 2001:470:d:72b::/64
 2001:470:d:a65::/64

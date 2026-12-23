@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec 22 08:45:58 UTC 2026
-#   @entries        12,306,393 ips
-#                   646 subnets
-#                   646 lines
+#   @updated        Wed Dec 23 08:31:11 UTC 2026
+#   @entries        12,306,137 ips
+#                   645 subnets
+#                   645 lines
 #   @country        Morocco (MA)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -20,7 +20,6 @@
 9.170.140.0/23
 9.170.148.0/23
 23.230.33.0/24
-23.230.37.0/24
 31.24.85.128/27
 34.175.124.242/32
 37.1.163.128/25

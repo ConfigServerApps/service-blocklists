@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec 22 08:45:18 UTC 2026
-#   @entries        2,375,427 ips
-#                   986 subnets
-#                   986 lines
+#   @updated        Wed Dec 23 08:30:40 UTC 2026
+#   @entries        2,375,429 ips
+#                   988 subnets
+#                   988 lines
 #   @country        Costa Rica (CR)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -173,6 +173,7 @@
 104.30.171.52/32
 104.30.175.230/32
 104.30.176.87/32
+104.30.184.182/32
 128.77.67.160/27
 128.77.67.192/26
 128.77.68.0/26
@@ -966,6 +967,7 @@
 2a09:bac0:1000:183a::/64
 2a09:bac0:1000:1a08::/64
 2a09:bac0:1000:1a48::/64
+2a09:bac0:1000:1db1::/64
 2a09:bac0:1001:aa::/64
 2a09:bac0:1001:32c::/64
 2a09:bac1:1a80::/64
