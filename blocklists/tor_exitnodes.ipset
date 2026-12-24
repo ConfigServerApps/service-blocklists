@@ -5,10 +5,10 @@
 #   @source         https://blocklist.configserver.dev/tor_exitnodes.ipset
 #   @id             tor_exitnodes_ipset
 #   @uuid           9d63ca5e-2c49-3352-bc9f-3d6ace1edd1e
-#   @updated        Wed Dec 23 18:39:39 UTC 2026
-#   @entries        1,354 ips
+#   @updated        Thu Dec 24 00:11:32 UTC 2026
+#   @entries        1,353 ips
 #                   106 subnets
-#                   746 lines
+#                   745 lines
 #   @expires        7 days
 #   @category       Special
 #
@@ -728,13 +728,12 @@
 198.98.62.158
 198.144.178.155
 198.167.206.141
-198.167.206.157
 198.167.206.183
+198.167.206.212
 199.19.77.18
 200.122.181.2
 203.55.81.1
 203.55.81.2
-203.202.232.160
 204.8.96.64/28
 204.8.96.80/29
 204.8.96.88/31
