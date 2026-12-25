@@ -2,31 +2,49 @@
 #   🧱 Firewall Blocklist - blocklists/3rdparty/blackhole.monster/blacklist_all.ipset
 #
 #   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/3rdparty/blackhole.monster/blacklist_all.ipset
-#   @source         https://blackhole.monster/blackhole
+#   @source         
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200088-BUR 1798157064 1910742137</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #   @id             3rdparty_blackhole_monster_blacklist_all_ipset
 #   @uuid           10be2555-743f-32d7-b853-081af126e7c5
-#   @updated        Thu Dec 24 18:20:17 UTC 2026
+#   @updated        Fri Dec 25 00:04:24 UTC 2026
 #   @entries        88,183 ips
 #                   3,686 subnets
 #                   77,147 lines
 #   @expires        4 hours
 #   @category       3rdParty
 #
-#   Blackhole.Monster IP Blocklist › All Time
-#   
-#   This is an IP blacklist that uses multiple sensors to identify network 
-#   attacks (e.g. SSH brute force) and spam incidents. All reports are evaluated
-#   and in case of too many incidents the responsible IP holder is informed to
-#   solve the problem.
-#   
-#   This third-party blocklist is not maintained by ConfigServer; IPs are
-#   sourced externally and not curated by us. We do however, validate the
-#   blocklist to ensure that it only contains properly validated IP addresses,
-#   and does not include any non-relevant or malicious data beyond the scope
-#   of the source.
-#   
-#   Use at the administrator’s discretion based on risk tolerance and
-#   environment requirements.
+
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200134-BUR 1798157064 3989492822</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 # #
 
 1.0.128.5

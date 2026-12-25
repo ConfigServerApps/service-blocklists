@@ -2,42 +2,65 @@
 #   🧱 Firewall Blocklist - blocklists/threats/vnc_365d.ipset
 #
 #   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/threats/vnc_365d.ipset
-#   @source         https://blocklist.configserver.dev/threats/vnc_365d.ipset
+#   @source         
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200047-BUR 1798156913 1622090965</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #   @id             threats_vnc_365d_ipset
 #   @uuid           c992cba6-d4db-3cb8-b5a6-eeeaa23616cb
-#   @updated        Thu Dec 24 18:18:40 UTC 2026
-#   @entries        24,940 ips
+#   @updated        Fri Dec 25 00:01:52 UTC 2026
+#   @entries        24,945 ips
 #                   1,566 subnets
-#                   20,719 lines
-#   @expires        4 hours
+#                   20,724 lines
+#   @expires        
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-hhr-khhr2060052-HHR 1798156913 2913296431</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #   @category       Threats
 #
-#   ConfigServer Threat Database › VNC › 365 Days
-#   Virtual Network Computing (VNC)
-#   
-#   These blocklists are maintained directly by ConfigServer and are
-#   compiled from connection attempts against our VNC honeypots, as
-#   well as unauthorized access attempts targeting remote desktop
-#   services we operate.
-#   
-#   The threat feeds capture malicious VNC activity across exposed
-#   internet-facing infrastructure, including automated scanners and
-#   brute force tools commonly used against remote graphical access
-#   services.
-#   
-#   IP addresses included in this dataset have been observed attempting
-#   actions such as credential brute forcing, unauthorized access
-#   attempts, vulnerability scanning, and automated probing of VNC
-#   endpoints.
-#   
-#   Blocklists prefixed with `_1d` represent activity observed within
-#   the most recent 24-hour period and reflect confirmed VNC connection
-#   attempts during that window, treated as high-confidence indicators
-#   of malicious behavior.
-#   
-#   Blocklists prefixed with `_365d` are cumulative datasets covering
-#   a one-year period and may include a higher rate of false positives
-#   due to IP reuse, NAT, and infrastructure changes across providers.
+
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200118-BUR 1798156913 480888988</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 # #
 
 1.14.3.170
@@ -9054,6 +9077,7 @@
 88.119.169.230
 88.119.170.179
 88.147.152.80
+88.147.173.144
 88.151.33.168
 88.151.33.178
 88.163.27.183
@@ -11530,6 +11554,7 @@
 121.37.157.17
 121.40.35.208
 121.40.42.170
+121.40.44.67
 121.40.46.16
 121.40.85.243
 121.40.98.140
@@ -11552,6 +11577,7 @@
 121.43.25.67
 121.43.27.57
 121.43.116.19
+121.43.116.110
 121.43.117.207
 121.43.137.136
 121.43.146.23
@@ -15383,6 +15409,7 @@
 162.252.199.70
 162.254.38.113
 163.5.26.124
+163.5.26.151
 163.5.26.192/31
 163.5.26.230/31
 163.5.94.202
@@ -16858,6 +16885,7 @@
 178.62.12.92
 178.62.30.165
 178.62.58.139
+178.62.76.47
 178.62.195.171
 178.62.200.116
 178.62.204.212

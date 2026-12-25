@@ -5,49 +5,47 @@
 #   @source         https://iplists.firehol.org/files/botscout_1d.ipset
 #   @id             3rdparty_firehol_botscout_1d_ipset
 #   @uuid           607477dd-8ad7-339b-9a9f-f04afb26c2fe
-#   @updated        Thu Dec 24 18:21:25 UTC 2026
-#   @entries        179 ips
+#   @updated        Fri Dec 25 00:05:38 UTC 2026
+#   @entries        173 ips
 #                   6 subnets
-#                   173 lines
+#                   167 lines
 #   @expires        4 hours
 #   @category       3rdParty
 #
-#   FireHOL IP Blocklist › BotScout (1 day)
-#   
-#   BotScout helps prevent automated web scripts, known as bots, from
-#   registering on forums, polluting databases, spreading spam, and abusing
-#   forms on web sites. They do this by tracking the names, IPs, and email
-#   addresses that bots use and logging them as unique signatures for future
-#   reference.
-#   
-#   They also provide a simple yet powerful API that you can use to test
-#   forms when they're submitted on your site. This list is composed of the
-#   most recently-caught bots. 
-#   
-#   This third-party blocklist is not maintained by ConfigServer; IPs are
-#   sourced externally and not curated by us. We do however, validate the
-#   blocklist to ensure that it only contains properly validated IP addresses,
-#   and does not include any non-relevant or malicious data beyond the scope
-#   of the source.
-#   
-#   Use at the administrator’s discretion based on risk tolerance and
-#   environment requirements.
+
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200076-BUR 1798157138 2691931155</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 # #
 
 5.35.39.16
 5.45.37.36
 5.45.98.162
-5.157.52.142
-5.161.103.41
 5.255.119.76
-12.50.107.221
 13.140.55.35
 20.98.234.24
 23.81.123.55
 23.81.123.102
+23.81.123.115
 23.81.123.122
 23.81.123.133
 23.81.123.139
+23.81.123.198
+23.81.123.210
+23.81.123.234
 23.81.123.248
 23.229.17.204
 23.229.42.221
@@ -58,14 +56,16 @@
 37.187.28.212
 37.214.237.185
 38.141.62.2
-41.35.218.68
 45.13.225.78
 45.58.213.30
 45.66.35.39
 45.237.85.151
+46.203.158.81
 54.39.18.217
+64.31.3.126
 64.31.20.24
 66.90.90.131
+66.248.143.171
 69.62.66.219
 69.242.79.119
 72.57.101.111
@@ -79,13 +79,18 @@
 82.147.85.244
 86.62.87.187
 89.124.72.75
+89.124.94.23
 89.124.95.220
 90.184.10.74
 91.79.12.255
+91.193.232.145
 92.36.40.241
 92.119.36.82
+94.25.175.59
+102.44.7.95
 102.129.223.92
 103.17.154.200
+103.65.237.92
 103.182.10.220
 104.22.17.112/31
 104.22.20.60/31
@@ -94,16 +99,13 @@
 104.22.105.63
 104.22.112.39
 104.22.195.47
-104.22.233.28
 104.23.107.39
 104.23.109.93
 104.23.168.100
 104.23.209.222
 104.23.211.19
-104.23.239.65
 104.23.241.38
-105.99.76.49
-107.172.246.133
+104.207.59.215
 107.172.246.186
 109.70.100.11
 109.70.100.13
@@ -125,11 +127,9 @@
 142.160.42.108
 144.86.144.37
 146.103.38.224
+152.232.10.78
 152.232.10.253
 152.232.66.230
-152.232.68.118
-152.232.219.22
-154.57.3.36
 154.208.62.32
 156.67.171.21
 157.245.158.102
@@ -140,9 +140,6 @@
 162.158.79.130
 162.158.167.55
 162.158.167.56
-162.212.170.91
-162.212.170.181
-163.198.213.131
 165.231.168.101
 168.196.238.82
 169.197.141.106
@@ -154,50 +151,44 @@
 172.69.22.186/31
 172.69.134.198/31
 172.71.99.109
-172.71.148.74
 172.71.154.98/31
 172.71.159.31
 172.71.159.32
-172.71.182.84
 172.71.195.54
+173.239.211.239
+176.8.89.36
 176.36.146.80
 177.222.63.3
 178.122.117.200
 181.177.85.18
 183.89.45.119
 185.65.133.241
-185.100.85.64
 185.220.101.12
 185.231.154.128
 185.245.84.56
 186.179.60.194
-188.254.126.123
-190.185.109.76
+187.15.162.204
 191.102.151.22
 191.102.151.141
-191.102.151.212
+191.102.151.227
+191.102.165.20
 191.102.165.60
 191.102.165.84
 191.102.165.198
 191.102.165.226
-191.102.167.22
-191.102.167.36
 191.102.167.85
-191.102.167.134
-191.102.182.2
 192.186.152.177
-192.241.95.59
+192.186.189.53
 193.178.115.80
 195.2.71.225
-195.63.14.168
+196.196.53.110
 196.196.53.132
 196.198.13.132
 198.145.136.38
 204.8.96.174
-204.8.96.183
-204.137.14.53
 209.50.187.16
 209.50.187.150
+209.50.188.122
 209.101.254.78
 212.30.190.162
 212.34.152.215
