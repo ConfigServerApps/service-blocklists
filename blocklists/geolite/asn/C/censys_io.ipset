@@ -2,10 +2,26 @@
 #   🧱 Firewall Blocklist - blocklists/geolite/asn/C/censys_io.ipset
 #
 #   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/geolite/asn/C/censys_io.ipset
-#   @source         None
+#   @source         
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200135-BUR 1798188756 901598703</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #   @id             geolite_asn_C_censys_io_ipset
 #   @uuid           cf1be5ee-2c7a-38f3-a605-30ec6f966e84
-#   @updated        Thu Dec 24 08:30:15 UTC 2026
+#   @updated        Fri Dec 25 08:52:36 UTC 2026
 #   @entries        4,356 ips
 #                   21 subnets
 #                   21 lines

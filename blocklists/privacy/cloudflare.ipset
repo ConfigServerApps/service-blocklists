@@ -5,11 +5,27 @@
 #   @source         https://cloudflare.com/ips-v4 | https://cloudflare.com/ips-v6
 #   @id             privacy_cloudflare_ipset
 #   @uuid           9bff5966-157e-3428-9dc9-4fc7c00d929a
-#   @updated        Thu Dec 24 07:58:44 UTC 2026
+#   @updated        Fri Dec 25 08:13:17 UTC 2026
 #   @entries        1,524,743 ips
 #                   22 subnets
 #                   22 lines
-#   @expires        6 hours
+#   @expires        
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-hhr-khhr2060059-HHR 1798186397 3203231006</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #   @category       Privacy
 #
 #   Cloudflare operates as a content delivery network (CDN) that

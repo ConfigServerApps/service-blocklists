@@ -5,7 +5,7 @@
 #   @source         https://blocklist.configserver.dev/
 #   @id             privacy_twitter_x_ipset
 #   @uuid           91063083-a070-366f-9e33-fc5c7619e8a2
-#   @updated        Thu Dec 24 08:04:35 UTC 2026
+#   @updated        Fri Dec 25 08:20:52 UTC 2026
 #   @entries        49,158 ips
 #                   23 subnets
 #                   23 lines
@@ -13,7 +13,23 @@
 #   @expires        4 hours
 #   @category       Uncategorized
 #
-#   No description provided
+
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200092-BUR 1798186852 2330093258</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 # #
 
 8.25.194.0/23

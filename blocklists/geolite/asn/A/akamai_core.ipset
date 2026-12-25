@@ -2,13 +2,29 @@
 #   🧱 Firewall Blocklist - blocklists/geolite/asn/A/akamai_core.ipset
 #
 #   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/geolite/asn/A/akamai_core.ipset
-#   @source         None
+#   @source         
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200129-BUR 1798188734 1685225208</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #   @id             geolite_asn_A_akamai_core_ipset
 #   @uuid           4f5f5672-5495-310b-a5b2-6be4402bfcee
-#   @updated        Thu Dec 24 08:30:00 UTC 2026
-#   @entries        4,792,567 ips
-#                   3,919 subnets
-#                   3,919 lines
+#   @updated        Fri Dec 25 08:52:14 UTC 2026
+#   @entries        4,792,566 ips
+#                   3,918 subnets
+#                   3,918 lines
 #   @asn            AS32787, AS35994, AS16625, AS36183, AS12222
 #                   AS17204, AS26008, AS393560, AS16702, AS35993
 #                   AS17334, AS22207, AS23454, AS30675, AS20189
@@ -2688,9 +2704,7 @@
 2a02:26f7:158::/48
 2a02:26f7:15a::/47
 2a02:26f7:15c::/46
-2a02:26f7:160::/46
-2a02:26f7:164::/47
-2a02:26f7:166::/48
+2a02:26f7:160::/45
 2a02:26f7:168::/47
 2a02:26f7:16::/48
 2a02:26f7:18::/47
@@ -3028,6 +3042,7 @@
 2a02:26f7:c3d0::/48
 2a02:26f7:c3dc::/48
 2a02:26f7:c3e0::/48
+2a02:26f7:c3e4::/48
 2a02:26f7:c400::/48
 2a02:26f7:c404::/48
 2a02:26f7:c408::/48

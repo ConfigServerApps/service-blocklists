@@ -5,7 +5,7 @@
 #   @source         https://blocklist.configserver.dev/
 #   @id             isp_embarq_ipset
 #   @uuid           2e51d53f-2999-31da-ae04-fbc14196827d
-#   @updated        Thu Dec 24 08:13:32 UTC 2026
+#   @updated        Fri Dec 25 08:33:04 UTC 2026
 #   @entries        3,779,840 ips
 #                   258 subnets
 #                   258 lines
@@ -13,7 +13,23 @@
 #                   AS14921, AS6222, AS22186, AS13787, AS32855
 #                   AS3447, AS4212, AS6367, AS11530, AS14910
 #                   AS16718, AS18494
-#   @expires        4 hours
+#   @expires        
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200087-BUR 1798187584 3540895025</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #   @category       Uncategorized
 #
 #   No description provided

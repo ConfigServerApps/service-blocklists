@@ -5,14 +5,46 @@
 #   @source         https://blocklist.configserver.dev/
 #   @id             privacy_oracle_all_ipset
 #   @uuid           de98b985-35b2-3d7d-ad3f-42649a948b14
-#   @updated        Thu Dec 24 08:03:24 UTC 2026
+#   @updated        Fri Dec 25 08:19:38 UTC 2026
 #   @entries        4,914,634 ips
 #                   868 subnets
 #                   868 lines
 #   @expires        4 hours
-#   @category       Uncategorized
+#   @category       
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200163-BUR 1798186779 1260525678</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #
-#   No description provided
+
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200108-BUR 1798186779 1013130153</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 # #
 
 38.104.155.92/31

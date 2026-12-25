@@ -2,36 +2,87 @@
 #   🧱 Firewall Blocklist - blocklists/isp/charter_spectrum_timewarnercable.ipset
 #
 #   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/isp/charter_spectrum_timewarnercable.ipset
-#   @source         whois.radb.net
+#   @source         
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200162-BUR 1798187044 1585807167</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #   @id             isp_charter_spectrum_timewarnercable_ipset
 #   @uuid           c39b3c64-d363-3eca-bbe7-34a59dc0c0b5
-#   @updated        Thu Dec 24 08:06:49 UTC 2026
-#   @entries        55,571,940 ips
-#                   3,047 subnets
-#                   3,047 lines
+#   @updated        Fri Dec 25 08:24:04 UTC 2026
+#   @entries        55,571,172 ips
+#                   3,044 subnets
+#                   3,044 lines
 #   @asn            AS7843, AS10796, AS11427, AS20001, AS11351
 #                   AS11426, AS12271, AS20231, AS11955, AS10838
 #                   AS20115, AS40264, AS22677, AS22974, AS33588
 #                   AS23222, AS23132, AS22516, AS22513, AS16787
 #                   AS19115, AS40294, AS19157, AS22710, AS23200
 #                   AS7843, AS3456, AS63365
-#   @expires        7 days
-#   @category       Internet Service Provider (ISP)
+#   @expires        
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200166-BUR 1798187044 2024889936</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
+#   @category       
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200157-BUR 1798187044 2206367417</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #
-#   Time Warner Cable, Charter Communications, and Spectrum
-#   (Internet Service Provider)
-#   
-#   Website               https://spectrum.com
-#   Founded               Time Warner Cable (1973), Spectrum (2014)
-#   Status                Merged into Charter Spectrum in 2016
-#   
-#   Time Warner Cable, Inc. was acquired by Charter Communications on
-#   May 18, 2016, resulting in the formation of Charter Spectrum.
-#      - https://ir.charter.com/news-releases/news-release-details/
-#        charter-communications-merge-time-warner-cable-and-acquire
-#   
-#   This list combines all three entities to block their shared network
-#   infrastructure.
+
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200136-BUR 1798187044 1549332329</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 # #
 
 5.34.246.0/23
@@ -1354,7 +1405,6 @@
 101.60.0.0/15
 102.129.191.0/24
 102.129.247.0/24
-102.165.26.0/24
 103.216.199.0/24
 104.32.0.0/14
 104.129.248.0/24
@@ -1677,8 +1727,8 @@
 154.7.225.0/24
 154.7.248.0/22
 154.7.252.0/24
+154.16.15.0/24
 154.16.42.0/24
-154.16.173.0/24
 154.17.152.0/24
 154.28.78.0/24
 154.28.80.0/21
@@ -2521,7 +2571,6 @@
 205.132.80.0/21
 205.132.173.0/24
 205.134.244.0/22
-205.137.161.0/24
 205.141.232.0/22
 205.142.110.0/24
 205.153.148.0/22
@@ -2602,7 +2651,6 @@
 207.55.152.0/21
 207.67.152.0/21
 207.71.88.0/21
-207.90.240.0/24
 207.91.104.0/21
 207.97.0.0/17
 207.111.64.0/21

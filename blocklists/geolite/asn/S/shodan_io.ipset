@@ -2,15 +2,47 @@
 #   🧱 Firewall Blocklist - blocklists/geolite/asn/S/shodan_io.ipset
 #
 #   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/geolite/asn/S/shodan_io.ipset
-#   @source         None
+#   @source         
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-hhr-khhr2060047-HHR 1798188845 1258482256</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #   @id             geolite_asn_S_shodan_io_ipset
 #   @uuid           7389e625-927e-39ad-919b-450a2f4936ae
-#   @updated        Thu Dec 24 08:31:16 UTC 2026
-#   @entries        3,286,293 ips
-#                   229 subnets
-#                   229 lines
+#   @updated        Fri Dec 25 08:54:04 UTC 2026
+#   @entries        3,285,525 ips
+#                   227 subnets
+#                   227 lines
 #   @asn            AS10439, AS14061, AS12989
-#   @expires        6 hours
+#   @expires        
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-hhr-khhr2060042-HHR 1798188845 3690422850</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #   @category       Uncategorized
 #
 #   Includes both IPv4 and IPv6 networks merged
@@ -26,7 +58,6 @@
 24.144.96.0/19
 24.199.64.0/18
 37.139.0.0/19
-43.240.150.0/24
 43.255.81.0/24
 45.12.60.0/24
 45.55.0.0/16
@@ -79,7 +110,7 @@
 134.122.0.0/17
 134.199.128.0/17
 134.202.246.0/24
-134.202.250.0/23
+134.202.250.0/24
 134.202.253.0/24
 134.209.0.0/16
 135.84.216.0/24
@@ -216,7 +247,6 @@
 207.154.192.0/18
 208.68.36.0/22
 208.110.135.0/24
-208.110.136.0/24
 209.38.0.0/16
 209.97.128.0/18
 209.126.128.0/17

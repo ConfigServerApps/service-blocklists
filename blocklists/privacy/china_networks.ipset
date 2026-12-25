@@ -2,18 +2,66 @@
 #   🧱 Firewall Blocklist - blocklists/privacy/china_networks.ipset
 #
 #   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/privacy/china_networks.ipset
-#   @source         https://blocklist.configserver.dev/
+#   @source         
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-hhr-khhr2060032-HHR 1798186108 1167917778</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #   @id             privacy_china_networks_ipset
 #   @uuid           9f2371db-0cde-3d2c-bba7-890381e775ae
-#   @updated        Thu Dec 24 07:55:08 UTC 2026
-#   @entries        6,330,648 ips
-#                   472 subnets
-#                   472 lines
+#   @updated        Fri Dec 25 08:08:28 UTC 2026
+#   @entries        6,331,672 ips
+#                   473 subnets
+#                   473 lines
 #   @asn            AS4847
 #   @expires        4 hours
-#   @category       Uncategorized
+#   @category       
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200121-BUR 1798186108 974568543</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #
-#   No description provided
+
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-hhr-khhr2060050-HHR 1798186108 633279939</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 # #
 
 1.119.128.0/18
@@ -135,6 +183,7 @@
 103.181.164.0/23
 103.192.133.0/24
 103.192.134.0/23
+103.192.140.0/22
 103.196.88.0/21
 103.205.139.0/24
 103.205.188.0/22

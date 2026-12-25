@@ -2,11 +2,27 @@
 #   🧱 Firewall Blocklist - blocklists/geolite/asn/A/alibaba.ipset
 #
 #   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/geolite/asn/A/alibaba.ipset
-#   @source         None
+#   @source         
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200151-BUR 1798188737 2847222634</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #   @id             geolite_asn_A_alibaba_ipset
 #   @uuid           ac9d86ac-12a0-309d-9558-01bad22c097d
-#   @updated        Thu Dec 24 08:30:02 UTC 2026
-#   @entries        15,779,921 ips
+#   @updated        Fri Dec 25 08:52:17 UTC 2026
+#   @entries        15,796,815 ips
 #                   1,184 subnets
 #                   1,184 lines
 #   @asn            AS37963, AS45102, AS24429, AS134963
@@ -289,7 +305,9 @@
 43.109.224.0/22
 43.109.228.0/23
 43.109.232.0/21
+43.109.240.0/24
 43.109.244.0/22
+43.109.250.0/24
 43.110.0.0/15
 43.112.0.0/14
 43.116.0.0/17
@@ -308,7 +326,7 @@
 43.125.0.0/18
 43.125.64.0/21
 43.126.0.0/16
-43.127.64.0/18
+43.127.0.0/17
 43.127.128.0/18
 45.113.40.0/22
 45.194.58.0/23
@@ -1044,8 +1062,6 @@
 2404:2280:2a3::/48
 2404:2280:2a4::/48
 2404:2280:2a6::/47
-2404:2280:2a9::/48
-2404:2280:2aa::/48
 2404:2280:2ad::/48
 2404:2280:2ae::/47
 2404:2280:2b1::/48
@@ -1077,7 +1093,7 @@
 2404:2280:316::/47
 2404:2280:318::/46
 2404:2280:31c::/48
-2404:2280:321::/48
+2404:2280:320::/47
 2404:2280:323::/48
 2404:2280:324::/48
 2404:2280:326::/48

@@ -5,10 +5,10 @@
 #   @source         https://blocklist.configserver.dev/
 #   @id             privacy_china_mobile_ipset
 #   @uuid           80032055-9a34-36f4-aca3-50da4f85f491
-#   @updated        Thu Dec 24 07:47:13 UTC 2026
-#   @entries        45,656,251 ips
-#                   761 subnets
-#                   761 lines
+#   @updated        Fri Dec 25 07:59:02 UTC 2026
+#   @entries        45,659,579 ips
+#                   760 subnets
+#                   760 lines
 #   @asn            AS9808, AS134810, AS131486, AS131516, AS135629
 #                   AS137718, AS58453, AS58807, AS10212, AS132510
 #                   AS56048, AS209141, AS56040, AS56046, AS56041
@@ -17,9 +17,41 @@
 #                   AS135054, AS24059, AS132511, AS132501, AS136755
 #                   AS45120
 #   @expires        4 hours
-#   @category       Uncategorized
+#   @category       
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-hhr-khhr2060051-HHR 1798185542 1041047131</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #
-#   No description provided
+
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200154-BUR 1798185542 2165958755</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 # #
 
 1.51.64.0/18
@@ -28,7 +60,6 @@
 14.103.0.0/16
 27.0.160.0/21
 27.54.192.0/18
-27.111.228.0/22
 36.0.64.0/18
 36.128.0.0/10
 36.193.112.0/21
@@ -105,7 +136,7 @@
 45.117.8.0/22
 45.119.64.0/22
 45.120.100.0/22
-45.125.25.0/24
+45.125.24.0/23
 45.248.8.0/22
 45.250.28.0/22
 45.250.40.0/22
@@ -153,7 +184,10 @@
 101.125.130.0/24
 101.126.0.0/16
 101.238.0.0/16
-101.251.172.0/22
+101.251.160.0/24
+101.251.168.0/21
+101.251.177.0/24
+101.251.178.0/24
 101.251.192.0/18
 103.1.10.0/23
 103.8.220.0/22
@@ -215,8 +249,7 @@
 103.219.24.0/21
 103.219.32.0/21
 103.219.92.0/23
-103.219.176.0/23
-103.219.178.0/24
+103.219.176.0/22
 103.220.60.0/22
 103.222.188.0/22
 103.224.220.0/22
@@ -451,6 +484,7 @@
 140.210.224.0/20
 144.48.212.0/22
 150.242.80.0/24
+150.242.83.0/24
 150.242.240.0/22
 157.15.104.0/23
 157.20.246.0/23
@@ -467,11 +501,8 @@
 180.188.16.0/20
 180.188.33.0/24
 180.188.34.0/23
-180.188.37.0/24
-180.188.39.0/24
-180.188.41.0/24
-180.188.43.0/24
-180.188.47.0/24
+180.188.36.0/22
+180.188.40.0/21
 182.50.112.0/20
 182.157.0.0/16
 182.174.0.0/15

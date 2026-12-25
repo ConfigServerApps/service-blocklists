@@ -5,12 +5,28 @@
 #   @source         None
 #   @id             geolite_asn_C_cablevision_ipset
 #   @uuid           34007412-5041-393c-b240-2c0b4fd24adb
-#   @updated        Thu Dec 24 08:30:14 UTC 2026
-#   @entries        5,083,110 ips
-#                   5,549 subnets
-#                   5,549 lines
+#   @updated        Fri Dec 25 08:52:35 UTC 2026
+#   @entries        5,083,130 ips
+#                   5,569 subnets
+#                   5,569 lines
 #   @asn            AS6128, AS13490, AS19720
-#   @expires        6 hours
+#   @expires        
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200116-BUR 1798188755 3416761598</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #   @category       Uncategorized
 #
 #   Includes both IPv4 and IPv6 networks merged
@@ -4675,7 +4691,27 @@
 2600:4809:7400::/38
 2600:4809:7800::/37
 2600:4809:8000::/41
-2600:4809:8080::/43
+2600:4809:8080::/44
+2600:4809:8090::/46
+2600:4809:8094:8000::/52
+2600:4809:8094:9000::/53
+2600:4809:8094:9800::/55
+2600:4809:8094:9a00::/56
+2600:4809:8094:9b01::/64
+2600:4809:8094:9b02::/63
+2600:4809:8094:9b04::/62
+2600:4809:8094:9b08::/61
+2600:4809:8094:9b10::/60
+2600:4809:8094:9b20::/59
+2600:4809:8094:9b40::/58
+2600:4809:8094:9b80::/57
+2600:4809:8094:9c00::/54
+2600:4809:8094::/49
+2600:4809:8094:a000::/51
+2600:4809:8094:c000::/50
+2600:4809:8095::/48
+2600:4809:8096::/47
+2600:4809:8098::/45
 2600:4809:80a0::/44
 2600:4809:80b0::/47
 2600:4809:80b2:8000::/50

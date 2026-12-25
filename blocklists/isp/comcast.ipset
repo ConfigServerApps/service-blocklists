@@ -5,10 +5,10 @@
 #   @source         https://blocklist.configserver.dev/
 #   @id             isp_comcast_ipset
 #   @uuid           09606518-a08a-36f8-a001-3be67dedd4bd
-#   @updated        Thu Dec 24 08:08:54 UTC 2026
-#   @entries        70,601,791 ips
-#                   872 subnets
-#                   872 lines
+#   @updated        Fri Dec 25 08:26:44 UTC 2026
+#   @entries        70,594,112 ips
+#                   874 subnets
+#                   874 lines
 #   @asn            AS7922, AS33491, AS33651, AS7015, AS33667
 #                   AS33287, AS33657, AS7016, AS33659, AS13367
 #                   AS33668, AS33652, AS33650, AS7725, AS33660
@@ -18,10 +18,42 @@
 #                   AS36732, AS36196, AS33542, AS33351, AS23266
 #                   AS23253, AS21508, AS16748, AS14668, AS14042
 #                   AS13385, AS13367, AS11025
-#   @expires        4 hours
+#   @expires        
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-hhr-khhr2060047-HHR 1798187205 1210135808</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #   @category       Uncategorized
 #
-#   No description provided
+
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200162-BUR 1798187205 1587532184</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 # #
 
 4.16.224.48/29
@@ -36,7 +68,6 @@
 13.141.96.0/20
 13.141.128.0/17
 16.5.8.0/23
-16.216.160.0/19
 16.220.0.0/17
 16.220.128.0/20
 16.220.144.0/21
@@ -652,6 +683,7 @@
 198.173.176.0/20
 198.178.8.0/21
 198.179.255.0/24
+198.180.251.0/24
 198.184.150.0/24
 198.184.201.0/24
 198.185.140.0/24
@@ -752,6 +784,7 @@
 206.184.0.0/20
 206.195.52.0/24
 206.201.156.0/24
+206.201.158.0/24
 206.208.36.0/24
 206.220.32.0/22
 206.220.56.0/22
@@ -856,6 +889,7 @@
 2002::/16
 2601::/20
 2602:810:20c0::/48
+2602:810:20c3::/48
 2602:810:20c6::/48
 2602:811:10e4::/48
 2602:813:f00a::/48

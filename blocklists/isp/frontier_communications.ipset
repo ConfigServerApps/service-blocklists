@@ -2,17 +2,65 @@
 #   🧱 Firewall Blocklist - blocklists/isp/frontier_communications.ipset
 #
 #   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/isp/frontier_communications.ipset
-#   @source         https://blocklist.configserver.dev/
+#   @source         
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-hhr-khhr2060058-HHR 1798187668 475334679</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #   @id             isp_frontier_communications_ipset
 #   @uuid           14d04f78-fac8-3a91-94ae-ddf54b9bf08a
-#   @updated        Thu Dec 24 08:14:28 UTC 2026
-#   @entries        11,963,409 ips
-#                   957 subnets
-#                   957 lines
+#   @updated        Fri Dec 25 08:34:28 UTC 2026
+#   @entries        11,962,897 ips
+#                   955 subnets
+#                   955 lines
 #   @asn            AS5650, AS7011, AS3593, AS26127, AS32587
 #                   AS30064
-#   @expires        4 hours
-#   @category       Uncategorized
+#   @expires        
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200123-BUR 1798187668 2539425192</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
+#   @category       
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200046-BUR 1798187668 2464877169</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #
 #   No description provided
 # #
@@ -755,7 +803,6 @@
 192.6.228.0/23
 192.6.244.0/23
 192.6.250.0/23
-192.25.129.0/24
 192.25.236.0/22
 192.26.60.0/22
 192.26.64.0/22
@@ -768,7 +815,6 @@
 192.81.86.0/23
 192.81.248.0/24
 192.82.162.0/23
-192.82.169.0/24
 192.82.176.0/21
 192.101.80.0/24
 192.101.250.0/24

@@ -5,18 +5,29 @@
 #   @source         https://webpagetest.org/addresses.php?f=json
 #   @id             privacy_webpagetest_ipset
 #   @uuid           d0c64444-f996-3e09-8981-ff2f6848f1e8
-#   @updated        Thu Dec 24 08:04:53 UTC 2026
+#   @updated        Fri Dec 25 08:21:17 UTC 2026
 #   @entries        0 ips
 #                   0 subnets
 #                   0 lines
 #   @expires        6 hours
 #   @category       Privacy
 #
-#   WebPageTest API
-#   
-#   WebPageTest is an open-source tool that helps website owners and developers
-#   monitor, test, and optimize the performance of their websites. It provides
-#   detailed metrics on page load times, resource usage, and overall site
-#   responsiveness to improve user experience and site efficiency.
+
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200082-BUR 1798186877 3324418352</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 # #
 

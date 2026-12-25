@@ -2,13 +2,29 @@
 #   🧱 Firewall Blocklist - blocklists/geolite/asn/M/microsoft_corp.ipset
 #
 #   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/geolite/asn/M/microsoft_corp.ipset
-#   @source         None
+#   @source         
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-hhr-khhr2060027-HHR 1798188820 1006068118</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #   @id             geolite_asn_M_microsoft_corp_ipset
 #   @uuid           cb89b344-4c64-316c-9c03-df8fce796121
-#   @updated        Thu Dec 24 08:30:58 UTC 2026
-#   @entries        82,681,408 ips
-#                   1,812 subnets
-#                   1,812 lines
+#   @updated        Fri Dec 25 08:53:40 UTC 2026
+#   @entries        82,682,432 ips
+#                   1,813 subnets
+#                   1,813 lines
 #   @asn            AS8075, AS8070, AS3598, AS8069, AS8068
 #                   AS59067, AS12076, AS54396, AS46182, AS30520
 #                   AS17144, AS58862, AS63314, AS45139, AS35106
@@ -603,6 +619,7 @@
 66.119.144.0/20
 66.132.204.0/22
 66.151.66.0/24
+66.158.199.0/24
 66.178.148.0/23
 66.180.96.0/19
 66.185.137.0/24
@@ -1448,7 +1465,7 @@
 207.241.195.0/24
 208.56.2.0/24
 208.64.87.0/24
-208.66.231.0/24
+208.66.228.0/22
 208.68.130.0/23
 208.68.136.0/21
 208.74.229.0/24

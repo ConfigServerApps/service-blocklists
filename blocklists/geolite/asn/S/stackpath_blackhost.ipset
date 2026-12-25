@@ -5,20 +5,35 @@
 #   @source         None
 #   @id             geolite_asn_S_stackpath_blackhost_ipset
 #   @uuid           95578599-7c46-3c63-b355-138ec448d5fe
-#   @updated        Thu Dec 24 08:31:18 UTC 2026
-#   @entries        8,710 ips
-#                   31 subnets
-#                   31 lines
+#   @updated        Fri Dec 25 08:54:07 UTC 2026
+#   @entries        7,942 ips
+#                   29 subnets
+#                   29 lines
 #   @asn            AS12989, AS67211
 #   @expires        6 hours
-#   @category       Uncategorized
+#   @category       
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200059-BUR 1798188848 1075977133</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #
 #   Includes both IPv4 and IPv6 networks merged
 # #
 
 2.59.21.0/24
 2.59.22.0/24
-43.240.150.0/24
 43.255.81.0/24
 45.12.60.0/24
 79.182.20.0/24
@@ -30,7 +45,7 @@
 109.64.192.0/24
 109.64.226.0/24
 134.202.246.0/24
-134.202.250.0/23
+134.202.250.0/24
 134.202.253.0/24
 168.222.185.0/24
 168.222.186.0/23
@@ -38,7 +53,6 @@
 194.54.180.0/22
 199.235.120.0/24
 208.110.135.0/24
-208.110.136.0/24
 212.104.140.0/23
 213.254.179.0/24
 2a01:e940::/48

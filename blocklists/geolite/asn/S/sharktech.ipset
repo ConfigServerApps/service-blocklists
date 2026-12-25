@@ -5,10 +5,10 @@
 #   @source         None
 #   @id             geolite_asn_S_sharktech_ipset
 #   @uuid           b2f46a98-bc46-3e5c-a04c-5b76ba6abe7f
-#   @updated        Thu Dec 24 08:31:17 UTC 2026
-#   @entries        124,422 ips
-#                   57 subnets
-#                   57 lines
+#   @updated        Fri Dec 25 08:54:05 UTC 2026
+#   @entries        124,678 ips
+#                   52 subnets
+#                   52 lines
 #   @asn            AS46844
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -20,12 +20,7 @@
 45.58.128.0/18
 64.32.0.0/19
 67.21.64.0/19
-70.39.64.0/20
-70.39.80.0/21
-70.39.88.0/22
-70.39.92.0/23
-70.39.95.0/24
-70.39.96.0/19
+70.39.64.0/18
 91.209.40.0/24
 91.227.155.0/24
 95.135.163.0/24

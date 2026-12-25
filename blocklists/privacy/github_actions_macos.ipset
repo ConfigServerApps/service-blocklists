@@ -5,13 +5,69 @@
 #   @source         https://blocklist.configserver.dev/
 #   @id             privacy_github_actions_macos_ipset
 #   @uuid           9b920a30-a2d7-39ce-a7e2-18dc7370420a
-#   @updated        Thu Dec 24 08:00:20 UTC 2026
-#   @entries        0 ips
-#                   0 subnets
-#                   0 lines
+#   @updated        Fri Dec 25 08:15:35 UTC 2026
+#   @entries        584 ips
+#                   16 subnets
+#                   24 lines
 #   @expires        4 hours
-#   @category       Uncategorized
+#   @category       
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-hhr-khhr2060035-HHR 1798186535 150589739</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #
-#   No description provided
+
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-hhr-khhr2060035-HHR 1798186535 150589832</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 # #
 
+3.218.4.48
+13.105.49.0/28
+13.105.49.16/29
+13.105.49.116/30
+13.105.49.120/30
+13.105.49.124/31
+13.105.49.128/28
+13.105.49.144/29
+13.105.49.184/29
+13.105.49.192/26
+13.105.117.0/24
+13.105.220.0/25
+13.105.220.128/27
+13.105.220.160/28
+13.105.220.176/29
+13.105.220.184/30
+13.105.220.188/31
+32.200.197.244
+44.198.14.121
+50.19.194.180
+52.7.165.50
+52.73.3.220
+52.202.230.96
+100.48.26.188

@@ -5,13 +5,29 @@
 #   @source         None
 #   @id             geolite_asn_S_scaleway_sas_ipset
 #   @uuid           85aac2ad-fbdd-30b2-92ac-694390692f86
-#   @updated        Thu Dec 24 08:31:14 UTC 2026
+#   @updated        Fri Dec 25 08:54:00 UTC 2026
 #   @entries        553,217 ips
 #                   17 subnets
 #                   17 lines
 #   @asn            AS12876
 #   @expires        6 hours
-#   @category       Uncategorized
+#   @category       
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-hhr-khhr2060050-HHR 1798188841 713081442</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #
 #   Includes both IPv4 and IPv6 networks merged
 # #

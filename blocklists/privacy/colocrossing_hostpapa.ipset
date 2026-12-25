@@ -5,12 +5,28 @@
 #   @source         https://blocklist.configserver.dev/
 #   @id             privacy_colocrossing_hostpapa_ipset
 #   @uuid           10aa1c2b-bb21-3432-8c76-ebd4afdb0336
-#   @updated        Thu Dec 24 07:58:44 UTC 2026
-#   @entries        1,532,183 ips
-#                   351 subnets
-#                   351 lines
+#   @updated        Fri Dec 25 08:13:17 UTC 2026
+#   @entries        1,534,743 ips
+#                   356 subnets
+#                   356 lines
 #   @asn            AS36352, AS394738
-#   @expires        4 hours
+#   @expires        
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200082-BUR 1798186398 3319172312</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #   @category       Uncategorized
 #
 #   No description provided
@@ -203,6 +219,11 @@
 152.232.48.0/22
 152.232.52.0/23
 154.7.231.0/24
+154.16.112.0/24
+154.16.114.0/23
+154.16.117.0/24
+154.16.118.0/23
+154.16.144.0/22
 154.17.157.0/24
 154.29.14.0/24
 155.94.128.0/18

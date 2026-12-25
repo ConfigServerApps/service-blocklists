@@ -5,15 +5,47 @@
 #   @source         None
 #   @id             geolite_asn_C_cox_communications_ipset
 #   @uuid           8760ecc8-1336-3af2-8587-2f88bbce0a79
-#   @updated        Thu Dec 24 08:30:39 UTC 2026
-#   @entries        13,575,996 ips
-#                   25,045 subnets
-#                   25,045 lines
+#   @updated        Fri Dec 25 08:53:13 UTC 2026
+#   @entries        13,575,486 ips
+#                   25,024 subnets
+#                   25,024 lines
 #   @asn            AS22773, AS13432, AS26146, AS26204, AS31771
 #                   AS22318, AS15218, AS25904, AS13493, AS14710
 #                   AS12064, AS6298
-#   @expires        6 hours
-#   @category       Uncategorized
+#   @expires        
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200072-BUR 1798188794 1833765758</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
+#   @category       
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-hhr-khhr2060035-HHR 1798188794 216159607</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #
 #   Includes both IPv4 and IPv6 networks merged
 # #
@@ -63,7 +95,6 @@
 23.143.12.0/24
 23.143.52.0/24
 23.143.100.0/24
-23.143.140.0/24
 23.143.148.0/24
 23.143.212.0/24
 23.143.228.0/24
@@ -612,7 +643,6 @@
 51.194.56.0/22
 51.241.242.0/24
 52.128.160.0/19
-62.32.35.0/24
 64.7.240.0/23
 64.16.128.0/22
 64.16.133.0/24
@@ -4281,19 +4311,7 @@
 72.199.8.0/21
 72.199.16.0/20
 72.199.32.0/19
-72.199.64.0/21
-72.199.72.0/23
-72.199.74.0/24
-72.199.75.0/28
-72.199.75.16/31
-72.199.75.19/32
-72.199.75.20/30
-72.199.75.24/29
-72.199.75.32/27
-72.199.75.64/26
-72.199.75.128/25
-72.199.76.0/22
-72.199.80.0/20
+72.199.64.0/19
 72.199.96.0/20
 72.199.112.0/23
 72.199.114.0/26
@@ -6629,14 +6647,7 @@
 174.65.174.128/25
 174.65.175.0/24
 174.65.176.0/23
-174.65.178.0/30
-174.65.178.4/31
-174.65.178.7/32
-174.65.178.8/29
-174.65.178.16/28
-174.65.178.32/27
-174.65.178.64/26
-174.65.178.128/25
+174.65.178.0/24
 174.65.179.0/26
 174.65.179.64/27
 174.65.179.96/28
