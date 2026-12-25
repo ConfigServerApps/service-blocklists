@@ -5,44 +5,12 @@
 #   @source         https://blocklist.configserver.dev/threats/smtp_365d.ipset
 #   @id             threats_smtp_365d_ipset
 #   @uuid           829f5de1-1d81-3c37-813b-e9f857a8fe46
-#   @updated        Fri Dec 25 00:03:19 UTC 2026
-#   @entries        22,634 ips
+#   @updated        Fri Dec 25 03:59:39 UTC 2026
+#   @entries        22,646 ips
 #                   1,625 subnets
-#                   19,108 lines
-#   @expires        
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-bur-kbur8200159-BUR 1798156999 1600680298</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
-#   @category       
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-hhr-khhr2060041-HHR 1798156999 448820443</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+#                   19,121 lines
+#   @expires        4 hours
+#   @category       Threats
 #
 #   ConfigServer Threat Database › SMTP › 1 Day
 #   Simple Mail Transfer Protocol
@@ -71,6 +39,7 @@
 #   due to IP reuse, NAT, and infrastructure changes across providers.
 # #
 
+<p>Backend.max_conn/32
 1.24.16.6
 1.24.16.32
 1.24.16.46
@@ -340,6 +309,7 @@
 4.172.78.9
 4.172.78.15
 4.172.78.16
+4.172.78.54
 4.172.78.83
 4.227.154.232
 4.227.155.94
@@ -358,6 +328,7 @@
 4.236.164.40
 4.239.70.14
 4.239.70.24
+4.239.70.109
 4.239.71.25
 4.239.71.106
 4.239.71.110
@@ -1730,6 +1701,7 @@
 20.40.252.29
 20.40.252.83
 20.40.252.132
+20.41.161.70
 20.41.162.10
 20.42.56.139
 20.42.56.227
@@ -6066,6 +6038,7 @@
 35.210.89.162
 35.210.89.237
 35.210.93.49
+35.210.93.97
 35.210.93.127
 35.210.93.174
 35.210.93.182
@@ -6168,6 +6141,7 @@
 35.210.160.35
 35.210.160.81
 35.210.161.103
+35.210.162.204
 35.210.163.9
 35.210.163.126
 35.210.166.45
@@ -8587,6 +8561,7 @@
 52.15.191.16
 52.15.212.212
 52.15.255.212
+52.27.202.10
 52.51.15.115
 52.53.0.173
 52.53.125.7
@@ -10978,6 +10953,7 @@
 87.251.64.128/31
 87.251.64.131
 87.251.64.132/31
+87.251.64.144
 87.251.79.41
 87.251.87.16
 87.253.131.10
@@ -11500,6 +11476,7 @@
 93.123.109.40/31
 93.123.109.63
 93.123.109.112
+93.123.109.115
 93.123.109.118
 93.123.109.120/30
 93.123.109.124/31
@@ -13601,6 +13578,7 @@
 143.110.168.235
 143.110.169.3
 143.110.169.100
+143.110.170.150
 143.110.171.94
 143.110.173.9
 143.110.175.51
@@ -15438,6 +15416,7 @@
 165.232.39.244
 165.232.40.254
 165.232.42.57
+165.232.43.22
 165.232.45.70
 165.232.45.225
 165.232.58.129
@@ -16008,6 +15987,7 @@
 172.105.212.74
 172.131.100.92
 172.131.100.112
+172.131.100.130
 172.131.100.167
 172.131.100.197
 172.169.158.144
@@ -17354,6 +17334,7 @@
 192.253.248.148
 193.3.53.2
 193.8.186.29
+193.8.186.31
 193.24.211.52
 193.29.13.54
 193.29.13.125

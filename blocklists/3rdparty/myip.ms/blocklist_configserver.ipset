@@ -5,46 +5,41 @@
 #   @source         https://myip.ms/files/blacklist/csf/latest_blacklist.txt
 #   @id             3rdparty_myip_ms_blocklist_configserver_ipset
 #   @uuid           08a07fb6-3cb0-39cf-aebe-3d9fe96f5496
-#   @updated        Fri Dec 25 00:06:48 UTC 2026
+#   @updated        Fri Dec 25 04:02:52 UTC 2026
 #   @entries        1,113 ips
 #                   75 subnets
 #                   932 lines
-#   @expires        
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-hhr-khhr2060054-HHR 1798157209 673443741</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+#   @expires        4 hours
 #   @category       3rdParty
 #
-
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-hhr-khhr2060046-HHR 1798157209 3156221926</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+#   myip.ms › cPanel / ConfigServer Firewall
+#   
+#   List of IP addresses within the last 10 days that have been confirmed by
+#   myip.ms to be bots / malicious.
+#   
+#   Compatible with cPanel and CSF Firewall.
+#   
+#   Notes for CSF Firewall: 
+#       Add/Replace Blacklist IPs in /etc/csf/csf.deny
+#       DENY_IP_LIMIT       Max number of IPs that can be saved in /etc/csf/csf.deny
+#                           (default: 100)
+#   
+#       To Increase Limit   [WHM]       Plugins => Configserver Security &
+#                                       firewall => Firewall configuration 
+#                           
+#                           [MANUAL     Edit => /etc/csf/csf.conf; change value. 
+#                                       DENY_IP_LIMIT = 0 (unlimited).
+#   
+#                           Restart firewall after making changes.
+#   
+#   This third-party blocklist is not maintained by ConfigServer; IPs are
+#   sourced externally and not curated by us. We do however, validate the
+#   blocklist to ensure that it only contains properly validated IP addresses,
+#   and does not include any non-relevant or malicious data beyond the scope
+#   of the source.
+#   
+#   Use at the administrator’s discretion based on risk tolerance and
+#   environment requirements.
 # #
 
 2.26.123.110

@@ -5,28 +5,12 @@
 #   @source         https://blocklist.configserver.dev/tor_exitnodes.ipset
 #   @id             tor_exitnodes_ipset
 #   @uuid           9d63ca5e-2c49-3352-bc9f-3d6ace1edd1e
-#   @updated        Fri Dec 25 00:01:20 UTC 2026
-#   @entries        1,347 ips
+#   @updated        Fri Dec 25 03:58:52 UTC 2026
+#   @entries        1,348 ips
 #                   106 subnets
-#                   739 lines
+#                   740 lines
 #   @expires        7 days
-#   @category       
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-bur-kbur8200134-BUR 1798156880 3986864099</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+#   @category       Special
 #
 #   Tor Exit Node Blocklist
 #   
@@ -434,6 +418,7 @@
 147.90.234.115
 147.90.234.116/31
 147.90.234.118
+147.90.234.133
 147.90.234.159
 147.90.234.213
 147.90.234.214

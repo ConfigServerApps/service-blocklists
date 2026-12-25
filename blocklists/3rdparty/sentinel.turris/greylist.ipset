@@ -2,49 +2,37 @@
 #   🧱 Firewall Blocklist - blocklists/3rdparty/sentinel.turris/greylist.ipset
 #
 #   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/3rdparty/sentinel.turris/greylist.ipset
-#   @source         
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-bur-kbur8200154-BUR 1798157218 3232949385</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+#   @source         https://view.sentinel.turris.cz/greylist-data/greylist-latest.csv
 #   @id             3rdparty_sentinel_turris_greylist_ipset
 #   @uuid           59b4c9ab-a8a6-3781-8dc1-c7d22dc974ab
-#   @updated        Fri Dec 25 00:06:58 UTC 2026
+#   @updated        Fri Dec 25 04:03:00 UTC 2026
 #   @entries        10,222 ips
 #                   446 subnets
 #                   9,623 lines
 #   @expires        4 hours
 #   @category       3rdParty
 #
-
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-bur-kbur8200087-BUR 1798157218 3162468341</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+#   TurrisTech › Sentinel Attackers
+#   
+#   This blocklist is generated from the Turris Sentinel network, a distributed
+#   security telemetry system run on Turris routers that reports suspicious
+#   and malicious activity observed in real-world traffic.
+#   
+#   It contains IP addresses associated with automated attacks such as SSH
+#   brute-force attempts, service probing, and other unauthorized access
+#   behavior detected across participating devices.
+#   
+#   The list is intended for defensive blocking and reputation-based filtering
+#   of actively observed attacker infrastructure.
+#   
+#   This third-party blocklist is not maintained by ConfigServer; IPs are
+#   sourced externally and not curated by us. We do however, validate the
+#   blocklist to ensure that it only contains properly validated IP addresses,
+#   and does not include any non-relevant or malformed data beyond the scope
+#   of the source.
+#   
+#   Use at the administrator’s discretion based on risk tolerance and
+#   environment requirements.
 # #
 
 1.15.52.154

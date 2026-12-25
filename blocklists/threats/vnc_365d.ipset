@@ -2,67 +2,45 @@
 #   🧱 Firewall Blocklist - blocklists/threats/vnc_365d.ipset
 #
 #   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/threats/vnc_365d.ipset
-#   @source         
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-bur-kbur8200047-BUR 1798156913 1622090965</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+#   @source         https://blocklist.configserver.dev/threats/vnc_365d.ipset
 #   @id             threats_vnc_365d_ipset
 #   @uuid           c992cba6-d4db-3cb8-b5a6-eeeaa23616cb
-#   @updated        Fri Dec 25 00:01:52 UTC 2026
-#   @entries        24,945 ips
+#   @updated        Fri Dec 25 03:59:09 UTC 2026
+#   @entries        24,956 ips
 #                   1,566 subnets
-#                   20,724 lines
-#   @expires        
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-hhr-khhr2060052-HHR 1798156913 2913296431</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+#                   20,750 lines
+#   @expires        4 hours
 #   @category       Threats
 #
-
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-bur-kbur8200118-BUR 1798156913 480888988</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+#   ConfigServer Threat Database › VNC › 365 Days
+#   Virtual Network Computing (VNC)
+#   
+#   These blocklists are maintained directly by ConfigServer and are
+#   compiled from connection attempts against our VNC honeypots, as
+#   well as unauthorized access attempts targeting remote desktop
+#   services we operate.
+#   
+#   The threat feeds capture malicious VNC activity across exposed
+#   internet-facing infrastructure, including automated scanners and
+#   brute force tools commonly used against remote graphical access
+#   services.
+#   
+#   IP addresses included in this dataset have been observed attempting
+#   actions such as credential brute forcing, unauthorized access
+#   attempts, vulnerability scanning, and automated probing of VNC
+#   endpoints.
+#   
+#   Blocklists prefixed with `_1d` represent activity observed within
+#   the most recent 24-hour period and reflect confirmed VNC connection
+#   attempts during that window, treated as high-confidence indicators
+#   of malicious behavior.
+#   
+#   Blocklists prefixed with `_365d` are cumulative datasets covering
+#   a one-year period and may include a higher rate of false positives
+#   due to IP reuse, NAT, and infrastructure changes across providers.
 # #
 
+<p>Backend.max_conn/32
 1.14.3.170
 1.24.16.3
 1.24.16.11
@@ -710,6 +688,7 @@
 8.163.8.225
 8.163.37.57
 8.163.43.242
+8.163.62.33
 8.163.85.124
 8.163.94.85
 8.163.100.203
@@ -854,6 +833,7 @@
 8.216.8.64
 8.216.8.78
 8.216.8.87
+8.216.8.90
 8.216.8.108
 8.216.8.206
 8.216.8.217
@@ -3456,6 +3436,7 @@
 35.206.134.210
 35.206.135.80
 35.206.135.88
+35.206.136.135
 35.206.139.23
 35.206.139.131
 35.206.140.3
@@ -3474,6 +3455,7 @@
 35.206.153.174
 35.206.153.176
 35.206.153.241
+35.206.155.5
 35.206.155.99
 35.206.155.153
 35.206.160.252
@@ -3591,6 +3573,7 @@
 35.210.93.182
 35.210.94.98
 35.210.97.202
+35.210.99.13
 35.210.99.213
 35.210.101.13
 35.210.103.88
@@ -3624,6 +3607,7 @@
 35.210.130.159
 35.210.132.2
 35.210.132.48
+35.210.132.201
 35.210.133.203
 35.210.135.135
 35.210.136.132
@@ -8030,6 +8014,7 @@
 78.138.129.153
 78.156.232.97
 78.156.235.64
+78.176.103.213
 78.180.175.74
 78.190.232.200
 78.191.12.8
@@ -14575,6 +14560,7 @@
 154.219.123.114
 154.219.123.154
 154.247.144.44
+155.2.191.25
 155.2.217.29
 155.94.193.227
 155.212.243.115
@@ -15777,6 +15763,7 @@
 167.71.127.44
 167.71.128.92
 167.71.129.110
+167.71.136.240
 167.71.142.178
 167.71.143.6
 167.71.143.137
@@ -15787,6 +15774,7 @@
 167.71.195.124
 167.71.206.240
 167.71.209.241
+167.71.216.151
 167.86.71.233
 167.86.76.136
 167.86.81.93
@@ -17181,6 +17169,7 @@
 182.242.169.4
 182.254.228.33
 183.47.50.9
+183.80.195.115
 183.80.221.201
 183.81.169.12
 183.81.169.76
@@ -20786,4 +20775,18 @@
 223.199.181.197
 223.199.185.184
 223.199.191.217
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<!DOCTYPE
+</body>
+</head>
+</html>
+<?xml
+<body>
+<h1>Error
+<h3>Error
+<head>
+<hr>
+<html>
+<p>Varnish
+<title>503
 For
