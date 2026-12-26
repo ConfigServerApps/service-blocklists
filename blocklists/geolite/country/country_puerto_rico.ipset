@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 25 08:50:39 UTC 2026
-#   @entries        1,194,160 ips
-#                   1,158 subnets
-#                   1,158 lines
+#   @updated        Sat Dec 26 08:33:55 UTC 2026
+#   @entries        1,194,163 ips
+#                   1,161 subnets
+#                   1,161 lines
 #   @country        Puerto Rico (PR)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -979,7 +979,10 @@
 2605:ba00:3110::/44
 2605:ba00:3120::/43
 2605:ba00:3200::/44
-2605:ba00:3210::/48
+2605:ba00:3210::/52
+2605:ba00:3210:1000::/53
+2605:ba00:3210:1800::/54
+2605:ba00:3210:1c00::/55
 2605:ba00:3218::/45
 2605:ba00:3220::/43
 2605:ba00:4100::/44

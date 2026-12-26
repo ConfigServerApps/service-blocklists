@@ -2,26 +2,10 @@
 #   🧱 Firewall Blocklist - blocklists/privacy/facebook.ipset
 #
 #   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/privacy/facebook.ipset
-#   @source         
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-bur-kbur8200145-BUR 1798186485 852519184</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+#   @source         https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/
 #   @id             privacy_facebook_ipset
 #   @uuid           79b67631-cfc1-3ad8-afab-92ac9e78061a
-#   @updated        Fri Dec 25 08:14:44 UTC 2026
+#   @updated        Sat Dec 26 07:55:33 UTC 2026
 #   @entries        545,392 ips
 #                   138 subnets
 #                   138 lines
@@ -29,23 +13,19 @@
 #   @expires        6 hours
 #   @category       Privacy
 #
-
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-hhr-khhr2060051-HHR 1798186485 1069142519</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+#   FacebookBot crawls public web pages to help improve Facebook's
+#   language models for speech recognition. The crawler follows
+#   polite web crawling practices and respects robots.txt rules.
+#   
+#   You can identify FacebookBot traffic by its User-Agent string or
+#   by its originating IP addresses.
+#   
+#   User-Agent string used by FacebookBot:
+#       Mozilla/5.0 (compatible; FacebookBot/1.0; 
+#       +https://developers.facebook.com/docs/sharing/webmasters/facebookbot/)
+#   
+#   To get the list of IP blocks used by FacebookBot, run:
+#       whois -h whois.radb.net -- '-i origin AS32934' | grep ^route
 # #
 
 31.13.24.0/21

@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 25 08:50:13 UTC 2026
-#   @entries        122,704 ips
-#                   174 subnets
-#                   174 lines
+#   @updated        Sat Dec 26 08:33:24 UTC 2026
+#   @entries        122,701 ips
+#                   171 subnets
+#                   171 lines
 #   @country        French Guiana (GF)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -149,9 +149,6 @@
 2a01:cb20:c800::/37
 2a01:cb20:d000::/36
 2a01:cb20:e000::/35
-2a01:cde0:10a::/50
-2a01:cde0:10a:4000::/51
-2a01:cde0:10a:8000::/49
 2a01:cde0:10b::/48
 2a02:26f7:e980:4000::/64
 2a02:26f7:e980:c280::/64

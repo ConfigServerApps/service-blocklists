@@ -5,28 +5,12 @@
 #   @source         None
 #   @id             geolite_asn_C_china_networks_ipset
 #   @uuid           ebc0bda6-2f1b-3206-b3e3-f73dbb381343
-#   @updated        Fri Dec 25 08:52:52 UTC 2026
+#   @updated        Sat Dec 26 08:36:14 UTC 2026
 #   @entries        3,308,297 ips
 #                   421 subnets
 #                   421 lines
 #   @asn            AS4847
-#   @expires        
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-bur-kbur8200114-BUR 1798188773 1936208071</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+#   @expires        6 hours
 #   @category       Uncategorized
 #
 #   Includes both IPv4 and IPv6 networks merged

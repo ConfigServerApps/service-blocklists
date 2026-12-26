@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 25 08:50:21 UTC 2026
-#   @entries        166,595 ips
-#                   229 subnets
-#                   229 lines
+#   @updated        Sat Dec 26 08:33:34 UTC 2026
+#   @entries        166,851 ips
+#                   230 subnets
+#                   230 lines
 #   @country        Jersey (JE)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -32,6 +32,7 @@
 62.68.176.0/21
 62.68.184.0/22
 69.195.170.44/31
+80.224.176.0/24
 81.20.176.0/20
 82.112.128.0/19
 83.137.248.0/21

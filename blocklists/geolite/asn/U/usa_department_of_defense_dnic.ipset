@@ -2,26 +2,10 @@
 #   🧱 Firewall Blocklist - blocklists/geolite/asn/U/usa_department_of_defense_dnic.ipset
 #
 #   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/geolite/asn/U/usa_department_of_defense_dnic.ipset
-#   @source         
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-bur-kbur8200099-BUR 1798188863 2180305008</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+#   @source         None
 #   @id             geolite_asn_U_usa_department_of_defense_dnic_ipset
 #   @uuid           71760bb8-f9fb-338c-bc20-b6585a0f506c
-#   @updated        Fri Dec 25 08:54:22 UTC 2026
+#   @updated        Sat Dec 26 08:37:40 UTC 2026
 #   @entries        280,138,164 ips
 #                   13,083 subnets
 #                   13,083 lines

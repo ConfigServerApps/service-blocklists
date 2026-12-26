@@ -2,26 +2,10 @@
 #   🧱 Firewall Blocklist - blocklists/geolite/asn/A/apple_inc.ipset
 #
 #   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/geolite/asn/A/apple_inc.ipset
-#   @source         
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-bur-kbur8200091-BUR 1798188742 2889498225</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+#   @source         None
 #   @id             geolite_asn_A_apple_inc_ipset
 #   @uuid           30a2e9a2-bcd7-36ba-910f-3e71a32ea299
-#   @updated        Fri Dec 25 08:52:22 UTC 2026
+#   @updated        Sat Dec 26 08:35:45 UTC 2026
 #   @entries        16,937,614 ips
 #                   212 subnets
 #                   212 lines

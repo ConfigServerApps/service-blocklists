@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 25 08:50:16 UTC 2026
-#   @entries        2,466,569 ips
-#                   1,153 subnets
-#                   1,153 lines
+#   @updated        Sat Dec 26 08:33:27 UTC 2026
+#   @entries        2,466,568 ips
+#                   1,152 subnets
+#                   1,152 lines
 #   @country        Croatia (HR)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -1011,7 +1011,6 @@
 2a00:79e0:ffe2:8800::/56
 2a00:79e1:2800:c200::/56
 2a00:79e1:3800:c200::/56
-2a00:f5a0::/29
 2a01:7c40::/32
 2a01:a760::/32
 2a01:ce8d:2000::/36

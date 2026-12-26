@@ -5,8 +5,8 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 25 08:50:21 UTC 2026
-#   @entries        666,824 ips
+#   @updated        Sat Dec 26 08:33:34 UTC 2026
+#   @entries        667,080 ips
 #                   642 subnets
 #                   642 lines
 #   @country        Jordan (JO)
@@ -78,7 +78,7 @@
 62.72.179.0/24
 62.72.180.0/24
 62.72.184.0/22
-62.72.191.0/24
+62.72.190.0/23
 63.246.33.64/26
 66.103.19.239/32
 69.84.203.128/26

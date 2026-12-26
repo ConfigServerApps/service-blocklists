@@ -5,8 +5,8 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 25 08:50:46 UTC 2026
-#   @entries        2,793,262 ips
+#   @updated        Sat Dec 26 08:34:03 UTC 2026
+#   @entries        2,793,264 ips
 #                   1,827 subnets
 #                   1,827 lines
 #   @country        Slovakia (SK)
@@ -553,7 +553,7 @@
 149.6.26.96/29
 149.6.26.112/29
 149.6.26.144/28
-149.6.26.192/31
+149.6.26.192/30
 149.7.159.48/29
 149.7.224.8/29
 149.7.224.16/29

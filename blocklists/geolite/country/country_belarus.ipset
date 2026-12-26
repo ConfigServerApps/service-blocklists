@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 25 08:49:48 UTC 2026
-#   @entries        1,888,482 ips
-#                   734 subnets
-#                   734 lines
+#   @updated        Sat Dec 26 08:32:53 UTC 2026
+#   @entries        1,888,738 ips
+#                   735 subnets
+#                   735 lines
 #   @country        Belarus (BY)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -44,6 +44,7 @@
 45.134.26.0/24
 45.135.234.0/24
 45.145.160.0/24
+45.147.255.0/24
 45.149.175.0/24
 45.155.60.0/24
 45.199.246.0/23

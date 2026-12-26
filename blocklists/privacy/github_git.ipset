@@ -5,27 +5,11 @@
 #   @source         https://blocklist.configserver.dev/
 #   @id             privacy_github_git_ipset
 #   @uuid           be0e1b45-b006-3cc0-8520-22931bf98dcd
-#   @updated        Fri Dec 25 08:15:17 UTC 2026
+#   @updated        Sat Dec 26 07:56:08 UTC 2026
 #   @entries        11,528 ips
 #                   84 subnets
 #                   120 lines
-#   @expires        
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-bur-kbur8200128-BUR 1798186518 3227293189</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+#   @expires        4 hours
 #   @category       Uncategorized
 #
 #   No description provided

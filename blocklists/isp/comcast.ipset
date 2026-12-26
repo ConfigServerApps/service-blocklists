@@ -5,7 +5,7 @@
 #   @source         https://blocklist.configserver.dev/
 #   @id             isp_comcast_ipset
 #   @uuid           09606518-a08a-36f8-a001-3be67dedd4bd
-#   @updated        Fri Dec 25 08:26:44 UTC 2026
+#   @updated        Sat Dec 26 08:08:29 UTC 2026
 #   @entries        70,594,112 ips
 #                   874 subnets
 #                   874 lines
@@ -18,42 +18,10 @@
 #                   AS36732, AS36196, AS33542, AS33351, AS23266
 #                   AS23253, AS21508, AS16748, AS14668, AS14042
 #                   AS13385, AS13367, AS11025
-#   @expires        
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-hhr-khhr2060047-HHR 1798187205 1210135808</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+#   @expires        4 hours
 #   @category       Uncategorized
 #
-
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-bur-kbur8200162-BUR 1798187205 1587532184</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+#   No description provided
 # #
 
 4.16.224.48/29

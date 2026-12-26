@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 25 08:49:46 UTC 2026
-#   @entries        222,375 ips
-#                   211 subnets
-#                   211 lines
+#   @updated        Sat Dec 26 08:32:50 UTC 2026
+#   @entries        222,377 ips
+#                   210 subnets
+#                   210 lines
 #   @country        Brunei Darussalam (BN)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -88,8 +88,7 @@
 104.30.182.240/31
 108.171.111.64/26
 109.111.197.128/25
-116.0.86.0/30
-116.0.86.4/31
+116.0.86.0/29
 118.103.248.0/21
 119.160.128.0/18
 134.82.74.152/29

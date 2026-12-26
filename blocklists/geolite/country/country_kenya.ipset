@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 25 08:50:23 UTC 2026
-#   @entries        6,392,117 ips
-#                   1,379 subnets
-#                   1,379 lines
+#   @updated        Sat Dec 26 08:33:36 UTC 2026
+#   @entries        6,392,118 ips
+#                   1,380 subnets
+#                   1,380 lines
 #   @country        Kenya (KE)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -115,6 +115,7 @@
 41.212.16.0/21
 41.212.24.0/23
 41.212.26.0/24
+41.212.27.5/32
 41.212.28.0/22
 41.212.32.0/23
 41.212.34.0/24

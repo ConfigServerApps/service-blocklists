@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 25 08:50:26 UTC 2026
-#   @entries        1,258,640 ips
-#                   2,676 subnets
-#                   2,676 lines
+#   @updated        Sat Dec 26 08:33:40 UTC 2026
+#   @entries        1,262,736 ips
+#                   2,677 subnets
+#                   2,677 lines
 #   @country        Republic Moldova (MD)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -437,6 +437,7 @@
 149.126.9.48/29
 150.228.58.0/23
 151.244.219.0/24
+153.70.240.0/20
 154.14.18.24/29
 154.14.229.96/29
 154.56.2.0/24

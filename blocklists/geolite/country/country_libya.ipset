@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 25 08:50:26 UTC 2026
-#   @entries        486,771 ips
-#                   242 subnets
-#                   242 lines
+#   @updated        Sat Dec 26 08:33:39 UTC 2026
+#   @entries        487,796 ips
+#                   244 subnets
+#                   244 lines
 #   @country        Libya (LY)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -60,6 +60,7 @@
 102.68.128.0/21
 102.69.0.0/17
 102.164.96.0/21
+102.200.76.0/22
 102.201.0.0/22
 102.201.44.0/22
 102.201.116.0/22
@@ -250,6 +251,7 @@
 2c0f:3200::/32
 2c0f:3bc0::/32
 2c0f:54c0::/32
+2c0f:6120::/32
 2c0f:6a40::/32
 2c0f:6d80::/32
 2c0f:6e40::/32

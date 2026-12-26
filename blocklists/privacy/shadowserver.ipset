@@ -2,26 +2,10 @@
 #   🧱 Firewall Blocklist - blocklists/privacy/shadowserver.ipset
 #
 #   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/privacy/shadowserver.ipset
-#   @source         
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-hhr-khhr2060050-HHR 1798186790 653406339</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+#   @source         https://blocklist.configserver.dev/
 #   @id             privacy_shadowserver_ipset
 #   @uuid           1e020598-1b53-3795-8d12-34242a9f4bdf
-#   @updated        Fri Dec 25 08:19:49 UTC 2026
+#   @updated        Sat Dec 26 08:01:13 UTC 2026
 #   @entries        61,462 ips
 #                   56 subnets
 #                   56 lines

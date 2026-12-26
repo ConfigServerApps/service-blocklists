@@ -2,26 +2,10 @@
 #   🧱 Firewall Blocklist - blocklists/geolite/country/country_timorleste.ipset
 #
 #   @repo           https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/geolite/country/country_timorleste.ipset
-#   @service        
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-hhr-khhr2060026-HHR 1798188650 388460688</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+#   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 25 08:50:50 UTC 2026
+#   @updated        Sat Dec 26 08:34:06 UTC 2026
 #   @entries        30,272 ips
 #                   186 subnets
 #                   186 lines

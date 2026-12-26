@@ -5,7 +5,7 @@
 #   @source         None
 #   @id             geolite_asn_A_att_ipset
 #   @uuid           8176c328-6909-3632-9a50-e5d19a873cea
-#   @updated        Fri Dec 25 08:52:27 UTC 2026
+#   @updated        Sat Dec 26 08:35:50 UTC 2026
 #   @entries        103,355,672 ips
 #                   69,099 subnets
 #                   69,099 lines
@@ -15,23 +15,7 @@
 #                   AS4185, AS6431, AS4473, AS17258, AS3423
 #                   AS6269, AS4186, AS17232
 #   @expires        6 hours
-#   @category       
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-bur-kbur8200075-BUR 1798188748 2456322645</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+#   @category       Uncategorized
 #
 #   Includes both IPv4 and IPv6 networks merged
 # #

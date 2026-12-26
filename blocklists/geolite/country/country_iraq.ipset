@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 25 08:50:20 UTC 2026
-#   @entries        839,834 ips
-#                   1,712 subnets
-#                   1,712 lines
+#   @updated        Sat Dec 26 08:33:32 UTC 2026
+#   @entries        840,090 ips
+#                   1,710 subnets
+#                   1,710 lines
 #   @country        Iraq (IQ)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -735,9 +735,7 @@
 204.3.197.0/24
 204.3.209.0/24
 204.154.200.0/21
-204.157.176.0/22
-204.157.180.0/24
-204.157.182.0/23
+204.157.176.0/21
 212.47.61.0/24
 212.95.128.0/19
 212.126.96.0/19

@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Dec 25 08:50:16 UTC 2026
-#   @entries        497,566 ips
-#                   643 subnets
-#                   643 lines
+#   @updated        Sat Dec 26 08:33:27 UTC 2026
+#   @entries        498,078 ips
+#                   644 subnets
+#                   644 lines
 #   @country        Honduras (HN)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -34,6 +34,7 @@
 38.188.184.0/21
 38.210.22.0/23
 38.225.232.0/22
+38.226.222.0/23
 38.255.112.0/22
 41.180.163.0/24
 45.4.84.0/22

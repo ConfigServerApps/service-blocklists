@@ -2,52 +2,20 @@
 #   🧱 Firewall Blocklist - blocklists/privacy/digitalocean_asn.ipset
 #
 #   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/privacy/digitalocean_asn.ipset
-#   @source         
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-bur-kbur8200054-BUR 1798186415 3348810345</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+#   @source         https://blocklist.configserver.dev/
 #   @id             privacy_digitalocean_asn_ipset
 #   @uuid           88a7ed54-ef75-32e3-a514-fdec31d77784
-#   @updated        Fri Dec 25 08:13:35 UTC 2026
-#   @entries        3,319,559 ips
-#                   245 subnets
-#                   245 lines
+#   @updated        Sat Dec 26 07:54:08 UTC 2026
+#   @entries        3,320,071 ips
+#                   247 subnets
+#                   247 lines
 #   @asn            AS14061, AS39690, AS62567, AS133165, AS135340
 #                   AS200130, AS201229, AS202018, AS202109, AS205301
 #                   AS393406, AS394362
 #   @expires        4 hours
 #   @category       Uncategorized
 #
-
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-bur-kbur8200082-BUR 1798186415 3319363626</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+#   No description provided
 # #
 
 5.42.203.0/24
@@ -208,6 +176,8 @@
 151.245.213.0/24
 152.42.128.0/17
 153.116.16.0/23
+156.230.1.0/24
+156.230.10.0/24
 157.230.0.0/16
 157.245.0.0/16
 158.46.178.0/23
