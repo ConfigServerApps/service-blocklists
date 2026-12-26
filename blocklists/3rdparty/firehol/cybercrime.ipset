@@ -2,30 +2,65 @@
 #   🧱 Firewall Blocklist - blocklists/3rdparty/firehol/cybercrime.ipset
 #
 #   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/3rdparty/firehol/cybercrime.ipset
-#   @source         https://iplists.firehol.org/files/cybercrime.ipset
+#   @source         
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200091-BUR 1798283140 3943649234</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #   @id             3rdparty_firehol_cybercrime_ipset
 #   @uuid           0ed566eb-4d6c-3794-9727-282a6cc32127
-#   @updated        Sat Dec 26 04:03:30 UTC 2026
+#   @updated        Sat Dec 26 11:05:40 UTC 2026
 #   @entries        589 ips
 #                   4 subnets
 #                   585 lines
 #   @expires        4 hours
-#   @category       3rdParty
+#   @category       
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200155-BUR 1798283140 2385271012</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #
-#   FireHOL IP Blocklist › CyberCrime
-#   
-#   This blocklist is sourced from FireHOL and aggregates IP addresses
-#   from the CyberCrime project, which is a project aimed at tracking command
-#   and control.
-#   
-#   This third-party blocklist is not maintained by ConfigServer; IPs are
-#   sourced externally and not curated by us. We do however, validate the
-#   blocklist to ensure that it only contains properly validated IP addresses,
-#   and does not include any non-relevant or malformed data beyond the scope
-#   of the source.
-#   
-#   Use at the administrator’s discretion based on risk tolerance and
-#   environment requirements.
+
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-hhr-khhr2060050-HHR 1798283140 3235697728</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 # #
 
 1.12.77.136

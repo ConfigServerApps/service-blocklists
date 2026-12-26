@@ -2,51 +2,99 @@
 #   🧱 Firewall Blocklist - blocklists/3rdparty/dshield/blocklist.ipset
 #
 #   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/3rdparty/dshield/blocklist.ipset
-#   @source         https://www.dshield.org/block.txt
+#   @source         
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200116-BUR 1798283070 145927594</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #   @id             3rdparty_dshield_blocklist_ipset
 #   @uuid           462df9b1-e6f9-3f42-a83d-856f7f67b603
-#   @updated        Sat Dec 26 04:02:19 UTC 2026
+#   @updated        Sat Dec 26 11:04:30 UTC 2026
 #   @entries        5,120 ips
-#                   20 subnets
-#                   20 lines
-#   @expires        4 hours
-#   @category       3rdParty
+#                   19 subnets
+#                   19 lines
+#   @expires        
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200123-BUR 1798283070 3627403840</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
+#   @category       
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200114-BUR 1798283070 3006583906</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #
-#   DShield › SSH Bruteforce Attacks
-#   
-#   This list summarizes the top 20 attacking class C (/24) subnets
-#   over the last three days.
-#   
-#   All blocklists available at:
-#       https://www.dshield.org/feeds_doc.html
-#   
-#   This third-party blocklist is not maintained by ConfigServer; IPs are
-#   sourced externally and not curated by us. We do however, validate the
-#   blocklist to ensure that it only contains properly validated IP addresses,
-#   and does not include any non-relevant or malicious data beyond the scope
-#   of the source.
-#   
-#   Use at the administrator’s discretion based on risk tolerance and
-#   environment requirements.
+
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200152-BUR 1798283070 3940519870</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 # #
 
-45.156.128.0/24
-66.132.159.0/24
-66.132.172.0/24
+45.148.10.0/24
+64.62.197.0/24
+65.49.1.0/24
 66.132.186.0/24
-66.132.195.0/24
-69.5.169.0/24
+85.155.15.0/24
 85.217.140.0/24
+85.217.149.0/24
 91.196.152.0/24
-91.230.168.0/24
-147.185.132.0/24
+147.185.132.0/23
 151.243.11.0/24
-172.110.223.0/24
+156.225.1.0/24
 185.242.226.0/24
-193.47.62.0/24
 193.163.125.0/24
-195.182.16.0/24
-198.235.24.0/24
+195.178.110.0/24
+195.230.103.0/24
 199.165.159.0/24
 205.210.31.0/24
+216.25.89.0/24
 216.180.246.0/24

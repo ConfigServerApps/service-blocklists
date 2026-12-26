@@ -2,37 +2,65 @@
 #   🧱 Firewall Blocklist - blocklists/3rdparty/firehol/sblam.ipset
 #
 #   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/3rdparty/firehol/sblam.ipset
-#   @source         https://iplists.firehol.org/files/sblam.ipset
+#   @source         
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-hhr-khhr2060054-HHR 1798283205 4274429904</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #   @id             3rdparty_firehol_sblam_ipset
 #   @uuid           2db32d43-843f-3838-8676-8d839323142d
-#   @updated        Sat Dec 26 04:04:36 UTC 2026
+#   @updated        Sat Dec 26 11:06:45 UTC 2026
 #   @entries        1,192 ips
 #                   80 subnets
 #                   1,028 lines
-#   @expires        4 hours
+#   @expires        
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-hhr-khhr2060027-HHR 1798283205 3411260357</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #   @category       3rdParty
 #
-#   FireHOL IP Blocklist › Sblam!
-#   
-#   This blocklist is sourced from FireHOL and aggregates IP addresses
-#   from the Sblam! project.
-#   
-#   Sblam! is a service that effectively secures forms for comments on blogs,
-#   forums and guest books before spam : advertisements for drugs, porn,
-#   casinos and other junk messages mass-sent by bots. Automatically detects
-#   and rejects unwanted messages in a way that is invisible to normal users.
-#   
-#   As of May 2026, this list is no longer being updated by Sblam. IPs within
-#   this list will grow static and unchanged.
-#   
-#   This third-party blocklist is not maintained by ConfigServer; IPs are
-#   sourced externally and not curated by us. We do however, validate the
-#   blocklist to ensure that it only contains properly validated IP addresses,
-#   and does not include any non-relevant or malformed data beyond the scope
-#   of the source.
-#   
-#   Use at the administrator’s discretion based on risk tolerance and
-#   environment requirements.
+
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200154-BUR 1798283205 3239062161</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 # #
 
 2.56.10.36

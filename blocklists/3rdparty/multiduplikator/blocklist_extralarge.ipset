@@ -5,10 +5,10 @@
 #   @source         https://raw.githubusercontent.com/multiduplikator/mikrotik_blocklist/main/blocklist_xl.txt
 #   @id             3rdparty_multiduplikator_blocklist_extralarge_ipset
 #   @uuid           708a8b75-08ce-3867-b5f5-089343f2302f
-#   @updated        Sat Dec 26 04:04:58 UTC 2026
-#   @entries        1 ips
+#   @updated        Sat Dec 26 11:07:06 UTC 2026
+#   @entries        0 ips
 #                   0 subnets
-#                   3 lines
+#                   34 lines
 #   @expires        4 hours
 #   @category       3rdParty
 #
@@ -64,6 +64,37 @@
 #   environment requirements.
 # #
 
-404:
-Found
-Not
+<p>Backend.max_conn/32
+Backend.max_conn/32
+version="1.0"/32
+1.0/32
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+"-//W3C//DTD
+<!DOCTYPE
+</body>
+</head>
+</html>
+<?xml
+<body>
+<h1>Error
+<h3>Error
+<head>
+<hr>
+<html>
+<p>Varnish
+<title>503
+PUBLIC
+Strict//EN"
+XHTML
+cache
+cache-bur-kbur8200140-BUR
+encoding="utf-8"?>
+html
+reached</h1>
+reached</p>
+reached</title>
+server</p>
+503
+54113</h3>
+281814035</p>
+1798283227

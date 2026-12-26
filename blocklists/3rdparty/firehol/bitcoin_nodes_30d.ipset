@@ -2,17 +2,49 @@
 #   🧱 Firewall Blocklist - blocklists/3rdparty/firehol/bitcoin_nodes_30d.ipset
 #
 #   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/3rdparty/firehol/bitcoin_nodes_30d.ipset
-#   @source         https://blocklist.configserver.dev/
+#   @source         
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200140-BUR 1798283136 281276288</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #   @id             3rdparty_firehol_bitcoin_nodes_30d_ipset
 #   @uuid           a9763e53-1236-37d8-9488-ad6e3bd114c6
-#   @updated        Sat Dec 26 04:03:27 UTC 2026
+#   @updated        Sat Dec 26 11:05:36 UTC 2026
 #   @entries        15,789 ips
 #                   66 subnets
 #                   15,719 lines
 #   @expires        4 hours
 #   @category       Uncategorized
 #
-#   No description provided
+
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-hhr-khhr2060041-HHR 1798283136 3974779237</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 # #
 
 0.9.2.1

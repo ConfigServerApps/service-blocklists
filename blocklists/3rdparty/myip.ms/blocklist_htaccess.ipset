@@ -2,31 +2,65 @@
 #   🧱 Firewall Blocklist - blocklists/3rdparty/myip.ms/blocklist_htaccess.ipset
 #
 #   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/3rdparty/myip.ms/blocklist_htaccess.ipset
-#   @source         https://myip.ms/files/blacklist/htaccess/latest_blacklist.txt
+#   @source         
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-hhr-khhr2060041-HHR 1798283236 3977113963</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #   @id             3rdparty_myip_ms_blocklist_htaccess_ipset
 #   @uuid           312a12e9-4da8-397e-979f-e7d0a400c0e9
-#   @updated        Sat Dec 26 04:05:06 UTC 2026
+#   @updated        Sat Dec 26 11:07:16 UTC 2026
 #   @entries        1,113 ips
 #                   75 subnets
 #                   934 lines
 #   @expires        4 hours
-#   @category       3rdParty
+#   @category       
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200135-BUR 1798283236 2010470916</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #
-#   myip.ms › Htaccess
-#   
-#   List of IP addresses within the last 10 days that have been confirmed by
-#   myip.ms to be bots / malicious.
-#   
-#   Can be used to block IPs from accessing using htaccess.
-#   
-#   This third-party blocklist is not maintained by ConfigServer; IPs are
-#   sourced externally and not curated by us. We do however, validate the
-#   blocklist to ensure that it only contains properly validated IP addresses,
-#   and does not include any non-relevant or malicious data beyond the scope
-#   of the source.
-#   
-#   Use at the administrator’s discretion based on risk tolerance and
-#   environment requirements.
+
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200087-BUR 1798283236 316072695</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 # #
 
 2.26.123.110

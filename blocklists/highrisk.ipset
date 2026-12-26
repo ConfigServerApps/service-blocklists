@@ -2,15 +2,47 @@
 #   🧱 Firewall Blocklist - blocklists/highrisk.ipset
 #
 #   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/highrisk.ipset
-#   @source         https://blocklist.configserver.dev/highrisk.ipset
+#   @source         
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-hhr-khhr2060031-HHR 1798282889 2809549296</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #   @id             highrisk_ipset
 #   @uuid           036a7f19-6a5a-3109-af90-7e946d57b164
-#   @updated        Sat Dec 26 03:59:09 UTC 2026
+#   @updated        Sat Dec 26 11:01:29 UTC 2026
 #   @entries        8,223,619 ips
 #                   710 subnets
 #                   6,341 lines
 #   @expires        7 days
-#   @category       Master
+#   @category       
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200159-BUR 1798282889 3058326999</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #
 #   The IP addresses contained within this list are classified as the highest
 #   risk to your network and have a possibility that the activity which comes

@@ -5,25 +5,62 @@
 #   @source         https://gist.githubusercontent.com/BBcan177/bf29d47ea04391cb3eb0/raw/2ff035344d6dee55900edad92d573c53b9aa1b2c/MS-1
 #   @id             3rdparty_bbcan177_ms1_ipset
 #   @uuid           567fc508-9eef-3dfa-8f98-ef6ab8011387
-#   @updated        Sat Dec 26 04:00:11 UTC 2026
+#   @updated        Sat Dec 26 11:02:32 UTC 2026
 #   @entries        5,270,736 ips
 #                   55 subnets
 #                   2,763 lines
-#   @expires        4 hours
-#   @category       3rdParty
+#   @expires        
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200094-BUR 1798282952 3524700630</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
+#   @category       
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200108-BUR 1798282952 2094740241</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #
-#   BBcan177 Malicious Threats
-#   
-#   This list is curated by BBcan177 and contains known malicious threats.
-#   
-#   This third-party blocklist is not maintained by ConfigServer; IPs are
-#   sourced externally and not curated by us. We do however, validate the
-#   blocklist to ensure that it only contains properly validated IP addresses,
-#   and does not include any non-relevant or malicious data beyond the scope
-#   of the source.
-#   
-#   Use at the administrator’s discretion based on risk tolerance and
-#   environment requirements.
+
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-hhr-khhr2060031-HHR 1798282952 2811057666</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 # #
 
 1.35.32.95            # 742370496046583808

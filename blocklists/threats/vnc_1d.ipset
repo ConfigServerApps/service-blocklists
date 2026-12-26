@@ -2,54 +2,86 @@
 #   🧱 Firewall Blocklist - blocklists/threats/vnc_1d.ipset
 #
 #   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/threats/vnc_1d.ipset
-#   @source         https://blocklist.configserver.dev/threats/vnc_1d.ipset
+#   @source         
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200143-BUR 1798282911 2004595493</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #   @id             threats_vnc_1d_ipset
 #   @uuid           7452b0a9-c8b2-32c2-a5be-aac7f0c273cb
-#   @updated        Sat Dec 26 03:59:30 UTC 2026
-#   @entries        251 ips
-#                   3 subnets
-#                   248 lines
+#   @updated        Sat Dec 26 11:01:51 UTC 2026
+#   @entries        288 ips
+#                   4 subnets
+#                   284 lines
 #   @expires        4 hours
-#   @category       Threats
+#   @category       
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200062-BUR 1798282911 3577486044</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #
-#   ConfigServer Threat Database › VNC › 1 Day
-#   Virtual Network Computing (VNC)
-#   
-#   These blocklists are maintained directly by ConfigServer and are
-#   compiled from connection attempts against our VNC honeypots, as
-#   well as unauthorized access attempts targeting remote desktop
-#   services we operate.
-#   
-#   The threat feeds capture malicious VNC activity across exposed
-#   internet-facing infrastructure, including automated scanners and
-#   brute force tools commonly used against remote graphical access
-#   services.
-#   
-#   IP addresses included in this dataset have been observed attempting
-#   actions such as credential brute forcing, unauthorized access
-#   attempts, vulnerability scanning, and automated probing of VNC
-#   endpoints.
-#   
-#   Blocklists prefixed with `_1d` represent activity observed within
-#   the most recent 24-hour period and reflect confirmed VNC connection
-#   attempts during that window, treated as high-confidence indicators
-#   of malicious behavior.
-#   
-#   Blocklists prefixed with `_365d` are cumulative datasets covering
-#   a one-year period and may include a higher rate of false positives
-#   due to IP reuse, NAT, and infrastructure changes across providers.
+
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200145-BUR 1798282911 1927305077</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 # #
 
 1.235.192.131
+2.26.61.27
 2.57.122.167
 2.57.122.179
+2.187.120.64
+3.19.14.190
+3.144.218.150
 4.150.187.10
 4.150.188.161
 4.150.202.112
 4.246.228.62
+5.188.108.90
+8.133.194.197
+8.133.252.216
+8.136.240.234
 8.216.9.20
 8.216.14.99
 14.41.1.72
+18.118.100.31
 18.220.248.172
 20.46.243.67
 20.46.255.49
@@ -64,29 +96,29 @@
 20.124.91.62
 20.221.75.11
 23.26.237.134
+23.166.200.102
+24.84.234.243
 31.57.27.152
 31.129.155.41
-34.34.153.247
-34.53.201.24
-35.195.64.58
-35.206.136.135
+34.38.65.98
 35.206.140.3
-35.206.146.145
-35.206.155.5
-35.206.165.138
 35.210.18.237
 35.210.48.178
 35.210.54.245
 35.210.60.214
+35.210.64.81
 35.210.67.99
-35.210.99.13
 35.210.132.201
 35.210.137.3
 35.210.192.98
+35.210.216.67
 35.210.223.144
+35.241.187.0
 36.255.97.27
 37.248.172.85
 40.67.170.228
+43.99.37.82
+43.201.146.68
 43.228.157.17
 43.228.157.62
 43.228.157.82
@@ -103,20 +135,26 @@
 43.228.157.220
 45.79.115.134
 45.79.207.110
+45.92.186.9
 45.115.26.110
-45.140.222.167
+45.136.184.247
+45.140.222.165
+46.101.96.194
 47.32.128.247
 47.77.212.39
-47.84.130.53
+47.77.224.226
 47.84.201.241
-47.251.90.72
 47.251.98.112
+47.254.170.153
+48.102.228.150
 50.7.87.58
 51.91.18.203
 51.158.36.68
 51.158.205.47
 51.158.205.203
+58.151.88.135
 59.23.3.146
+61.228.57.147
 62.210.90.214/31
 62.210.172.222
 62.210.198.27
@@ -125,36 +163,29 @@
 64.205.72.143
 64.205.72.154
 64.205.72.162
+64.205.72.191
 64.205.72.252
 65.49.1.10
 65.49.1.52
 65.49.1.132
 65.49.1.142
-65.49.1.192
 65.49.1.212
 65.49.20.68
 66.228.62.150
 68.46.188.251
 68.187.186.160
-69.63.208.129
 70.113.136.86
 74.82.47.4/31
 74.249.178.45
 77.67.26.36
 77.67.26.83
 77.67.26.111
-77.67.26.133
-77.67.26.158
-77.67.26.197
-77.67.26.209
-77.67.26.231
 77.91.71.21
 77.239.124.135
 77.239.124.139
 80.70.96.139
 81.242.74.252
 82.47.22.196
-85.17.200.141
 85.106.106.50
 86.38.187.115
 86.38.187.141
@@ -163,36 +194,53 @@
 88.147.173.38
 88.201.143.144
 88.230.157.253
-89.238.185.19
 89.248.172.9
 91.191.209.9
+91.206.155.192
+92.118.189.245
+92.118.191.155
 93.127.152.164
 93.141.151.72
+93.170.44.64
 93.205.149.233
 94.26.105.16
 94.82.189.133
-95.168.174.220
+94.183.28.215
 95.170.13.171
 96.1.103.101
 102.165.10.125
 103.2.226.252
 103.22.182.201
 103.171.12.170
-104.28.249.213
+103.179.184.90
+103.179.243.42
 104.155.4.43
+104.199.26.126
 106.57.254.2
-106.117.107.53
 106.240.154.253
+107.170.72.25
 112.216.80.98
 112.217.111.18
 113.232.134.164
-118.44.137.94
 118.70.42.234
-125.235.61.209
+120.26.33.184
+121.43.25.67
+121.43.27.57
+134.49.82.70
+134.49.82.238
+134.49.92.236
 134.122.42.58
 134.122.45.119
 134.122.94.215
 135.119.114.99
+135.136.19.232
+135.136.51.45
+135.136.51.192
+135.136.123.172
+136.176.236.57
+136.176.236.219
+136.176.237.107
+136.176.239.212
 137.184.171.6
 137.184.190.180
 138.68.99.209
@@ -202,6 +250,10 @@
 139.100.17.168
 143.198.117.153
 143.244.47.90
+146.70.134.184
+146.70.173.111
+147.78.241.17
+148.153.56.174
 149.88.22.163
 150.129.10.54
 151.241.30.198
@@ -216,28 +268,32 @@
 151.243.11.173
 151.245.6.85
 154.62.226.16
+157.245.176.4
 159.100.14.117
 159.203.58.78
 165.22.9.166
 165.154.29.158
 165.154.29.189
 165.227.164.159
-165.232.40.193
 165.245.192.126
 165.245.194.151
 165.245.214.194
-167.172.57.131
 167.172.223.199
 168.144.60.188
+169.58.101.61
+169.150.201.45
+169.150.211.145
 169.211.232.182
 170.168.182.4
-172.5.122.13
 172.59.170.177
 172.174.209.191
 172.203.217.116
 172.232.253.221
-172.236.228.222
+172.236.228.197
+172.236.228.198
+172.236.228.208
 172.236.228.229
+173.22.169.72
 173.66.84.57
 175.214.22.90
 176.65.149.171
@@ -245,19 +301,26 @@
 178.62.104.76
 178.128.72.99
 178.128.196.100
-179.190.111.79
 183.80.195.115
 184.105.139.70
+184.105.247.194
 184.105.247.196
+185.65.133.73
+185.65.133.204
+185.184.222.152
+185.244.213.76
 187.14.82.83
+188.32.67.122
 188.191.112.46
 190.223.36.108
 192.142.54.54
 192.241.141.178
+193.32.127.172
 193.46.255.158
 193.47.62.137
-193.47.62.143
 193.178.226.7
+194.36.27.49
+194.36.27.191
 194.50.16.198
 194.164.107.4/31
 200.138.46.8
@@ -268,23 +331,19 @@
 201.79.12.193
 201.79.41.56
 203.138.98.222
-204.76.203.212
+204.76.203.212/31
 204.76.203.214
 204.76.203.221
 204.76.203.222
-207.175.76.72
-209.38.219.105
+205.186.112.67
+206.189.5.135
 209.99.185.81
 209.99.185.118
 209.99.191.217
 211.212.237.22
-213.209.159.91
 216.218.206.68
 216.226.78.20
 220.80.223.144
-220.197.85.228
-221.13.86.171
 222.120.176.6
 222.252.16.237
-223.83.130.197
 223.167.205.57

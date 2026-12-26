@@ -5,12 +5,28 @@
 #   @source         https://view.sentinel.turris.cz/greylist-data/greylist-latest.csv
 #   @id             3rdparty_sentinel_turris_greylist_ipset
 #   @uuid           59b4c9ab-a8a6-3781-8dc1-c7d22dc974ab
-#   @updated        Sat Dec 26 04:05:15 UTC 2026
+#   @updated        Sat Dec 26 11:07:27 UTC 2026
 #   @entries        11,522 ips
 #                   550 subnets
 #                   10,797 lines
 #   @expires        4 hours
-#   @category       3rdParty
+#   @category       
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-hhr-khhr2060027-HHR 1798283248 3412203401</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #
 #   TurrisTech › Sentinel Attackers
 #   
