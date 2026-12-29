@@ -1,0 +1,33 @@
+# #
+#   🧱 Firewall Blocklist - blocklists/geolite/asn/D/dreamhost.ipset
+#
+#   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/geolite/asn/D/dreamhost.ipset
+#   @source         None
+#   @id             geolite_asn_D_dreamhost_ipset
+#   @uuid           e41a791e-0731-3339-a4c9-8e7101f42e9f
+#   @updated        Tue Dec 29 09:28:12 UTC 2026
+#   @entries        168,195 ips
+#                   15 subnets
+#                   15 lines
+#   @asn            AS26347
+#   @expires        6 hours
+#   @category       Uncategorized
+#
+#   Includes both IPv4 and IPv6 networks merged
+# #
+
+64.90.32.0/19
+64.111.96.0/20
+66.33.192.0/20
+66.33.216.0/24
+67.205.0.0/18
+69.163.128.0/17
+75.119.192.0/19
+107.180.224.0/19
+173.236.128.0/17
+205.196.208.0/20
+208.97.128.0/18
+208.113.128.0/17
+2607:f298:5::/48
+2607:f298:6050::/44
+2607:f298:6::/48

@@ -1,0 +1,25 @@
+# #
+#   🧱 Firewall Blocklist - blocklists/geolite/asn/I/internet_measurement_com.ipset
+#
+#   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/geolite/asn/I/internet_measurement_com.ipset
+#   @source         None
+#   @id             geolite_asn_I_internet_measurement_com_ipset
+#   @uuid           f5d22d80-e749-312a-a936-969be5d02508
+#   @updated        Tue Dec 29 09:28:28 UTC 2026
+#   @entries        1,792 ips
+#                   7 subnets
+#                   7 lines
+#   @asn            AS399628
+#   @expires        6 hours
+#   @category       Uncategorized
+#
+#   Includes both IPv4 and IPv6 networks merged
+# #
+
+64.94.153.0/24
+64.94.156.0/24
+64.94.159.0/24
+64.95.9.0/24
+64.95.14.0/24
+209.188.108.0/24
+209.237.154.0/24

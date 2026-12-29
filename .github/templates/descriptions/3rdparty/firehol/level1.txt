@@ -1,0 +1,25 @@
+#   FireHOL IP Blocklist › Level 1
+#   
+#   This blocklist is sourced from FireHOL and aggregates IP addresses
+#   which provide maximum protection with minimum false positives. Suitable for
+#   basic protection on all internet facing servers, routers and firewalls. 
+#   
+#   The objective is to create a blacklist that can be safe enough to be used
+#   on all systems, with a firewall, to block access entirely, from and to its
+#   listed IPs. 
+#   
+#   This blocklist includes the following IP lists:
+#   
+#   fullbogons          The unroutable IPs
+#   spamhaus_drop       Don't Route Or Peer IPs
+#   dshield             The top 20 attacking class-C
+#   feodo               Feodo Tracker Command and Control IPs 
+#   
+#   This third-party blocklist is not maintained by ConfigServer; IPs are
+#   sourced externally and not curated by us. We do however, validate the
+#   blocklist to ensure that it only contains properly validated IP addresses,
+#   and does not include any non-relevant or malformed data beyond the scope
+#   of the source.
+#   
+#   Use at the administrator’s discretion based on risk tolerance and
+#   environment requirements.

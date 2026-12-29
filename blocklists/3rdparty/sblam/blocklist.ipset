@@ -1,0 +1,43 @@
+# #
+#   🧱 Firewall Blocklist - blocklists/3rdparty/sblam/blocklist.ipset
+#
+#   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/3rdparty/sblam/blocklist.ipset
+#   @source         https://sblam.com/blacklist.txt
+#   @id             3rdparty_sblam_blocklist_ipset
+#   @uuid           ff6dd157-e447-37cf-9e44-7134fb901680
+#   @updated        Tue Dec 29 12:10:26 UTC 2026
+#   @entries        4,294,967,296 ips
+#                   1 subnets
+#                   9 lines
+#   @expires        4 hours
+#   @category       3rdParty
+#
+#   Sblam!
+#   
+#   Sblam! is a service that effectively secures forms for comments on blogs,
+#   forums and guest books before spam : advertisements for drugs, porn,
+#   casinos and other junk messages mass-sent by bots. Automatically detects
+#   and rejects unwanted messages in a way that is invisible to normal users.
+#   
+#   As of May 2026, this list is no longer being updated by Sblam. IPs within
+#   this list will grow static and unchanged.
+#   
+#   This third-party blocklist is not maintained by ConfigServer; IPs are
+#   sourced externally and not curated by us. We do however, validate the
+#   blocklist to ensure that it only contains properly validated IP addresses,
+#   and does not include any non-relevant or malformed data beyond the scope
+#   of the source.
+#   
+#   Use at the administrator’s discretion based on risk tolerance and
+#   environment requirements.
+# #
+
+0.0.0.0/0
+</body>
+</html>
+<body>
+<center><h1>410
+<head><title>410
+<html>
+Gone</h1></center>
+Gone</title></head>

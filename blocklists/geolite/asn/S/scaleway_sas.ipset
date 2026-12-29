@@ -1,0 +1,35 @@
+# #
+#   🧱 Firewall Blocklist - blocklists/geolite/asn/S/scaleway_sas.ipset
+#
+#   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/geolite/asn/S/scaleway_sas.ipset
+#   @source         None
+#   @id             geolite_asn_S_scaleway_sas_ipset
+#   @uuid           85aac2ad-fbdd-30b2-92ac-694390692f86
+#   @updated        Tue Dec 29 09:28:48 UTC 2026
+#   @entries        553,217 ips
+#                   17 subnets
+#                   17 lines
+#   @asn            AS12876
+#   @expires        6 hours
+#   @category       Uncategorized
+#
+#   Includes both IPv4 and IPv6 networks merged
+# #
+
+51.15.0.0/16
+51.158.0.0/15
+62.4.0.0/19
+62.210.0.0/16
+78.232.0.0/17
+78.232.128.0/18
+151.115.0.0/17
+151.115.128.0/18
+151.115.192.0/24
+151.115.208.0/20
+151.115.224.0/19
+163.172.0.0/16
+195.154.0.0/16
+212.47.224.0/19
+212.83.128.0/18
+212.129.0.0/18
+2001:bc8::/32

@@ -1,0 +1,109 @@
+# #
+#   🧱 Firewall Blocklist - blocklists/iana-private.ipset
+#
+#   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/iana-private.ipset
+#   @source         https://blocklist.configserver.dev/iana-private.ipset
+#   @id             iana_private_ipset
+#   @uuid           77fddc42-159f-330d-85de-1aabd03ec9ef
+#   @updated        Tue Dec 29 05:33:10 UTC 2026
+#   @entries        51,643,646 ips
+#                   56 subnets
+#                   58 lines
+#   @expires        7 days
+#   @category       Special
+#
+#   IANA Addresses › Private & Special-Purpose Networks
+#   
+#   This list contains private-use and special-purpose IPv4 address
+#   ranges designated by the Internet Assigned Numbers Authority
+#   (IANA) for non-public routing and internal network functions.
+#   
+#   The dataset includes address space reserved for purposes such as:
+#      - Private internal networking
+#      - Loopback and localhost communication
+#      - Link-local addressing
+#      - Documentation and example ranges
+#      - Benchmarking and protocol testing
+#      - Reserved protocol-assignment space
+#   
+#   Common ranges included within this dataset include:
+#      - 10.0.0.0/8
+#      - 127.0.0.0/8
+#      - 169.254.0.0/16
+#      - 172.16.0.0/12
+#      - 192.168.0.0/16
+#      - 198.18.0.0/15
+#      - 192.0.2.0/24
+#      - 198.51.100.0/24
+#      - 203.0.113.0/24
+#   
+#   These address ranges are not intended for standard public internet
+#   routing and are commonly filtered by routers, firewalls, and
+#   security systems.
+#   
+#   Public-facing traffic involving these ranges may indicate spoofed
+#   packets, malformed traffic, tunneling activity, abuse, or network
+#   misconfiguration.
+#   
+#   This list is sourced from officially assigned IANA special-purpose
+#   address registries and updated periodically as standards evolve.
+# #
+
+0.0.0.1
+0.0.0.2/31
+0.0.0.4/30
+0.0.0.8/29
+0.0.0.16/28
+0.0.0.32/27
+0.0.0.64/26
+0.0.0.128/25
+0.0.1.0/24
+0.0.2.0/23
+0.0.4.0/22
+0.0.8.0/21
+0.0.16.0/20
+0.0.32.0/19
+0.0.64.0/18
+0.0.128.0/17
+0.1.0.0/16
+0.2.0.0/15
+0.4.0.0/14
+0.8.0.0/13
+0.16.0.0/12
+0.32.0.0/11
+0.64.0.0/10
+0.128.0.0/9
+10.0.0.0/8
+127.0.0.0
+127.0.0.2/31
+127.0.0.4/30
+127.0.0.8/29
+127.0.0.16/28
+127.0.0.32/27
+127.0.0.64/26
+127.0.0.128/25
+127.0.1.0/24
+127.0.2.0/23
+127.0.4.0/22
+127.0.8.0/21
+127.0.16.0/20
+127.0.32.0/19
+127.0.64.0/18
+127.0.128.0/17
+127.1.0.0/16
+127.2.0.0/15
+127.4.0.0/14
+127.8.0.0/13
+127.16.0.0/12
+127.32.0.0/11
+127.64.0.0/10
+127.128.0.0/9
+169.254.0.0/16
+172.16.0.0/12
+192.0.0.0/24
+192.0.2.0/24
+192.88.99.0/24
+192.168.0.0/16
+198.18.0.0/15
+198.51.100.0/24
+203.0.113.0/24

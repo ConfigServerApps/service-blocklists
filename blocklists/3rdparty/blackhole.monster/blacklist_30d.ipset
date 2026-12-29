@@ -1,0 +1,34 @@
+# #
+#   🧱 Firewall Blocklist - blocklists/3rdparty/blackhole.monster/blacklist_30d.ipset
+#
+#   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/3rdparty/blackhole.monster/blacklist_30d.ipset
+#   @source         https://blackhole.monster/blackhole-30days
+#   @id             3rdparty_blackhole_monster_blacklist_30d_ipset
+#   @uuid           da593eff-9e73-35fe-ac1c-a471e6a86a0c
+#   @updated        Tue Dec 29 12:07:52 UTC 2026
+#   @entries        0 ips
+#                   0 subnets
+#                   3 lines
+#   @expires        4 hours
+#   @category       3rdParty
+#
+#   Blackhole.Monster IP Blocklist › 30 Days
+#   
+#   This is an IP blacklist that uses multiple sensors to identify network 
+#   attacks (e.g. SSH brute force) and spam incidents. All reports are evaluated
+#   and in case of too many incidents the responsible IP holder is informed to
+#   solve the problem.
+#   
+#   This third-party blocklist is not maintained by ConfigServer; IPs are
+#   sourced externally and not curated by us. We do however, validate the
+#   blocklist to ensure that it only contains properly validated IP addresses,
+#   and does not include any non-relevant or malicious data beyond the scope
+#   of the source.
+#   
+#   Use at the administrator’s discretion based on risk tolerance and
+#   environment requirements.
+# #
+
+code:
+1015
+error

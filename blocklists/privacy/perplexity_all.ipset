@@ -1,0 +1,27 @@
+# #
+#   🧱 Firewall Blocklist - blocklists/privacy/perplexity_all.ipset
+#
+#   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/privacy/perplexity_all.ipset
+#   @source         https://blocklist.configserver.dev/
+#   @id             privacy_perplexity_all_ipset
+#   @uuid           c1809076-8179-35c7-8aa6-f0f157670f49
+#   @updated        Tue Dec 29 08:57:31 UTC 2026
+#   @entries        31 ips
+#                   3 subnets
+#                   10 lines
+#   @expires        4 hours
+#   @category       Uncategorized
+#
+#   No description provided
+# #
+
+3.41.218.160/29
+3.222.232.239
+3.224.62.45
+18.97.1.228
+18.97.9.96/29
+18.97.43.80/29
+18.210.92.235
+34.193.163.52
+44.208.221.197
+107.20.236.150

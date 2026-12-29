@@ -1,0 +1,9 @@
+#   Stripe Webhook API
+#   
+#   Stripe is a payment service provider that allows merchants to accept credit
+#   cards, debit cards, and other payment types. Its Stripe Payments platform
+#   is optimized for businesses that primarily sell online, providing features
+#   specifically designed for e-commerce transactions.
+#   
+#   Service URL:
+#       https://armada.stripe.com

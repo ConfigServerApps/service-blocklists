@@ -1,0 +1,18 @@
+# #
+#   🧱 Firewall Blocklist - blocklists/privacy/pandora.ipset
+#
+#   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/privacy/pandora.ipset
+#   @source         https://blocklist.configserver.dev/
+#   @id             privacy_pandora_ipset
+#   @uuid           4ecaa598-16b1-361f-b556-774eecbd9da9
+#   @updated        Tue Dec 29 08:57:31 UTC 2026
+#   @entries        2,048 ips
+#                   1 subnets
+#                   1 lines
+#   @expires        4 hours
+#   @category       Uncategorized
+#
+#   No description provided
+# #
+
+208.85.40.0/21

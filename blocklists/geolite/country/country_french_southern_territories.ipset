@@ -1,0 +1,38 @@
+# #
+#   🧱 Firewall Blocklist - blocklists/geolite/country/country_french_southern_territories.ipset
+#
+#   @repo           https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/geolite/country/country_french_southern_territories.ipset
+#   @service        None
+#   @id             countries
+#   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
+#   @updated        Tue Dec 29 09:25:59 UTC 2026
+#   @entries        21 ips
+#                   20 subnets
+#                   20 lines
+#   @country        French Southern Territories (TF)
+#   @expires        6 hours
+#   @category       Uncategorized
+#
+#   No description provided
+# #
+
+104.28.13.67/32
+104.28.13.68/31
+140.248.57.215/32
+140.248.58.215/32
+140.248.59.215/32
+140.248.60.215/32
+140.248.61.215/32
+140.248.62.215/32
+140.248.63.215/32
+143.246.176.218/32
+2401:3620:232:da::/64
+2a04:4e41:402d:7000::/52
+2a04:4e41:403d:7000::/52
+2a04:4e41:404d:7000::/52
+2a04:4e41:405d:7000::/52
+2a04:4e41:406d:7000::/52
+2a04:4e41:407d:7000::/52
+2a04:4e41:408d:7000::/52
+2a09:bac4:6b0::/45
+2a09:bac4:16b0::/45

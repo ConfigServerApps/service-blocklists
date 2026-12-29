@@ -1,0 +1,35 @@
+# #
+#   🧱 Firewall Blocklist - blocklists/privacy/telegram.ipset
+#
+#   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/privacy/telegram.ipset
+#   @source         https://core.telegram.org/resources/cidr.txt
+#   @id             privacy_telegram_ipset
+#   @uuid           d1bc7fff-3756-30cb-b376-b1ed8fdc511b
+#   @updated        Tue Dec 29 08:58:48 UTC 2026
+#   @entries        11,013 ips
+#                   12 subnets
+#                   12 lines
+#   @expires        6 hours
+#   @category       Privacy
+#
+#   Telegram Messenger API
+#   
+#   Telegram, often called Telegram Messenger, is a cloud-based,
+#   cross-platform instant messaging and social media service. It allows
+#   users to send messages, media, and files securely and quickly across
+#   devices while supporting group chats, channels, and bots for extended
+#   functionality.
+# #
+
+91.105.192.0/23
+91.108.4.0/22
+91.108.8.0/21
+91.108.16.0/21
+91.108.56.0/22
+149.154.160.0/20
+185.76.151.0/24
+2001:67c:4e8::/48
+2001:b28:f23c::/48
+2001:b28:f23d::/48
+2001:b28:f23f::/48
+2a0a:f280::/32

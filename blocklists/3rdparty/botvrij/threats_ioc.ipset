@@ -1,0 +1,79 @@
+# #
+#   🧱 Firewall Blocklist - blocklists/3rdparty/botvrij/threats_ioc.ipset
+#
+#   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/3rdparty/botvrij/threats_ioc.ipset
+#   @source         http://www.botvrij.eu/data/ioclist.ip-dst.raw
+#   @id             3rdparty_botvrij_threats_ioc_ipset
+#   @uuid           5d583ce2-60ac-3dff-a28a-b60d6709b3d6
+#   @updated        Tue Dec 29 12:08:10 UTC 2026
+#   @entries        50 ips
+#                   0 subnets
+#                   50 lines
+#   @expires        4 hours
+#   @category       3rdParty
+#
+#   botvrij › IOC (Indicator of Compromise)
+#   
+#   Botvrij.eu provides different sets of open source IOCs that you can use
+#   in your security devices to detect possible malicious activity.
+#   
+#   This third-party blocklist is not maintained by ConfigServer; IPs are
+#   sourced externally and not curated by us. We do however, validate the
+#   blocklist to ensure that it only contains properly validated IP addresses,
+#   and does not include any non-relevant or malicious data beyond the scope
+#   of the source.
+#   
+#   Use at the administrator’s discretion based on risk tolerance and
+#   environment requirements.
+# #
+
+2.249.119.198
+5.161.217.124
+5.252.179.25
+24.113.137.50
+50.246.30.1
+64.44.205.186
+65.108.233.211
+67.43.239.139
+76.132.44.17
+88.80.150.199
+88.80.150.200
+88.80.150.202
+103.183.115.177
+104.33.27.217
+104.34.182.166
+104.175.8.179
+104.190.218.248
+104.195.140.74
+108.181.48.111
+108.204.95.81
+109.104.134.209
+134.215.20.85
+135.136.1.133
+136.25.55.216
+136.30.3.71
+141.11.164.153
+141.134.17.224
+142.196.99.19
+149.75.160.10
+162.221.31.13
+175.110.121.39
+175.110.121.41
+175.110.121.42
+175.110.121.107
+175.110.121.108
+185.82.73.161
+185.82.73.162
+185.82.73.164
+185.82.73.165
+185.82.73.167
+185.82.73.168
+185.82.73.170
+185.82.73.171
+185.82.73.175
+185.103.164.75
+185.225.17.225
+193.187.148.113
+194.5.212.153
+204.57.248.246
+217.217.97.179

@@ -1,0 +1,8 @@
+#   This list contains IP addresses associated with Amazon CloudFront.
+#   
+#   Amazon CloudFront is a content delivery network operated by AWS.
+#   It provides a globally distributed network of edge locations that
+#   cache content such as videos and large media files closer to users.
+#   
+#   By serving content from nearby locations, CloudFront improves
+#   download speeds and reduces latency for end users.

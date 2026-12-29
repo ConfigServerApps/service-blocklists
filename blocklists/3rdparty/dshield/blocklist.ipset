@@ -1,0 +1,52 @@
+# #
+#   🧱 Firewall Blocklist - blocklists/3rdparty/dshield/blocklist.ipset
+#
+#   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/3rdparty/dshield/blocklist.ipset
+#   @source         https://www.dshield.org/block.txt
+#   @id             3rdparty_dshield_blocklist_ipset
+#   @uuid           462df9b1-e6f9-3f42-a83d-856f7f67b603
+#   @updated        Tue Dec 29 12:08:13 UTC 2026
+#   @entries        5,120 ips
+#                   20 subnets
+#                   20 lines
+#   @expires        4 hours
+#   @category       3rdParty
+#
+#   DShield › SSH Bruteforce Attacks
+#   
+#   This list summarizes the top 20 attacking class C (/24) subnets
+#   over the last three days.
+#   
+#   All blocklists available at:
+#       https://www.dshield.org/feeds_doc.html
+#   
+#   This third-party blocklist is not maintained by ConfigServer; IPs are
+#   sourced externally and not curated by us. We do however, validate the
+#   blocklist to ensure that it only contains properly validated IP addresses,
+#   and does not include any non-relevant or malicious data beyond the scope
+#   of the source.
+#   
+#   Use at the administrator’s discretion based on risk tolerance and
+#   environment requirements.
+# #
+
+45.148.10.0/24
+45.156.128.0/24
+64.62.197.0/24
+65.49.1.0/24
+66.132.159.0/24
+66.132.172.0/24
+66.132.186.0/24
+66.132.195.0/24
+66.240.223.0/24
+85.155.15.0/24
+85.217.140.0/24
+104.234.112.0/24
+147.185.132.0/24
+151.243.11.0/24
+185.242.226.0/24
+193.47.62.0/24
+198.235.24.0/24
+199.165.159.0/24
+205.210.31.0/24
+216.180.246.0/24

@@ -1,0 +1,32 @@
+# #
+#   🧱 Firewall Blocklist - blocklists/isp/aol.ipset
+#   
+#   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/isp/aol.ipset
+#   @source         https://blocklist.configserver.dev/isp_aol.ipset
+#   @id             isp_aol_ipset
+#   @uuid           a97ea50e-08b1-3984-a6a4-2cce03dfc7dc
+#   @updated        Tue Dec 29 08:59:27 UTC 2026
+#   @entries        106,496 ips
+#                   3 subnets
+#                   3 lines
+#   @expires        7 days
+#   @category       Internet Service Provider (ISP)
+#
+#   Historic AOL LLC (Internet Service Provider) Oath Holdings Inc.
+#   
+#   Website                     https://aol.com
+#   Parent organization:        Warner Bros. Discovery
+#   Founded                     1985
+#   Registry		            RIPE
+#   
+#   This ISP has slowly been winding down over the years, with less and less
+#   servers. This is especially true since the messenger service ICQ was shut
+#   down on June 26, 2024.
+#   
+#   Be aware that this ASN may disappear in the future as less IP blocks are
+#   assigned.
+# #
+
+62.51.0.0/16
+62.78.0.0/19
+195.93.0.0/17

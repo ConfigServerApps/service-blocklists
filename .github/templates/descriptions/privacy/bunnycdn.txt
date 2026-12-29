@@ -1,0 +1,6 @@
+#   BunnyCDN is a Slovenia-based company that operates a content
+#   delivery network (CDN). It provides tools designed to improve
+#   website performance and reduce load times.
+#   
+#   BunnyCDN is commonly compared to Cloudflare due to its similar
+#   CDN-focused services.

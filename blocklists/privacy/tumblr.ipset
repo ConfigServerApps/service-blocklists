@@ -1,0 +1,20 @@
+# #
+#   🧱 Firewall Blocklist - blocklists/privacy/tumblr.ipset
+#
+#   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/privacy/tumblr.ipset
+#   @source         https://blocklist.configserver.dev/
+#   @id             privacy_tumblr_ipset
+#   @uuid           6c92a99a-b886-3eff-bf39-b4a3ba49a2d7
+#   @updated        Tue Dec 29 08:58:49 UTC 2026
+#   @entries        257 ips
+#                   2 subnets
+#                   2 lines
+#   @asn            AS33612, AS32345
+#   @expires        4 hours
+#   @category       Uncategorized
+#
+#   No description provided
+# #
+
+200.152.174.0/24
+2804:1bc:f042::/48

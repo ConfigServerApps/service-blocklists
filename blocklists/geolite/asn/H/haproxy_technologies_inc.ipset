@@ -1,0 +1,40 @@
+# #
+#   🧱 Firewall Blocklist - blocklists/geolite/asn/H/haproxy_technologies_inc.ipset
+#
+#   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/geolite/asn/H/haproxy_technologies_inc.ipset
+#   @source         None
+#   @id             geolite_asn_H_haproxy_technologies_inc_ipset
+#   @uuid           8f0beb1d-d64a-36ff-8bb3-11fab95837f5
+#   @updated        Tue Dec 29 09:28:23 UTC 2026
+#   @entries        7,178 ips
+#                   22 subnets
+#                   22 lines
+#   @asn            AS11019
+#   @expires        6 hours
+#   @category       Uncategorized
+#
+#   Includes both IPv4 and IPv6 networks merged
+# #
+
+67.22.53.0/24
+104.152.112.0/21
+205.234.165.0/24
+209.126.32.0/24
+209.126.35.0/24
+209.126.36.0/22
+209.126.41.0/24
+209.126.42.0/23
+209.126.44.0/23
+209.126.47.0/24
+209.126.48.0/22
+209.126.52.0/23
+2604:cac0:112::/48
+2604:cac0:118::/48
+2604:cac0:133::/48
+2604:cac0:134::/48
+2604:cac0:45::/48
+2604:cac0:49::/48
+2604:cac0:50::/46
+2604:cac0:8::/47
+2604:cac0::/45
+2604:cac0:a104::/48

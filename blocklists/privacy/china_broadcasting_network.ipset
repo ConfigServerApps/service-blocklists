@@ -1,0 +1,32 @@
+# #
+#   🧱 Firewall Blocklist - blocklists/privacy/china_broadcasting_network.ipset
+#
+#   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/privacy/china_broadcasting_network.ipset
+#   @source         https://blocklist.configserver.dev/
+#   @id             privacy_china_broadcasting_network_ipset
+#   @uuid           28206444-ffc0-3b66-a6d2-cdec1b150ec6
+#   @updated        Tue Dec 29 08:38:07 UTC 2026
+#   @entries        66,825 ips
+#                   14 subnets
+#                   14 lines
+#   @asn            AS146788
+#   @expires        4 hours
+#   @category       Uncategorized
+#
+#   No description provided
+# #
+
+103.2.188.0/23
+117.124.0.0/16
+125.62.49.0/24
+211.167.114.0/24
+219.237.49.0/24
+2400:f860::/32
+240a:4040::/27
+240a:4080:8000::/48
+240a:4081:8000::/48
+240a:40aa:c000::/48
+240a:40c0:8200::/48
+240a:40c0:8240::/48
+240a:40c3:c200::/48
+240a:40c3:c240::/48

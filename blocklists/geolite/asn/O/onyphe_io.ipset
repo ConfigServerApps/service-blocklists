@@ -1,0 +1,23 @@
+# #
+#   🧱 Firewall Blocklist - blocklists/geolite/asn/O/onyphe_io.ipset
+#
+#   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/geolite/asn/O/onyphe_io.ipset
+#   @source         None
+#   @id             geolite_asn_O_onyphe_io_ipset
+#   @uuid           3c5f92d1-2227-3d78-ac4d-cd846d3fd66e
+#   @updated        Tue Dec 29 09:28:34 UTC 2026
+#   @entries        1,280 ips
+#                   5 subnets
+#                   5 lines
+#   @asn            AS213412
+#   @expires        6 hours
+#   @category       Uncategorized
+#
+#   Includes both IPv4 and IPv6 networks merged
+# #
+
+91.196.152.0/24
+91.230.168.0/24
+91.231.89.0/24
+94.231.206.0/24
+195.184.76.0/24

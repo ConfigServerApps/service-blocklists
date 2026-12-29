@@ -1,0 +1,22 @@
+# #
+#   🧱 Firewall Blocklist - blocklists/privacy/piratebay.ipset
+#
+#   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/privacy/piratebay.ipset
+#   @source         https://blocklist.configserver.dev/
+#   @id             privacy_piratebay_ipset
+#   @uuid           65a124a5-fb37-319e-90de-713055602f0a
+#   @updated        Tue Dec 29 08:57:33 UTC 2026
+#   @entries        323 ips
+#                   2 subnets
+#                   5 lines
+#   @expires        4 hours
+#   @category       Uncategorized
+#
+#   No description provided
+# #
+
+85.17.40.33
+91.191.138.0/26
+109.201.131.4
+194.71.107.0/24
+217.75.120.120

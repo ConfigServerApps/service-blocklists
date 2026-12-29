@@ -1,0 +1,34 @@
+# #
+#   🧱 Firewall Blocklist - blocklists/geolite/asn/U/upcloud_usa_inc.ipset
+#
+#   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/geolite/asn/U/upcloud_usa_inc.ipset
+#   @source         None
+#   @id             geolite_asn_U_upcloud_usa_inc_ipset
+#   @uuid           014c09ed-40a4-33bf-a9c0-7b62bde94a23
+#   @updated        Tue Dec 29 09:29:03 UTC 2026
+#   @entries        20,483 ips
+#                   16 subnets
+#                   16 lines
+#   @asn            AS25697
+#   @expires        6 hours
+#   @category       Uncategorized
+#
+#   Includes both IPv4 and IPv6 networks merged
+# #
+
+5.57.208.0/24
+38.100.118.0/23
+62.164.153.0/24
+85.9.192.0/21
+95.111.212.0/22
+152.44.32.0/20
+185.168.48.0/24
+194.113.72.0/22
+203.30.224.0/23
+206.209.216.0/24
+209.50.48.0/20
+209.94.56.0/21
+209.151.144.0/20
+2604:ed40::/32
+2605:7380::/32
+2a03:3b00:c::/48

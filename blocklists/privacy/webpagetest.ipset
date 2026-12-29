@@ -1,0 +1,22 @@
+# #
+#   🧱 Firewall Blocklist - blocklists/privacy/webpagetest.ipset
+#
+#   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/privacy/webpagetest.ipset
+#   @source         https://webpagetest.org/addresses.php?f=json
+#   @id             privacy_webpagetest_ipset
+#   @uuid           d0c64444-f996-3e09-8981-ff2f6848f1e8
+#   @updated        Tue Dec 29 08:59:17 UTC 2026
+#   @entries        0 ips
+#                   0 subnets
+#                   0 lines
+#   @expires        6 hours
+#   @category       Privacy
+#
+#   WebPageTest API
+#   
+#   WebPageTest is an open-source tool that helps website owners and developers
+#   monitor, test, and optimize the performance of their websites. It provides
+#   detailed metrics on page load times, resource usage, and overall site
+#   responsiveness to improve user experience and site efficiency.
+# #
+

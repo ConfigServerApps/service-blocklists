@@ -1,0 +1,37 @@
+# #
+#   🧱 Firewall Blocklist - demo/demo.ipset
+#   
+#   @url            https://raw.githubusercontent.com/Aetherinox/blocklists/main/blocklists/demo/demo.ipset
+#   @source         https://raw.githubusercontent.com/Aetherinox/csf-firewall/main/blocklists/demo/demo.ipset
+#   @id             demo
+#   @uuid           036a7f19-6a5a-3109-af90-7e946d57b164
+#   @updated        Sun May 24 12:07:56 UTC 2026
+#   @entries        131079 ips
+#                   2 subnets
+#                   9 lines
+#   @expires        15 days
+#   @category       Example
+#   
+#   The IP addresses contained within this list are classified as the highest risk to your network
+#   and have a possibility that the activity which comes from them are going to be fraudulent.
+#   
+#   Users should always import this list into your firewall rules to ensure that these addresses
+#   can never reach your network.
+#   
+#   Several data-points are taken into consideration when generating this list, including the
+#   IP addresses overall history in the last year, as well as how many times each IP address
+#   has been reported to numerous online abuse reporting services.
+#   
+#   After these points are obtained, the IP address is averaged against a master list to compare
+#   the activity against all other IP addresses that have been reported over the last year.
+# #
+
+1.161.181.200
+2.30.105.244
+2.47.72.99
+2.56.10.29
+2.56.96.214
+2.56.98.121
+2.56.98.134
+221.207.0.0/16
+222.221.0.0/16

@@ -1,0 +1,35 @@
+# #
+#   🧱 Firewall Blocklist - blocklists/geolite/asn/R/recyber_net.ipset
+#
+#   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/geolite/asn/R/recyber_net.ipset
+#   @source         None
+#   @id             geolite_asn_R_recyber_net_ipset
+#   @uuid           49dfa123-9126-3fd4-a5e4-625d443a8df9
+#   @updated        Tue Dec 29 09:28:46 UTC 2026
+#   @entries        15,105 ips
+#                   17 subnets
+#                   17 lines
+#   @asn            AS202425
+#   @expires        6 hours
+#   @category       Uncategorized
+#
+#   Includes both IPv4 and IPv6 networks merged
+# #
+
+45.140.222.0/24
+45.148.144.0/24
+80.82.64.0/22
+80.82.68.0/23
+80.82.70.0/24
+80.82.76.0/22
+89.248.160.0/21
+89.248.168.0/22
+89.248.172.0/23
+89.248.174.0/24
+92.63.196.0/24
+93.174.88.0/21
+94.102.48.0/20
+145.249.104.0/22
+160.119.70.0/24
+185.242.226.0/24
+2a02:6c8:8000::/33

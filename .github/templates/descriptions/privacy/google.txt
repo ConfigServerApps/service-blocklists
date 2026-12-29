@@ -1,0 +1,5 @@
+#   This list contains IP addresses associated with Google web crawlers.
+#   
+#   Use this list if you want to stop Google search engines from indexing or
+#   crawling any content from your website, effectively blocking automated
+#   search bot access.

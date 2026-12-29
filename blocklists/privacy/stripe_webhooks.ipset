@@ -1,0 +1,45 @@
+# #
+#   🧱 Firewall Blocklist - blocklists/privacy/stripe_webhooks.ipset
+#
+#   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/privacy/stripe_webhooks.ipset
+#   @source         https://stripe.com/files/ips/ips_webhooks.txt
+#   @id             privacy_stripe_webhooks_ipset
+#   @uuid           6fa1c39a-fe72-35c2-81ee-2f3ca15f40d7
+#   @updated        Tue Dec 29 08:58:48 UTC 2026
+#   @entries        15 ips
+#                   0 subnets
+#                   15 lines
+#   @expires        6 hours
+#   @category       Privacy
+#
+#   Stripe Webhook API
+#   
+#   Stripe is a payment service provider that enables merchants to accept
+#   credit cards, debit cards, and other forms of payment. Its Stripe
+#   Payments platform is designed for businesses that conduct most of their
+#   sales online, with features specifically geared toward e-commerce
+#   transactions.
+#   
+#   The Stripe Webhook API allows developers to receive real-time payment
+#   notifications and integrate them directly into their applications or
+#   services.
+#   
+#   Service URL:
+#       https://api.stripe.com
+# #
+
+3.18.12.63
+3.69.109.8
+3.120.168.93
+3.130.192.231
+13.235.14.237
+13.235.122.149
+18.211.135.69
+35.154.171.200
+35.157.207.129
+52.15.183.38
+54.88.130.119
+54.88.130.237
+54.187.174.169
+54.187.205.235
+54.187.216.72

@@ -1,0 +1,78 @@
+# #
+#   🧱 Firewall Blocklist - blocklists/privacy/electronicarts_ign.ipset
+#
+#   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/privacy/electronicarts_ign.ipset
+#   @source         https://blocklist.configserver.dev/
+#   @id             privacy_electronicarts_ign_ipset
+#   @uuid           7f947bfc-e01e-322a-8d36-89a94ad0bfba
+#   @updated        Tue Dec 29 08:52:50 UTC 2026
+#   @entries        69,720 ips
+#                   42 subnets
+#                   42 lines
+#   @expires        4 hours
+#   @category       Uncategorized
+#
+#   Electronic Arts (EA) Blocklist
+#   
+#   Electronic Arts (EA) is a global video game publisher known for popular
+#   franchises such as FIFA, Battlefield, The Sims, and Apex Legends. EA's
+#   online services support multiplayer gaming, matchmaking, content delivery,
+#   and digital store operations across millions of users worldwide.
+#   
+#   This blocklist contains IP addresses associated with EA servers. Using it
+#   will prevent EA services from accessing your server, blocking game traffic,
+#   updates, and online interactions from their network.
+#   
+#   IGN Blocklist
+#   
+#   IGN is a media network focused on gaming, entertainment, and technology
+#   news, reviews, and videos. Its online services include website traffic,
+#   content feeds, and API access to news articles, game guides, and videos.
+#   
+#   This blocklist contains IP addresses associated with IGN servers. Using it
+#   will prevent IGN from accessing your server, blocking content feeds,
+#   automated crawlers, and other interactions from their network.
+# #
+
+12.2.27.160/27
+12.30.176.64/28
+12.35.80.0/22
+12.197.16.224/27
+62.22.86.224/28
+63.192.198.96/29
+64.164.137.176/29
+76.248.167.224/29
+80.66.138.96/28
+80.66.138.112/29
+80.77.67.96/29
+80.77.98.24/29
+80.77.98.80/28
+80.77.106.8/29
+80.93.10.0/29
+80.93.10.96/28
+82.195.173.0/25
+82.195.187.0/28
+85.234.223.48/28
+94.236.97.0/25
+159.153.0.0/16
+204.232.244.192/26
+207.38.8.0/21
+207.236.52.80/29
+212.135.187.216/29
+212.161.60.0/24
+212.180.37.48/29
+213.71.172.64/29
+213.86.46.128/26
+213.206.133.24/29
+213.206.133.160/29
+213.206.133.176/29
+217.118.227.128/27
+217.118.227.160/28
+217.147.100.80/29
+217.147.100.152/29
+217.147.100.160/27
+217.147.130.128/29
+217.149.34.192/28
+217.149.34.224/27
+217.149.36.16/28
+217.206.98.160/29

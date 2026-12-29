@@ -1,0 +1,26 @@
+# #
+#   🧱 Firewall Blocklist - blocklists/privacy/akamai.ipset
+#
+#   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/privacy/akamai.ipset
+#   @source         https://blocklist.configserver.dev/
+#   @id             privacy_akamai_ipset
+#   @uuid           cb91e0fe-b9de-3f51-b432-d768fb98f552
+#   @updated        Tue Dec 29 08:36:13 UTC 2026
+#   @entries        6,422,531 ips
+#                   9 subnets
+#                   9 lines
+#   @expires        4 hours
+#   @category       Uncategorized
+#
+#   No description provided
+# #
+
+2.16.0.0/13
+23.0.0.0/12
+23.32.0.0/11
+23.192.0.0/11
+95.100.0.0/15
+184.24.0.0/13
+2405:9600::/32
+2600:1400::/24
+2a02:26f0::/32

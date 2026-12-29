@@ -1,0 +1,31 @@
+# #
+#   🧱 Firewall Blocklist - blocklists/privacy/apple_bot.ipset
+#
+#   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/privacy/apple_bot.ipset
+#   @source         https://blocklist.configserver.dev/
+#   @id             privacy_apple_bot_ipset
+#   @uuid           4401e591-9273-376c-b9dd-c7388b1a6493
+#   @updated        Tue Dec 29 08:36:41 UTC 2026
+#   @entries        4,752 ips
+#                   12 subnets
+#                   12 lines
+#   @expires        6 hours
+#   @category       Uncategorized
+#
+#   This list contains ip addresses associated with Apple bots / crawlers.
+#   
+#   These are useful if you do not wish for Apple to crawl your data.
+# #
+
+17.166.20.0/22
+17.166.24.0/23
+17.166.150.0/23
+17.166.152.0/22
+17.166.192.48/28
+17.166.232.0/22
+17.166.236.0/23
+17.166.240.48/28
+17.166.248.48/28
+17.241.193.160/27
+17.241.200.160/27
+17.241.208.160/27

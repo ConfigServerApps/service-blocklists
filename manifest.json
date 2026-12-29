@@ -1,0 +1,9 @@
+{
+  "name": "ConfigServer Blocklists",
+  "version": "",
+  "author": "Aetherinox",
+  "description": "IPSET Blocklist service.",
+  "url": "https://github.com/ConfigServerApps/service-blocklists",
+  "last_update": "12.29.2026 12:22:59",
+  "last_update_ts": "1798546979"
+}

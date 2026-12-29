@@ -1,0 +1,83 @@
+# #
+#   🧱 Firewall Blocklist - blocklists/3rdparty/firehol/dshield_7d.ipset
+#
+#   @blocklist      https://raw.githubusercontent.com/ConfigServerApps/service-blocklists/main/blocklists/3rdparty/firehol/dshield_7d.ipset
+#   @source         https://iplists.firehol.org/files/dshield_7d.netset
+#   @id             3rdparty_firehol_dshield_7d_ipset
+#   @uuid           91b3a613-75de-3c07-9b8b-cde7ce64d241
+#   @updated        Tue Dec 29 12:09:02 UTC 2026
+#   @entries        12,544 ips
+#                   48 subnets
+#                   48 lines
+#   @expires        4 hours
+#   @category       3rdParty
+#
+#   FireHOL IP Blocklist › DShield (7 days)
+#   
+#   This blocklist is sourced from FireHOL and aggregates IP addresses
+#   from the top 20 attacking class C (/24) subnets over the last seven days.
+#   
+#   DShield is an intrusion detection system for data collection and analysis.
+#   The project collects data about malicious activity from across the Internet.
+#   This data is cataloged and summarized and can be used to discover trends
+#   in activity, confirm widespread attacks, or assist in preparing better
+#   firewall rules.
+#   
+#   This third-party blocklist is not maintained by ConfigServer; IPs are
+#   sourced externally and not curated by us. We do however, validate the
+#   blocklist to ensure that it only contains properly validated IP addresses,
+#   and does not include any non-relevant or malformed data beyond the scope
+#   of the source.
+#   
+#   Use at the administrator’s discretion based on risk tolerance and
+#   environment requirements.
+# #
+
+5.226.140.0/24
+45.141.233.0/24
+45.148.10.0/24
+45.156.128.0/24
+64.62.197.0/24
+64.205.72.0/24
+65.49.1.0/24
+65.49.20.0/24
+66.132.159.0/24
+66.132.172.0/24
+66.132.186.0/24
+66.132.195.0/24
+66.240.192.0/24
+66.240.223.0/24
+69.5.169.0/24
+77.67.26.0/24
+78.128.114.0/24
+79.124.40.0/24
+85.155.15.0/24
+85.217.140.0/24
+85.217.149.0/24
+86.38.187.0/24
+91.196.152.0/24
+91.230.168.0/24
+93.123.109.0/24
+100.29.192.0/24
+104.234.112.0/24
+147.185.132.0/23
+151.243.11.0/24
+152.89.168.0/24
+156.225.1.0/24
+167.94.145.0/24
+167.94.146.0/24
+172.110.223.0/24
+185.242.226.0/24
+193.47.62.0/24
+193.163.125.0/24
+195.178.110.0/24
+195.182.16.0/24
+195.184.76.0/24
+195.230.103.0/24
+198.235.24.0/24
+199.165.159.0/24
+200.138.46.0/24
+205.210.31.0/24
+216.25.89.0/24
+216.25.90.0/24
+216.180.246.0/24
