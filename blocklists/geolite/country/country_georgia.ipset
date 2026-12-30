@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec 29 09:25:26 UTC 2026
-#   @entries        1,304,604 ips
-#                   813 subnets
-#                   813 lines
+#   @updated        Wed Dec 30 08:48:03 UTC 2026
+#   @entries        1,303,836 ips
+#                   812 subnets
+#                   812 lines
 #   @country        Georgia (GE)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -23,7 +23,6 @@
 2.216.68.0/23
 5.10.32.0/21
 5.44.128.0/21
-5.59.0.0/23
 5.62.60.145/32
 5.62.60.146/31
 5.133.160.0/21
@@ -119,7 +118,7 @@
 77.67.32.0/24
 77.74.40.0/21
 77.91.77.0/24
-77.91.102.0/23
+77.91.102.0/24
 77.91.112.0/22
 77.91.119.0/24
 77.91.122.0/24

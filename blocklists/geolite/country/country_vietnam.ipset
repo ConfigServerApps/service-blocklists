@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec 29 09:26:18 UTC 2026
-#   @entries        16,764,368 ips
-#                   4,050 subnets
-#                   4,050 lines
+#   @updated        Wed Dec 30 08:48:46 UTC 2026
+#   @entries        16,764,369 ips
+#                   4,051 subnets
+#                   4,051 lines
 #   @country        Vietnam (VN)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -3697,6 +3697,7 @@
 2602:f7b7::/36
 2602:ffe4:c07::/48
 2602:ffe4:c1c::/48
+2602:ffe4:c34::/48
 2602:ffe4:c40::/47
 2602:ffe4:c42::/48
 2602:ffe4:c48::/46

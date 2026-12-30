@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec 29 09:25:37 UTC 2026
-#   @entries        1,926,507 ips
-#                   625 subnets
-#                   625 lines
+#   @updated        Wed Dec 30 08:48:12 UTC 2026
+#   @entries        1,926,508 ips
+#                   626 subnets
+#                   626 lines
 #   @country        Kuwait (KW)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -72,6 +72,7 @@
 62.215.64.0/18
 62.215.128.0/17
 66.102.47.128/26
+69.48.238.50/32
 69.195.173.188/31
 69.195.185.238/31
 69.195.185.240/30

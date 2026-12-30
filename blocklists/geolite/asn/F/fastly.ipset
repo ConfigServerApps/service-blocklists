@@ -5,7 +5,7 @@
 #   @source         None
 #   @id             geolite_asn_F_fastly_ipset
 #   @uuid           e9149de1-abe4-3291-8077-e1059d79e393
-#   @updated        Tue Dec 29 09:28:16 UTC 2026
+#   @updated        Wed Dec 30 08:50:17 UTC 2026
 #   @entries        390,097 ips
 #                   843 subnets
 #                   843 lines
@@ -201,8 +201,8 @@
 2a04:4e40:1a00::/44
 2a04:4e40:1b00::/44
 2a04:4e40:1c00::/47
-2a04:4e40:1c20::/47
-2a04:4e40:1c30::/44
+2a04:4e40:1c10::/47
+2a04:4e40:1c20::/43
 2a04:4e40:1c40::/44
 2a04:4e40:1d00::/44
 2a04:4e40:1e00::/44

@@ -5,8 +5,8 @@
 #   @source         None
 #   @id             geolite_asn_C_china_mobile_ipset
 #   @uuid           56cc5075-d782-36af-b19c-7b8218f86b1b
-#   @updated        Tue Dec 29 09:27:48 UTC 2026
-#   @entries        32,921,828 ips
+#   @updated        Wed Dec 30 08:49:53 UTC 2026
+#   @entries        32,922,084 ips
 #                   7,997 subnets
 #                   7,997 lines
 #   @asn            AS9808, AS134810, AS131486, AS131516, AS135629
@@ -954,7 +954,7 @@
 43.248.134.0/23
 43.248.136.0/23
 43.248.138.0/24
-43.248.143.0/24
+43.248.142.0/23
 43.248.184.0/21
 43.248.200.0/21
 43.251.244.0/22

@@ -5,8 +5,8 @@
 #   @source         None
 #   @id             geolite_asn_R_russia_crimeacom_south_llc_ipset
 #   @uuid           5bd17482-ee5f-36ae-8b8d-d3d22bfc07bb
-#   @updated        Tue Dec 29 09:28:46 UTC 2026
-#   @entries        8,705 ips
+#   @updated        Wed Dec 30 08:50:46 UTC 2026
+#   @entries        8,961 ips
 #                   17 subnets
 #                   17 lines
 #   @asn            AS28761
@@ -19,7 +19,7 @@
 91.194.163.0/24
 91.224.30.0/23
 91.232.116.0/24
-91.232.119.0/24
+91.232.118.0/23
 185.76.80.0/24
 188.191.16.0/22
 188.191.24.0/22

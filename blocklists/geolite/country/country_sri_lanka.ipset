@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec 29 09:25:38 UTC 2026
-#   @entries        591,871 ips
-#                   505 subnets
-#                   505 lines
+#   @updated        Wed Dec 30 08:48:13 UTC 2026
+#   @entries        591,873 ips
+#                   507 subnets
+#                   507 lines
 #   @country        Sri Lanka (LK)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -47,6 +47,7 @@
 70.41.219.96/27
 70.41.223.128/27
 72.1.87.53/32
+72.1.87.113/32
 72.14.201.168/32
 75.125.87.0/24
 87.81.249.204/31
@@ -267,6 +268,7 @@
 185.112.134.23/32
 187.14.240.0/24
 189.25.97.41/32
+189.25.97.112/32
 192.109.41.24/29
 192.248.0.0/18
 192.248.64.0/19

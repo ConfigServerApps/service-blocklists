@@ -5,10 +5,10 @@
 #   @source         None
 #   @id             geolite_asn_F_fdc_servers_ipset
 #   @uuid           14458833-59d9-345e-913e-d025ec9dcf97
-#   @updated        Tue Dec 29 09:28:17 UTC 2026
-#   @entries        363,364 ips
-#                   612 subnets
-#                   612 lines
+#   @updated        Wed Dec 30 08:50:18 UTC 2026
+#   @entries        363,620 ips
+#                   613 subnets
+#                   613 lines
 #   @asn            AS30058
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -443,6 +443,7 @@
 198.16.100.0/22
 198.16.104.0/21
 198.16.112.0/20
+198.20.138.0/24
 198.255.2.0/24
 198.255.4.0/22
 198.255.8.0/21

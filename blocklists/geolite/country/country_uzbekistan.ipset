@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Tue Dec 29 09:26:17 UTC 2026
-#   @entries        419,725 ips
-#                   885 subnets
-#                   885 lines
+#   @updated        Wed Dec 30 08:48:45 UTC 2026
+#   @entries        419,981 ips
+#                   886 subnets
+#                   886 lines
 #   @country        Uzbekistan (UZ)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -74,6 +74,7 @@
 72.14.201.104/32
 75.125.117.0/24
 77.83.56.0/23
+77.83.192.0/24
 77.83.206.0/24
 79.108.120.0/22
 79.135.105.204/30

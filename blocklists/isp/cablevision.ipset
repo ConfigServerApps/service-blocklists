@@ -5,8 +5,8 @@
 #   @source         whois.radb.net
 #   @id             isp_cablevision_ipset
 #   @uuid           6de5a872-560e-3446-914e-b3818263d0c9
-#   @updated        Tue Dec 29 09:01:25 UTC 2026
-#   @entries        5,580,040 ips
+#   @updated        Wed Dec 30 08:24:37 UTC 2026
+#   @entries        5,580,296 ips
 #                   96 subnets
 #                   96 lines
 #   @asn            AS6128, AS13490, AS19720
@@ -49,7 +49,7 @@
 24.157.32.0/19
 24.184.0.0/13
 24.228.0.0/16
-24.229.17.0/24
+24.229.16.0/23
 24.229.32.0/24
 24.229.41.0/24
 24.229.55.0/24

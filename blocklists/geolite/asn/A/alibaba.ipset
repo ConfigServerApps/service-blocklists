@@ -5,10 +5,10 @@
 #   @source         None
 #   @id             geolite_asn_A_alibaba_ipset
 #   @uuid           ac9d86ac-12a0-309d-9558-01bad22c097d
-#   @updated        Tue Dec 29 09:27:25 UTC 2026
-#   @entries        15,797,073 ips
-#                   1,189 subnets
-#                   1,189 lines
+#   @updated        Wed Dec 30 08:49:33 UTC 2026
+#   @entries        15,797,329 ips
+#                   1,188 subnets
+#                   1,188 lines
 #   @asn            AS37963, AS45102, AS24429, AS134963
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -209,8 +209,7 @@
 43.96.112.0/21
 43.96.120.0/24
 43.96.122.0/24
-43.96.124.0/23
-43.96.126.0/24
+43.96.124.0/22
 43.97.0.0/17
 43.98.0.0/15
 43.100.0.0/15
