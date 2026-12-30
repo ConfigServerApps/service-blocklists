@@ -5,10 +5,10 @@
 #   @source         http://danger.rulez.sk/projects/bruteforceblocker/blist.php
 #   @id             3rdparty_bruteforceblocker_blocklist_ipset
 #   @uuid           fe9d9942-beab-34a1-8e9a-20523944a425
-#   @updated        Wed Dec 30 00:09:15 UTC 2026
-#   @entries        1,872 ips
+#   @updated        Wed Dec 30 01:03:38 UTC 2026
+#   @entries        1,871 ips
 #                   9 subnets
-#                   1,863 lines
+#                   1,862 lines
 #   @expires        4 hours
 #   @category       3rdParty
 #
@@ -1164,7 +1164,6 @@
 124.156.204.3
 124.156.205.76
 124.156.219.48
-124.174.7.42
 124.198.135.193
 124.220.10.253
 124.221.5.246

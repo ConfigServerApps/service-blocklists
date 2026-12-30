@@ -5,10 +5,10 @@
 #   @source         https://blocklist.configserver.dev/threats/vnc_365d.ipset
 #   @id             threats_vnc_365d_ipset
 #   @uuid           c992cba6-d4db-3cb8-b5a6-eeeaa23616cb
-#   @updated        Wed Dec 30 00:06:31 UTC 2026
-#   @entries        25,301 ips
+#   @updated        Wed Dec 30 01:01:33 UTC 2026
+#   @entries        25,303 ips
 #                   1,577 subnets
-#                   21,052 lines
+#                   21,054 lines
 #   @expires        4 hours
 #   @category       Threats
 #
@@ -12352,6 +12352,7 @@
 136.176.238.248
 136.176.239.212
 136.185.13.176
+136.243.51.33
 136.243.211.153
 136.243.212.40
 136.248.127.194
@@ -16193,6 +16194,7 @@
 169.40.116.9
 169.58.4.146
 169.58.29.37
+169.58.41.197
 169.58.49.14
 169.58.79.34
 169.58.101.61

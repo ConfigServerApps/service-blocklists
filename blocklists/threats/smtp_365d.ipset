@@ -5,7 +5,7 @@
 #   @source         https://blocklist.configserver.dev/threats/smtp_365d.ipset
 #   @id             threats_smtp_365d_ipset
 #   @uuid           829f5de1-1d81-3c37-813b-e9f857a8fe46
-#   @updated        Wed Dec 30 00:07:09 UTC 2026
+#   @updated        Wed Dec 30 01:02:14 UTC 2026
 #   @entries        22,957 ips
 #                   1,639 subnets
 #                   19,378 lines
