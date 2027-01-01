@@ -5,10 +5,10 @@
 #   @source         https://lists.blocklist.de/lists/strongips.txt
 #   @id             3rdparty_blocklist_de_attacks_longterm_ipset
 #   @uuid           64bf25f1-aed6-3475-b945-8203f7f286c8
-#   @updated        Thu Dec 31 19:15:52 UTC 2026
-#   @entries        307 ips
+#   @updated        Fri Jan 01 01:06:09 UTC 2027
+#   @entries        308 ips
 #                   2 subnets
-#                   305 lines
+#                   306 lines
 #   @expires        4 hours
 #   @category       3rdParty
 #
@@ -56,6 +56,7 @@
 36.33.167.165
 36.64.68.99
 36.66.16.233
+36.91.38.31
 40.83.182.122
 41.59.202.241
 45.61.187.220
