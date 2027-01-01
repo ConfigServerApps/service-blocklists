@@ -5,7 +5,7 @@
 #   @source         https://rules.emergingthreats.net/blockrules/compromised-ips.txt
 #   @id             3rdparty_emergingthreats_compromised_ipset
 #   @uuid           8d191a27-8d9e-3fef-a785-5a82541b07fe
-#   @updated        Fri Jan 01 12:00:51 UTC 2027
+#   @updated        Fri Jan 01 19:21:39 UTC 2027
 #   @entries        1,972 ips
 #                   39 subnets
 #                   1,903 lines
