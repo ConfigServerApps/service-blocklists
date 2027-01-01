@@ -5,8 +5,8 @@
 #   @source         None
 #   @id             geolite_asn_L_leaseweb_hosting_ipset
 #   @uuid           a5863bd6-36ed-3c07-933e-4e3fe79daa37
-#   @updated        Thu Dec 31 08:38:17 UTC 2026
-#   @entries        411,288 ips
+#   @updated        Fri Jan 01 09:16:40 UTC 2027
+#   @entries        411,543 ips
 #                   466 subnets
 #                   466 lines
 #   @asn            AS60781
@@ -330,6 +330,7 @@
 213.139.218.0/24
 213.218.243.0/24
 213.227.128.0/19
+213.232.193.0/24
 2001:1af8::/32
 2001:678:10c::/48
 2a00:5020::/48
@@ -394,7 +395,6 @@
 2a06:ab00::/32
 2a09:17c0:33::/48
 2a09:17c0:acab::/48
-2a09:17c1:11::/48
 2a09:17c1:22::/48
 2a09:17c1:33::/48
 2a09:7300::/29
