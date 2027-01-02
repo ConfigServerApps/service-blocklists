@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Jan  1 09:14:46 UTC 2027
-#   @entries        851,452 ips
-#                   476 subnets
-#                   476 lines
+#   @updated        Sat Jan  2 08:27:56 UTC 2027
+#   @entries        850,172 ips
+#                   475 subnets
+#                   475 lines
 #   @country        Palestine (PS)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -130,7 +130,7 @@
 91.240.148.0/24
 92.114.40.0/22
 92.119.12.0/24
-92.119.14.0/23
+92.119.15.0/24
 93.184.0.0/20
 94.26.112.0/20
 94.73.0.0/19
@@ -201,7 +201,6 @@
 151.243.242.0/24
 151.244.44.0/24
 151.252.96.0/21
-152.89.40.0/22
 152.89.156.0/22
 158.140.16.0/20
 158.140.64.0/18

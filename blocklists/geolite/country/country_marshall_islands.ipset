@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Jan  1 09:14:35 UTC 2027
-#   @entries        31,993 ips
-#                   126 subnets
-#                   126 lines
+#   @updated        Sat Jan  2 08:27:45 UTC 2027
+#   @entries        31,737 ips
+#                   125 subnets
+#                   125 lines
 #   @country        Marshall Islands (MH)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -75,7 +75,6 @@
 172.226.77.224/27
 185.201.246.0/23
 185.207.196.0/22
-194.55.224.0/24
 203.78.152.0/22
 204.236.0.0/19
 2001:470:d:11a6::/64

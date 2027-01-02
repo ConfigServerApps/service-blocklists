@@ -5,7 +5,7 @@
 #   @source         https://ip-ranges.amazonaws.com/ip-ranges.json
 #   @id             privacy_amazon_ec2_ipset
 #   @uuid           8d68f156-5dad-39a6-83ee-bd1a62e6fd09
-#   @updated        Fri Jan 01 08:28:38 UTC 2027
+#   @updated        Sat Jan 02 07:48:49 UTC 2027
 #   @entries        80,355,389 ips
 #                   715 subnets
 #                   722 lines

@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Jan  1 09:14:34 UTC 2027
-#   @entries        1,444,868 ips
-#                   2,080 subnets
-#                   2,080 lines
+#   @updated        Sat Jan  2 08:27:45 UTC 2027
+#   @entries        1,445,124 ips
+#                   2,081 subnets
+#                   2,081 lines
 #   @country        Luxembourg (LU)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -956,6 +956,7 @@
 163.116.181.109/32
 163.116.181.114/32
 163.116.240.134/31
+163.154.9.0/24
 164.137.88.0/24
 164.137.208.0/24
 165.1.189.32/27

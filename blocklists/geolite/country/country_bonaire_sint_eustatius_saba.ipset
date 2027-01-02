@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Jan  1 09:13:58 UTC 2027
-#   @entries        29,519 ips
-#                   131 subnets
-#                   131 lines
+#   @updated        Sat Jan  2 08:27:09 UTC 2027
+#   @entries        29,542 ips
+#                   154 subnets
+#                   154 lines
 #   @country        Bonaire Sint Eustatius Saba (BQ)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -143,7 +143,30 @@
 2a10:cdc0:f800::/38
 2a10:cdc0:fc00::/39
 2a10:cdc0:fe00::/40
-2a10:cdc1::/32
+2a10:cdc1::/40
+2a10:cdc1:100::/43
+2a10:cdc1:120::/45
+2a10:cdc1:129::/48
+2a10:cdc1:12a::/47
+2a10:cdc1:12c::/46
+2a10:cdc1:130::/44
+2a10:cdc1:140::/42
+2a10:cdc1:180::/41
+2a10:cdc1:200::/43
+2a10:cdc1:220::/45
+2a10:cdc1:229::/48
+2a10:cdc1:22a::/47
+2a10:cdc1:22c::/46
+2a10:cdc1:230::/44
+2a10:cdc1:240::/42
+2a10:cdc1:280::/41
+2a10:cdc1:300::/40
+2a10:cdc1:400::/38
+2a10:cdc1:800::/37
+2a10:cdc1:1000::/36
+2a10:cdc1:2000::/35
+2a10:cdc1:4000::/34
+2a10:cdc1:8000::/33
 2a10:cdc2::/31
 2a10:cdc4::/30
 2a13:9500:1e4:1c4::/64

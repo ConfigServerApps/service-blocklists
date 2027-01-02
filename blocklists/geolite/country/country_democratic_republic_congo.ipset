@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Jan  1 09:14:02 UTC 2027
-#   @entries        221,972 ips
-#                   399 subnets
-#                   399 lines
+#   @updated        Sat Jan  2 08:27:13 UTC 2027
+#   @entries        222,997 ips
+#                   401 subnets
+#                   401 lines
 #   @country        Democratic Republic Congo (CD)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -81,6 +81,7 @@
 102.68.56.0/21
 102.68.152.0/22
 102.135.176.0/21
+102.200.64.0/22
 102.201.4.0/22
 102.202.248.0/22
 102.203.4.0/22
@@ -398,6 +399,7 @@
 2c0f:e00::/28
 2c0f:fc0::/32
 2c0f:19c0::/32
+2c0f:21a0::/32
 2c0f:4400::/32
 2c0f:5bc0::/32
 2c0f:60c0::/32

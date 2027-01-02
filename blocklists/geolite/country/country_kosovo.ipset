@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Jan  1 09:15:12 UTC 2027
-#   @entries        162,698 ips
-#                   112 subnets
-#                   112 lines
+#   @updated        Sat Jan  2 08:28:21 UTC 2027
+#   @entries        162,697 ips
+#                   111 subnets
+#                   111 lines
 #   @country        Kosovo (XK)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -119,7 +119,6 @@
 2600:70ff:aa82::/48
 2600:70ff:aa86::/48
 2600:70ff:aafd::/48
-2a02:e540::/29
 2a03:4b80::/32
 2a09:bac2:d590::/45
 2a09:bac3:d590::/45

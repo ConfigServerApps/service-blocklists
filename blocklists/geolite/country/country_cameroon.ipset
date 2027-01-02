@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Jan  1 09:14:04 UTC 2027
-#   @entries        603,830 ips
-#                   315 subnets
-#                   315 lines
+#   @updated        Sat Jan  2 08:27:15 UTC 2027
+#   @entries        604,342 ips
+#                   316 subnets
+#                   316 lines
 #   @country        Cameroon (CM)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -67,6 +67,7 @@
 94.192.76.188/31
 102.132.16.0/20
 102.135.189.0/24
+102.200.62.0/23
 102.201.29.0/24
 102.203.180.0/22
 102.204.240.0/22

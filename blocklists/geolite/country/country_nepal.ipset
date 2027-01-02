@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Jan  1 09:14:43 UTC 2027
-#   @entries        606,998 ips
-#                   776 subnets
-#                   776 lines
+#   @updated        Sat Jan  2 08:27:54 UTC 2027
+#   @entries        607,511 ips
+#                   778 subnets
+#                   778 lines
 #   @country        Nepal (NP)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -371,6 +371,7 @@
 141.229.236.0/23
 141.229.242.0/23
 141.229.244.0/23
+141.229.254.0/23
 143.246.176.170/32
 144.79.238.0/23
 146.70.252.0/24
@@ -664,6 +665,7 @@
 2402:7120::/32
 2402:7e60::/32
 2402:8b20::/32
+2402:8ba0::/32
 2402:a300::/32
 2403:3800::/32
 2403:ddc0::/32

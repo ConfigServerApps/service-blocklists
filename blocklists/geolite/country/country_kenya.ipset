@@ -5,8 +5,8 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Jan  1 09:14:31 UTC 2027
-#   @entries        6,392,118 ips
+#   @updated        Sat Jan  2 08:27:42 UTC 2027
+#   @entries        6,392,374 ips
 #                   1,380 subnets
 #                   1,380 lines
 #   @country        Kenya (KE)
@@ -250,7 +250,7 @@
 102.166.0.0/15
 102.176.180.0/22
 102.200.8.0/22
-102.200.12.0/24
+102.200.12.0/23
 102.200.14.0/24
 102.200.92.0/22
 102.200.108.0/22

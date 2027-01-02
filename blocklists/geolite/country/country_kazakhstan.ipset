@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Jan  1 09:14:32 UTC 2027
-#   @entries        3,587,100 ips
-#                   2,433 subnets
-#                   2,433 lines
+#   @updated        Sat Jan  2 08:27:44 UTC 2027
+#   @entries        3,588,637 ips
+#                   2,436 subnets
+#                   2,436 lines
 #   @country        Kazakhstan (KZ)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -598,6 +598,8 @@
 95.46.137.64/26
 95.46.137.128/25
 95.46.138.0/23
+95.46.232.0/22
+95.46.238.0/23
 95.47.32.0/22
 95.47.58.0/24
 95.47.96.0/22
@@ -1983,6 +1985,7 @@
 2001:470:f960::/48
 2001:470:f98d::/48
 2001:470:f9f5::/48
+2001:678:14b8::/48
 2001:67c:3ac::/48
 2001:67c:9e8::/48
 2001:67c:129c::/48

@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Jan  1 09:13:53 UTC 2027
-#   @entries        347,813 ips
-#                   1,324 subnets
-#                   1,324 lines
+#   @updated        Sat Jan  2 08:27:05 UTC 2027
+#   @entries        347,814 ips
+#                   1,325 subnets
+#                   1,325 lines
 #   @country        Albania (AL)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -1099,6 +1099,7 @@
 2a00:c160::/32
 2a01:4160::/32
 2a01:4f00::/32
+2a01:81c0::/29
 2a01:9d20::/29
 2a01:a960::/32
 2a01:ecc0:e::/48
@@ -1115,6 +1116,7 @@
 2a02:26f7:e248:d0e8::/64
 2a02:26f7:e249:4000::/64
 2a02:dd00::/29
+2a02:e540::/29
 2a03:2bc0::/29
 2a03:2de0::/32
 2a03:33e0::/29
@@ -1320,8 +1322,7 @@
 2a13:c8c4:fc00::/39
 2a13:c8c4:fe00::/40
 2a13:c8c5:e00::/39
-2a13:c8c5:1100::/40
-2a13:c8c5:1200::/39
+2a13:c8c5:1300::/40
 2a13:c8c5:1400::/38
 2a13:c8c5:1800::/37
 2a13:c8c5:2000::/35

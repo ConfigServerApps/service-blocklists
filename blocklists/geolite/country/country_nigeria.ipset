@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Jan  1 09:14:37 UTC 2027
-#   @entries        3,281,213 ips
-#                   1,787 subnets
-#                   1,787 lines
+#   @updated        Sat Jan  2 08:27:48 UTC 2027
+#   @entries        3,282,237 ips
+#                   1,788 subnets
+#                   1,788 lines
 #   @country        Nigeria (NG)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -370,6 +370,7 @@
 102.165.124.0/22
 102.165.184.0/22
 102.176.240.0/21
+102.200.72.0/22
 102.200.100.0/22
 102.200.128.0/22
 102.200.136.0/23

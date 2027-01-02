@@ -5,8 +5,8 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Jan  1 09:14:23 UTC 2027
-#   @entries        5,933,391 ips
+#   @updated        Sat Jan  2 08:27:35 UTC 2027
+#   @entries        5,933,899 ips
 #                   2,714 subnets
 #                   2,714 lines
 #   @country        Greece (GR)
@@ -211,7 +211,7 @@
 62.192.64.0/19
 62.205.32.0/19
 62.217.64.0/18
-63.218.172.192/30
+63.218.172.0/23
 63.220.195.232/29
 63.220.198.26/31
 63.220.198.32/31

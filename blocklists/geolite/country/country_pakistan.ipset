@@ -5,8 +5,8 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Jan  1 09:14:45 UTC 2027
-#   @entries        5,924,526 ips
+#   @updated        Sat Jan  2 08:27:55 UTC 2027
+#   @entries        5,924,014 ips
 #                   2,168 subnets
 #                   2,168 lines
 #   @country        Pakistan (PK)
@@ -830,7 +830,7 @@
 115.186.64.0/21
 115.186.72.0/22
 115.186.76.0/23
-115.186.84.0/22
+115.186.86.0/23
 115.186.88.0/21
 115.186.96.0/19
 115.186.128.0/18

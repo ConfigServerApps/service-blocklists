@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Jan  1 09:14:46 UTC 2027
-#   @entries        1,194,163 ips
-#                   1,161 subnets
-#                   1,161 lines
+#   @updated        Sat Jan  2 08:27:56 UTC 2027
+#   @entries        1,194,161 ips
+#                   1,162 subnets
+#                   1,162 lines
 #   @country        Puerto Rico (PR)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -272,7 +272,8 @@
 38.120.167.16/28
 38.120.167.32/27
 38.120.167.64/26
-38.120.167.136/29
+38.120.167.138/31
+38.120.167.140/30
 38.120.167.144/28
 38.120.167.160/27
 38.120.167.192/26

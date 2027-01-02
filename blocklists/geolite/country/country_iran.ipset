@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Jan  1 09:14:28 UTC 2027
-#   @entries        10,955,301 ips
-#                   2,720 subnets
-#                   2,720 lines
+#   @updated        Sat Jan  2 08:27:40 UTC 2027
+#   @entries        10,955,557 ips
+#                   2,719 subnets
+#                   2,719 lines
 #   @country        Iran (IR)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -479,8 +479,7 @@
 87.247.176.0/20
 87.248.128.0/23
 87.248.130.0/24
-87.248.132.0/23
-87.248.135.0/24
+87.248.132.0/22
 87.248.136.0/21
 87.248.144.0/23
 87.248.147.0/24

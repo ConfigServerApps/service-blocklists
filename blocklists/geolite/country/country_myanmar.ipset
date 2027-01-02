@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Jan  1 09:14:35 UTC 2027
-#   @entries        279,533 ips
-#                   811 subnets
-#                   811 lines
+#   @updated        Sat Jan  2 08:27:46 UTC 2027
+#   @entries        280,301 ips
+#                   813 subnets
+#                   813 lines
 #   @country        Myanmar (MM)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -73,6 +73,7 @@
 72.14.201.163/32
 74.50.208.0/21
 75.125.83.0/24
+79.183.225.0/24
 87.81.249.164/31
 87.81.250.164/31
 87.81.251.164/31
@@ -195,6 +196,7 @@
 103.139.208.0/23
 103.142.39.0/24
 103.142.144.0/23
+103.143.88.0/23
 103.143.246.0/23
 103.144.8.0/23
 103.144.224.0/23

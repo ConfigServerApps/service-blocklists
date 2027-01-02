@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Jan  1 09:14:29 UTC 2027
-#   @entries        286,163 ips
-#                   378 subnets
-#                   378 lines
+#   @updated        Sat Jan  2 08:27:41 UTC 2027
+#   @entries        285,651 ips
+#                   377 subnets
+#                   377 lines
 #   @country        Jamaica (JM)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -21,7 +21,6 @@
 9.170.168.0/22
 17.118.108.0/22
 23.156.32.0/24
-38.57.6.0/23
 45.62.191.64/28
 45.138.10.224/30
 57.74.98.0/23

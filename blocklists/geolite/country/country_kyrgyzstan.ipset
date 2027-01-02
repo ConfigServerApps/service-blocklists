@@ -5,10 +5,10 @@
 #   @service        None
 #   @id             countries
 #   @uuid           356cd7cf-d7e8-3e39-82d3-2b023280cac8
-#   @updated        Fri Jan  1 09:14:31 UTC 2027
-#   @entries        298,290 ips
-#                   464 subnets
-#                   464 lines
+#   @updated        Sat Jan  2 08:27:42 UTC 2027
+#   @entries        298,802 ips
+#                   465 subnets
+#                   465 lines
 #   @country        Kyrgyzstan (KG)
 #   @expires        6 hours
 #   @category       Uncategorized
@@ -116,6 +116,7 @@
 95.46.44.0/23
 95.46.146.0/23
 95.46.154.0/24
+95.46.236.0/23
 95.47.154.0/24
 95.47.166.0/24
 95.47.168.0/23
