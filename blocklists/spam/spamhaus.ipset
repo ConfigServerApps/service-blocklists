@@ -5,7 +5,7 @@
 #   @source         https://www.spamhaus.org/drop/drop.txt
 #   @id             spam_spamhaus_ipset
 #   @uuid           58ac5de8-785d-356a-ab2b-8be8960e311b
-#   @updated        Fri Jan 01 19:24:30 UTC 2027
+#   @updated        Sat Jan 02 01:04:38 UTC 2027
 #   @entries        15,122,432 ips
 #                   1,631 subnets
 #                   1,631 lines
