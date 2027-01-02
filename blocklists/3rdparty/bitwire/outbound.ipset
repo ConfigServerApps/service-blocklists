@@ -5,7 +5,7 @@
 #   @source         https://raw.githubusercontent.com/bitwire-it/ipblocklist/main/outbound.txt
 #   @id             3rdparty_bitwire_outbound_ipset
 #   @uuid           8f021a02-9afc-34c9-9fea-36549d4bc169
-#   @updated        Sat Jan 02 01:02:17 UTC 2027
+#   @updated        Sat Jan 02 11:01:12 UTC 2027
 #   @entries        151,974 ips
 #                   5,172 subnets
 #                   128,184 lines
