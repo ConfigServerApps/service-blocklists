@@ -5,7 +5,7 @@
 #   @source         http://reputation.alienvault.com/reputation.data
 #   @id             3rdparty_alienvault_bad_reputation_ipset
 #   @uuid           6819b770-fe10-320d-9dac-de21c26f18bb
-#   @updated        Sat Jan 02 11:00:12 UTC 2027
+#   @updated        Sat Jan 02 17:41:48 UTC 2027
 #   @entries        609 ips
 #                   7 subnets
 #                   602 lines
